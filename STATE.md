@@ -244,4 +244,4 @@ uncertainty.
 
 **GitHub-size publishing exception:** the complete Pass 7 five-second pair audit (`coherence_pairs_5s.jsonl`, 243.32 MB) remains locally retained but is intentionally excluded from GitHub because of the 100 MB hard limit. It is documented by `outputs/forensic-pass7-cross-session-coherence-20260821/PUBLISHING_EXCEPTION.md`; this is transport-only, never analytical exclusion.
 
-- **Git push complete** — `main` and live `origin/main` synchronized at `f2b2a84`. Pass 7 243.32 MB pair audit retained locally/ignored as documented GitHub-size transport exception.
+- **Git push complete** — `main` and live `origin/main` synchronized after the final handoff push. Pass 7 243.32 MB pair audit retained locally/ignored as documented GitHub-size transport exception.

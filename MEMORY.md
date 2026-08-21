@@ -1404,4 +1404,4 @@ Read-only live check: `origin/main` remains `da22af1`; local HEAD is `91c743e`, 
 
 # August 21, 2026 — Public Checkpoint Push Succeeded
 
-GitHub rejected the 243.32 MB Pass 7 pair audit. It was retained locally, removed from the Git index only, and documented with a publishing exception; no raw evidence or analysis was deleted. Rewritten public snapshot pushed normally: local/main and origin/main now equal `f2b2a84`.
+GitHub rejected the 243.32 MB Pass 7 pair audit. It was retained locally, removed from the Git index only, and documented with a publishing exception; no raw evidence or analysis was deleted. Rewritten public snapshot pushed normally; later documentation/handoff commits are also synchronized with origin.
