@@ -1,0 +1,254 @@
+{
+  "('codex', 'plus', 'primary', 300)": {
+    "caveat": "quantized percent; broad distribution; DERIVED only",
+    "defensible": false,
+    "distribution": {
+      "iqr": 1353392.0,
+      "max": 10957846.0,
+      "mean": 1468033.0,
+      "median": 837095.5,
+      "min": 101350.0,
+      "n": 28,
+      "p10": 287784.7,
+      "p25": 441574.0,
+      "p75": 1794966.0,
+      "p90": 2402748.0,
+      "stdev": 2043396.8
+    },
+    "estimate_100pct": 108766810,
+    "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+    "n_intervals": 28,
+    "n_sessions": 6
+  },
+  "('codex', 'plus', 'secondary', 10080)": {
+    "caveat": "quantized percent; broad distribution; DERIVED only",
+    "defensible": false,
+    "distribution": {
+      "iqr": 3405812.0,
+      "max": 12334652.0,
+      "mean": 3724012.3,
+      "median": 2864733.0,
+      "min": 13304.3,
+      "n": 14,
+      "p10": 1028567.0,
+      "p25": 1423768.0,
+      "p75": 4829580.0,
+      "p90": 7232521.0,
+      "stdev": 3119514.6
+    },
+    "estimate_100pct": 250577680,
+    "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+    "n_intervals": 14,
+    "n_sessions": 4
+  },
+  "('codex', 'prolite', 'primary', 300)": {
+    "caveat": "quantized percent; broad distribution; DERIVED only",
+    "defensible": false,
+    "distribution": {
+      "iqr": 0.0,
+      "max": 399844.5,
+      "mean": 399844.5,
+      "median": 399844.5,
+      "min": 399844.5,
+      "n": 1,
+      "p10": 399844.5,
+      "p25": 399844.5,
+      "p75": 399844.5,
+      "p90": 399844.5,
+      "stdev": null
+    },
+    "estimate_100pct": 39984450,
+    "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+    "n_intervals": 1,
+    "n_sessions": 1
+  },
+  "('codex', 'prolite', 'secondary', 10080)": {
+    "caveat": "quantized percent; broad distribution; DERIVED only",
+    "defensible": false,
+    "distribution": {
+      "iqr": 0.0,
+      "max": 799689.0,
+      "mean": 799689.0,
+      "median": 799689.0,
+      "min": 799689.0,
+      "n": 1,
+      "p10": 799689.0,
+      "p25": 799689.0,
+      "p75": 799689.0,
+      "p90": 799689.0,
+      "stdev": null
+    },
+    "estimate_100pct": 79968900,
+    "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+    "n_intervals": 1,
+    "n_sessions": 1
+  },
+  "('codex', 'team', 'primary', 300)": {
+    "caveat": "quantized percent; broad distribution; DERIVED only",
+    "defensible": false,
+    "distribution": {
+      "iqr": 481891.0,
+      "max": 1900626.0,
+      "mean": 591469.0,
+      "median": 450843.5,
+      "min": 16492.8,
+      "n": 33,
+      "p10": 91664.0,
+      "p25": 314716.0,
+      "p75": 796607.0,
+      "p90": 1194270.3,
+      "stdev": 454863.6
+    },
+    "estimate_100pct": 38950690,
+    "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+    "n_intervals": 33,
+    "n_sessions": 9
+  },
+  "('codex', 'team', 'secondary', 10080)": {
+    "caveat": "quantized percent; broad distribution; DERIVED only",
+    "defensible": false,
+    "distribution": {
+      "iqr": 1448431.7,
+      "max": 6848303.0,
+      "mean": 1816586.9,
+      "median": 1382319.7,
+      "min": 58902.7,
+      "n": 33,
+      "p10": 540232.0,
+      "p25": 716045.0,
+      "p75": 2164476.7,
+      "p90": 4328047.0,
+      "stdev": 1549527.2
+    },
+    "estimate_100pct": 130223000,
+    "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+    "n_intervals": 33,
+    "n_sessions": 9
+  },
+  "('codex', None, 'primary', 300)": {
+    "caveat": "quantized percent; broad distribution; DERIVED only",
+    "defensible": true,
+    "distribution": {
+      "iqr": 1784239.0,
+      "max": 13030190.0,
+      "mean": 1645464.4,
+      "median": 1164482.0,
+      "min": 11893.7,
+      "n": 628,
+      "p10": 184802.0,
+      "p25": 469308.0,
+      "p75": 2253547.0,
+      "p90": 3819095.0,
+      "stdev": 1655024.0
+    },
+    "estimate_100pct": 147778390,
+    "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+    "n_intervals": 628,
+    "n_sessions": 55
+  },
+  "('codex', None, 'secondary', 10080)": {
+    "caveat": "quantized percent; broad distribution; DERIVED only",
+    "defensible": true,
+    "distribution": {
+      "iqr": 4380369.0,
+      "max": 17762910.0,
+      "mean": 4968898.1,
+      "median": 4073934.0,
+      "min": 35681.0,
+      "n": 233,
+      "p10": 1001001.0,
+      "p25": 2384901.0,
+      "p75": 6765270.0,
+      "p90": 10849466.0,
+      "stdev": 3763974.9
+    },
+    "estimate_100pct": 492101210,
+    "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+    "n_intervals": 233,
+    "n_sessions": 52
+  },
+  "(None, None, 'primary', 299)": {
+    "caveat": "quantized percent; broad distribution; DERIVED only",
+    "defensible": true,
+    "distribution": {
+      "iqr": 1273702.0,
+      "max": 8045974.0,
+      "mean": 1253506.6,
+      "median": 791330.0,
+      "min": 45574.0,
+      "n": 265,
+      "p10": 146882.0,
+      "p25": 382836.0,
+      "p75": 1656538.0,
+      "p90": 3277784.0,
+      "stdev": 1280782.2
+    },
+    "estimate_100pct": 101384260,
+    "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+    "n_intervals": 265,
+    "n_sessions": 7
+  },
+  "(None, None, 'primary', 300)": {
+    "caveat": "quantized percent; broad distribution; DERIVED only",
+    "defensible": true,
+    "distribution": {
+      "iqr": 1505348.0,
+      "max": 20543169.0,
+      "mean": 1392839.8,
+      "median": 801106.0,
+      "min": 4331.0,
+      "n": 2493,
+      "p10": 130356.0,
+      "p25": 328878.0,
+      "p75": 1834226.0,
+      "p90": 3477054.0,
+      "stdev": 1674661.2
+    },
+    "estimate_100pct": 129538250,
+    "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+    "n_intervals": 2493,
+    "n_sessions": 117
+  },
+  "(None, None, 'secondary', 10079)": {
+    "caveat": "quantized percent; broad distribution; DERIVED only",
+    "defensible": true,
+    "distribution": {
+      "iqr": 3931078.0,
+      "max": 14167206.0,
+      "mean": 3948208.8,
+      "median": 2607053.0,
+      "min": 132566.0,
+      "n": 93,
+      "p10": 445612.0,
+      "p25": 1524208.0,
+      "p75": 5455286.0,
+      "p90": 9499803.0,
+      "stdev": 3596082.7
+    },
+    "estimate_100pct": 374413720,
+    "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+    "n_intervals": 93,
+    "n_sessions": 7
+  },
+  "(None, None, 'secondary', 10080)": {
+    "caveat": "quantized percent; broad distribution; DERIVED only",
+    "defensible": true,
+    "distribution": {
+      "iqr": 4609987.0,
+      "max": 29392307.0,
+      "mean": 4433350.7,
+      "median": 2807174.0,
+      "min": 14172.0,
+      "n": 859,
+      "p10": 645984.0,
+      "p25": 1298842.0,
+      "p75": 5908829.0,
+      "p90": 9862336.0,
+      "stdev": 4633012.5
+    },
+    "estimate_100pct": 434631860,
+    "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+    "n_intervals": 859,
+    "n_sessions": 113
+  }
+}

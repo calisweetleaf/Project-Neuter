@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "audit_pairs_5s": 543748,
+    "multi_session_exact_resets": 1794,
+    "role_observations": 207741,
+    "summary_rows": 120
+  },
+  "outputs": [
+    "coherence_abs_difference_5s.svg",
+    "coherence_pairs_5s.jsonl",
+    "coherence_summary.csv",
+    "cross_session_coherence_findings.md",
+    "exact_reset_multisession_topology.csv"
+  ],
+  "sources": {
+    "desktop_ledger": {
+      "bytes": 44335896,
+      "sha256": "71d1f5aba640da2726c4f6a283853b4cf7cc5e0980175b9b19317e1e1207ec49"
+    },
+    "desktop_replay_runs": {
+      "bytes": 17755,
+      "sha256": "6cfd8070acfd71024cf1c6c0c77efaa8125b71529e13b17214b08d6b78406fbf"
+    },
+    "laptop_ledger": {
+      "bytes": 55632780,
+      "sha256": "96547057e80f4aa5cd3f92e2da8a689c6485bffb1f43a554f4147c4eb879da58"
+    },
+    "laptop_replay_runs": {
+      "bytes": 381845,
+      "sha256": "621162805e254681574b65e2ba85aaeefe948b6d9bacc86283e7fc4a80060804"
+    }
+  }
+}

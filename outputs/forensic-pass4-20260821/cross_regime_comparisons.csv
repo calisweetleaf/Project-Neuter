@@ -1,0 +1,9 @@
+comparison,interpretation_boundary,new_intervals,new_max_concurrent,new_over_old_ratio,new_overlap_pairs,new_tokens_per_pct,old_intervals,old_max_concurrent,old_overlap_pairs,old_tokens_per_pct,view
+desktop oldest primary 299 → laptop old primary 300,near-window comparison; identifiers/scope differ,3627,3,33.7134,19,483694.845,127,26,23093,14347.264,inclusive
+desktop oldest primary 299 → laptop old primary 300,near-window comparison; identifiers/scope differ,2037,3,36.6353,19,525615.606,127,26,23093,14347.264,filtered
+desktop oldest secondary 10079 → laptop old secondary 10080,near-week comparison; identifiers/scope differ,761,3,68.8847,10,2806899.483,150,109,154665,40747.776,inclusive
+desktop oldest secondary 10079 → laptop old secondary 10080,near-week comparison; identifiers/scope differ,416,3,71.2611,10,2903729.9,150,109,154665,40747.776,filtered
+desktop oldest primary 299 → laptop new primary 10080,pre/post topology comparison; windows and identifiers differ,3940,4,58.9831,33,846245.578,127,26,23093,14347.264,inclusive
+desktop oldest primary 299 → laptop new primary 10080,pre/post topology comparison; windows and identifiers differ,671,4,46.8025,33,671488.017,127,26,23093,14347.264,filtered
+desktop oldest secondary 10079 → laptop new primary 10080,requested old-secondary/new-primary comparison; role/scope equivalence not established,3940,4,20.7679,33,846245.578,150,109,154665,40747.776,inclusive
+desktop oldest secondary 10079 → laptop new primary 10080,requested old-secondary/new-primary comparison; role/scope equivalence not established,671,4,16.4791,33,671488.017,150,109,154665,40747.776,filtered

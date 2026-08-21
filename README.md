@@ -27,7 +27,7 @@
   <img src="https://img.shields.io/badge/Status-Active%20Investigation-667eea?style=for-the-badge" alt="Status"/>
   <img src="https://img.shields.io/badge/Laptop-Extraction%20Complete-28c840?style=for-the-badge" alt="Laptop"/>
   <img src="https://img.shields.io/badge/Laptop-Analysis%20Under%20Revision-febc2e?style=for-the-badge" alt="Analysis"/>
-  <img src="https://img.shields.io/badge/Desktop-Pending-febc2e?style=for-the-badge" alt="Desktop"/>
+  <img src="https://img.shields.io/badge/Desktop-Analyzed-28c840?style=for-the-badge" alt="Desktop"/>
   <img src="https://img.shields.io/badge/Evidence-Local%20Only-ff5f57?style=for-the-badge" alt="Evidence"/>
 </p>
 
@@ -74,7 +74,7 @@ results of this project.
 | `evidence/artifacts/desktop/` | ~1.7 GB | 311 JSONL | 2025-09 → 2026-08 | historical baseline |
 
 Lane labels are provenance only — analytical regimes come from the data.
-Desktop is not started; methodology revision comes first (see roadmap).
+Both lanes have completed extraction and consolidated derived-ledger analysis; the current work measures the remaining accounting/topology uncertainties (see findings package).
 
 ## What has actually been observed (laptop lane)
 
@@ -140,8 +140,58 @@ is willing to stand behind today:
   external audit of the frozen methodology was independently reproduced;
   its identity model, scope statistics, and some harness statistics are
   known-insufficient (see `STATUS.md` / `STATE.md`).
-- **Desktop:** NOT STARTED — blocked on methodology revision.
-- **Publication prep:** ACTIVE (this documentation state).
+- **Desktop:** inherited pipeline, direct regime characterization, and Pass 4
+  consolidated accounting are COMPLETE enough for quantified comparison.
+- **Forensic findings:** ACTIVE at `outputs/forensic-pass4-20260821/`.
+  It contains the current Markdown findings report, CSV/JSONL audit layer,
+  timeline, and inclusive/filtered workload-percentage plots.
+- **Pass 6 topology:** the three individual observed laptop 0→100 primary-300
+  display spans share exact reset candidates with 2, 4, and 13 additional
+  session fragments; parallel local workload is 3.808M, 62.622M, and 45.757M
+  tokens. This is direct evidence that a local full display span is not
+  automatically an isolated account window.
+- **Pass 7 coherence:** 543,748 cross-session pairs under shared exact reset
+  candidates show both highly coherent historical desktop snapshots and mixed,
+  heavily replay-exposed laptop snapshots. A same reset value therefore does
+  not force one client-visible percentage state.
+- **Pass 8 filter sensitivity:** the requested old-secondary/new-primary
+  workload-per-percent ratio is 20.77× inclusive, 16.35× with replay-run
+  exposure removed, 17.26× with exact duplicates removed, and 16.48× with
+  both removed. The full four-view bands are persisted; none is misnamed as
+  entitlement capacity.
+- **Pass 9 topology sensitivity:**- **Pass 10 reset dynamics:** raw reset timestamps are mixed fixed/restamped client fields; old desktop is 48.7% restamped-remaining-stable, so raw reset equality is not server trajectory identity.
+ 4,933 local intervals have no retained
+  cross-session same-reset overlap; 9,023 do. The historical desktop-secondary
+  comparator is entirely in the former category, while laptop-new is dominated
+  by the latter, so these remain visibly separate measurements.
+- **Public casebook:** FROZEN at v1.1 pending stable forensic conclusions.
+
+## Current quantified findings
+
+Pass 4 measures both immutable Pass 1 ledgers without pretending that every
+nominal label is one global counter. It reports an inclusive view and an
+evidence-backed filtered sensitivity view (known replay-run sessions plus exact
+duplicate events removed), with topology contamination still visible.
+
+- **207,741** role observations; **25,820** exact reset epochs; **13,956**
+  local movement intervals; **22** explicit fragment breaks; **14** observed
+  configurations.
+- Oldest desktop 299/10079 configuration: **430,441,194** measured
+  primary-event workload tokens across 8 sessions.
+- Requested desktop-old secondary 10079 → laptop-new primary 10080 comparison:
+  **40,748 → 846,246 tokens per displayed percent** inclusive (**20.768×**),
+  and **40,748 → 671,488** filtered (**16.479×**). This is a measured
+  workload/display relationship, not an entitlement claim; role and scope
+  equivalence remain explicitly unresolved.
+- Three monotonic, non-replay/non-duplicate observed laptop primary-300
+  0→100 displayed-percent spans carry **106.542M**, **53.877M**, and
+  **57.659M** tokens. Their nominal topology still has 19 overlap pairs and
+  maximum concurrency 3, so they are full observed spans—not silently renamed
+  account capacity.
+- **Pass 5 trajectory bands:** clustered 1,000-resample comparison bands keep
+  the requested desktop-old secondary 10079 → laptop-new primary 10080 ratio
+  at **17.24–25.08× inclusive** and **12.40–21.72× filtered** (90% bands).
+  These quantify fragment heterogeneity while retaining role/scope boundaries.
 
 ## The central unresolved question
 
@@ -229,3 +279,20 @@ reparsing raw evidence.
 </svg>
 
 </div>
+
+- **Pass 11 reset-dynamics sensitivity:** the matched mixed/other reset-behavior class still yields 15.37× inclusive and 14.62× both-filtered old-secondary/new-primary workload-per-% ratios; unmatched classes are shown as absent, never fabricated.
+
+- **Pass 12 continuity sensitivity:** removing raw-reset partition reverses the old-secondary/new-primary workload/% relation to 0.34× inclusive and 0.27× filtered. Neither partition is privileged; a numerical entitlement sign is not stable.
+
+- **Pass 13 consolidated finding:** local-accounting partitions yield opposite signs, so no numerical entitlement direction is established. The signed matrix and exact resolution requirements are persisted separately from the still-valid structural findings.
+- **Evidence-order rule:** retained telemetry is analyzed by deterministic scripts first. Screenshots, tweets, and public statements are deferred contextual evidence, not input to the current accounting lane.
+
+- **Continuity audit:** Pass 4–13 output packages, declared artifacts, active tools, and all ten state surfaces passed a final local structural audit.
+
+- **Pass 14 coverage:** all 27 flattened derived-ledger field paths in each lane have active-script touchpoints. This supports internal script-generated analytical visuals next; it does not reopen public/screenshot work.
+
+- **Laptop-move handoff:** `HANDOFF.md` is the current thick resume packet and VS Code push checkpoint; it preserves the Pass 13/14 state and raw-evidence boundary.
+
+- **Git diagnostic:** live `origin/main` is not ahead; local `main` is one commit ahead (`91c743e`) and later forensic work is uncommitted. VS Code should commit the current public snapshot, then push—never force-pull/rebase/reset.
+
+**GitHub-size publishing exception:** the complete Pass 7 five-second pair audit (`coherence_pairs_5s.jsonl`, 243.32 MB) remains locally retained but is intentionally excluded from GitHub because of the 100 MB hard limit. It is documented by `outputs/forensic-pass7-cross-session-coherence-20260821/PUBLISHING_EXCEPTION.md`; this is transport-only, never analytical exclusion.

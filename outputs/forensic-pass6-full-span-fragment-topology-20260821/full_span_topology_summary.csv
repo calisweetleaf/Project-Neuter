@@ -1,0 +1,4 @@
+all_nonreplay_nonduplicate,core_session_id,core_tokens_per_pct,core_workload_tokens,fragment_max_concurrent,fragment_overlap_pairs,fragments,parallel_fragment_workload_tokens,parallel_vs_core_workload_ratio,reset_epoch
+True,019eb82b-725f-7720-aece-97c97adb5046,1065417.68,106541768.0,2,1,2,3807632.0,0.035738396982486716,1781224672.0
+True,019f2ea5-ba62-7d72-8cb9-e24c20686ee9,538774.88,53877488.0,3,4,4,62621945.0,1.162302611435782,1783219990.0
+True,019f2ea5-ba62-7d72-8cb9-e24c20686ee9,576585.64,57658564.0,8,52,13,45757161.0,0.7935882863818807,1783227801.0

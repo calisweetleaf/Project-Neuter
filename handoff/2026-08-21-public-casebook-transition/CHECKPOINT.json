@@ -1,0 +1,36 @@
+{
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "created": "2026-08-21",
+  "handoff_kind": "public_casebook_transition",
+  "task_lock": "Review and refine the public deterministic evidence-to-human casebook from completed derived outputs; do not modify raw laptop/desktop evidence or create a numerical entitlement claim.",
+  "raw_private_paths": [
+    "evidence/artifacts/laptop/**",
+    "evidence/artifacts/desktop/**"
+  ],
+  "active_outputs": {
+    "laptop_pass1": "outputs/laptop-20260820-221938",
+    "desktop_pass1": "outputs/desktop-20260821-124639",
+    "desktop_pass3": "outputs/desktop-final-v3-context-fixed",
+    "desktop_regime": "outputs/desktop-regime-characterization-v3-tuples-workloads",
+    "cross_lane": "outputs/cross-lane-structural-v3-complete-desktop",
+    "casebook_v1": "outputs/casebook-20260821"
+  },
+  "verified_counts": {
+    "laptop": {"token_count_events": 69489, "rate_limit_observations": 4743, "verification": "PASS"},
+    "desktop": {"token_count_events": 58161, "rate_limit_observations": 16592, "verification": "PASS"},
+    "desktop_pass3": {"valid_intervals": 4681, "rejected_intervals": 1407, "verification": "PASS"}
+  },
+  "structural_comparison": {
+    "status": "COMPLETE",
+    "numeric_entitlement_comparison": "NOT_PERFORMED",
+    "scope_equivalence": "NOT_ESTABLISHED"
+  },
+  "source_sha256": {
+    "tools/codex_forensics.py": "fa2419b67bbd93a0229bf00f01fb373ccc5dedfbda3c7ccfc52d6d6c9ca5589b",
+    "tools/pass2_harden_accounting.py": "b7944a1b7aa4dfaa3e0ca98d42a4cb8318faa028d862b1571e941df69952f089",
+    "tools/pass3_finalize_laptop.py": "8589f6fda410b30a414297b580093152ff124973d6f35243b4f2e1c9cda4b3a8",
+    "tools/characterize_desktop_regimes.py": "d3770fcb7de671ef4b6287a0211a549d0324fe0bd3762e9938aab5bfccd5d92f",
+    "tools/compare_lane_structures.py": "5828023bd04cb3013dfc62ffb4496600f7884098ee076d8d3dcd1118d1a16c9b",
+    "tools/build_public_casebook.py": "8ff4c3a38a18564d2e8b693e2e91bdc8d7d575e1751ca98c24605bcd32c3cd01"
+  }
+}

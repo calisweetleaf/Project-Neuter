@@ -1,0 +1,17 @@
+[
+  {
+    "count": 0,
+    "note": "concurrent multi-stream observation of shared counter",
+    "type": "same_reset_pct_decrease_within_60s_new_primary"
+  },
+  {
+    "count": 24,
+    "note": "files containing multiple parallel turn streams (Pass 2)",
+    "type": "multi_turn_interleaved_sessions"
+  },
+  {
+    "note": "no token_count activity (operator idle)",
+    "range": "2026-07-15T06:09Z -> 2026-07-20T21:59Z",
+    "type": "activity_gap"
+  }
+]

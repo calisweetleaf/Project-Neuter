@@ -1,0 +1,23 @@
+{
+  "input": {
+    "candidate_rows": 643,
+    "cross_session_pair_offset_groups": 31
+  },
+  "measurement": "condensed_cross_session_sequence_runs",
+  "method": {
+    "candidate_width": 8,
+    "interpretation_boundary": "A run is a compact structural replay candidate, not a server-accounting conclusion.",
+    "run_identity": "same ordered session pair and same start-ordinal offset with consecutive source windows"
+  },
+  "result": {
+    "case2_runs": 0,
+    "condensed_runs": 31,
+    "longest_matched_snapshot_count": 387
+  },
+  "schema_version": 1,
+  "source": {
+    "relative_candidates": "outputs/desktop-replay-total-8-20260821/replay_sequence_candidates.jsonl",
+    "run_id": "desktop-replay-total-8-20260821",
+    "sha256": "36f68ca093e9d8b7eb866a88ce4f2ca33bfde3548b5b004e956f8e4e10e374f1"
+  }
+}

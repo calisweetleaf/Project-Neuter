@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "role_observations": 207741,
+    "same_session_transitions": 206697,
+    "strata": 23
+  },
+  "outputs": [
+    "reset_dynamics_summary.csv",
+    "reset_restamping_findings.md",
+    "reset_transition_audit.csv"
+  ],
+  "sources": {
+    "desktop": {
+      "bytes": 44335896,
+      "sha256": "71d1f5aba640da2726c4f6a283853b4cf7cc5e0980175b9b19317e1e1207ec49"
+    },
+    "laptop": {
+      "bytes": 55632780,
+      "sha256": "96547057e80f4aa5cd3f92e2da8a689c6485bffb1f43a554f4147c4eb879da58"
+    }
+  }
+}

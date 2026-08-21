@@ -1,0 +1,17 @@
+{
+  "files": {
+    "trajectory_observation_windows.jsonl": {
+      "bytes": 5930,
+      "sha256": "9030555458768e6dd4dd3b4a5e19d211c2f959457dd85ceec02393bb6d18494e"
+    },
+    "trajectory_overlap_pairs.jsonl": {
+      "bytes": 1807,
+      "sha256": "0f94bbe3f295fdd868389559c307ee8be008c9394fa29ebf8d0ac82b5e2c3981"
+    },
+    "trajectory_overlap_summary.json": {
+      "bytes": 1019,
+      "sha256": "c5542d409db5759b0c2d26520bea1917bad22af6cd38f3060d317f5a91b5ccbb"
+    }
+  },
+  "schema_version": 1
+}

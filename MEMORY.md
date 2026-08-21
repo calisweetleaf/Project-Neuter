@@ -523,7 +523,7 @@ At the end of this initial memory bootstrap:
 - `AGENTS.md` is being standardized as the project runtime/navigation surface;
 - full forensic execution has not yet produced the final investigative conclusion.
 
-Do not infer from this memory that any allegation against OpenAI has been
+Do not infer from this memory that any conclusion about OpenAI has been
 established.
 
 The project exists specifically to determine what the retained evidence proves.
@@ -900,6 +900,57 @@ No quota-cut and no no-cut conclusion is warranted from laptop alone.
 **Desktop gate:** desktop must NOT begin until the methodology revision
 (trajectory-identity-aware burn) is designed and operator-reviewed.
 
+---
+
+# August 21, 2026 — Desktop Inherited Pipeline Executed
+
+Operator direction replaced the desktop gate: execute the established pipeline
+against desktop without rerunning or changing laptop outputs. The active base
+runner was restored to its frozen laptop SHA-256 before continuation. Desktop
+base output `outputs/desktop-20260821-124639/` completed with verifier PASS.
+The inherited finalizer was parameterized for lane/source-run selection only.
+
+The first `outputs/desktop-final/` run exposed a real historical-schema
+compatibility condition: early records have null `limit_id` and `plan_type`.
+They are valid observed schema absences, not malformed intervals. The finalizer
+verification was changed to retain null identity components explicitly, and
+`outputs/desktop-final-v2/` completed with 4,681 valid intervals, 1,407
+rejections carrying reasons, and verifier PASS. Laptop outputs were not
+rerun or changed. The inherited finalizer's static laptop prose is not desktop
+interpretation; desktop regime conclusions must derive from the desktop ledger.
+
+---
+
+# August 21, 2026 — Laptop Trajectory Measurements: Replay Rule Reaches Review Boundary
+
+**Method:** Deterministic tools consumed only the retained Pass 1 compact
+ledger (`outputs/laptop-20260820-221938/accounting_events.jsonl`;
+SHA-256 `96547057e80f4aa5cd3f92e2da8a689c6485bffb1f43a554f4147c4eb879da58`).
+No raw evidence was modified and desktop was not read or run.
+
+1. **Exact-epoch start anchoring:**
+   `laptop-trajectory-identity-20260821` found 28 exact plain
+   codex/prolite/primary/10080 reset epochs. Seven first appear at the
+   observing session's first ledger event; 14/28 appear within 60 seconds;
+   others first appear up to 9,936.952 seconds later. This does not establish
+   universal restart-anchored reset creation.
+2. **Old-secondary overlap:** `laptop-old-secondary-overlap-20260821` found
+   23 exact reset epochs, 10 overlapping observation-window pairs, and up to
+   3 concurrent epochs. The nominal tuple cannot represent one trajectory.
+3. **Replay prototype:** The total-token signature (8 consecutive identical
+   `last_usage.total_tokens` snapshots across sessions) finds the known Case 2
+   replay; condensation recovers a 25-snapshot Case 2 run. It produces 644
+   corpus-wide cross-session structural runs (longest 2,327 snapshots). A
+   full-`last_usage` signature misses Case 2, so it cannot serve as the rule.
+
+**Decision implication:** The total-only structural rule is reproducible but
+does not itself prove every matched run is non-live accounting movement.
+Automatically excluding all 644 runs would be a material analytical policy,
+not a fact established by the retained telemetry. The revised burn estimator
+therefore remains unimplemented pending operator choice: strict exclusion,
+an as-yet-unavailable corroborator, or abstention from laptop burn slopes.
+Desktop remains blocked.
+
 **Preserved WHY for each change:**
 - per-stream → account-wide (Pass 3): same-reset oscillation + shared reset
   clusters. Then account-wide → trajectory-identity-insufficient (audit):
@@ -909,3 +960,444 @@ No quota-cut and no no-cut conclusion is warranted from laptop alone.
 - envelope estimator accepted → disputed (audit): 235 bridging intervals.
 - 63-reset scope stat: combined plain+bengalfox count, misattributed.
 - 2.05x harness ratio: nearest-rank artifact; conventional median 1.83x.
+
+# August 21, 2026 — Desktop Pipeline Completion + Historical Regime Constraint
+
+Desktop inherited-pipeline execution is now complete without changing either raw
+lane or rerunning laptop artifacts. The base compact ledger is
+`outputs/desktop-20260821-124639/`. Pass 3 finalizer v2 was mechanically PASS
+but its lane-generalized context loader had an indentation defect that reached
+only two files. `outputs/desktop-final-v3-context-fixed/` is the replacement:
+it loads all 222 desktop rollouts with `turn_context`, retains 4,681 valid and
+1,407 explicitly rejected intervals, and passes its verifier plus JSON/JSONL
+and SQLite integrity checks. Static inherited Pass 3 prose remains
+non-authoritative for desktop interpretation.
+
+The full Pass 2 diagnostic was then run as
+`outputs/desktop-pass2-v2-rejections-explicit/`. It has 3,801 primary and
+1,429 secondary intervals; its 131 cycle/zero-token rejections are preserved
+as explicit reasoned rows (129/2), rather than existing only as counters. Its
+pre-existing scope/capacity claims are superseded and are not desktop findings.
+
+`outputs/desktop-regime-characterization-20260821/` derives the actual desktop
+chronology from the compact ledger: the earliest observed regime is
+`(limit_id=null, plan_type=null, primary_window=299, secondary_window=10079)`,
+from 2025-10-02T03:03:54.815Z through 2025-10-30T11:19:44.507Z, 3,428 rows and
+8 sessions. It has 310 primary and 154 secondary integer-normalized reset
+epochs with 3,664/2,706 overlapping pairs and max 27/39 concurrent epochs.
+Existing replay context contains 31 condensed sequences (longest 387 matched
+snapshots). Therefore this earliest old desktop regime is historically real but
+not a clean counter-identity baseline for numerical entitlement/burn claims.
+The justified next task is structural cross-lane chronology comparison only;
+no automatic replay exclusion or aggregate-slope entitlement conclusion.
+
+# August 21, 2026 — Structural Cross-Lane Comparison Complete
+
+`outputs/cross-lane-structural-20260821/` compares only persisted desktop and
+laptop derived artifacts (validated JSON plus SHA/size manifest). It establishes
+that the desktop corpus directly retains an older 299/10079 dual-window regime
+before laptop evidence begins. It deliberately performs no raw reread, replay
+exclusion, burn recalculation, nominal-equivalence assertion, or entitlement
+claim. The earliest desktop candidate is structurally non-clean (heavy reset
+trajectory overlap, null limit/plan fields, replay context); laptop trajectory
+identity is independently unresolved. The project has reached a genuine
+operator decision surface: authorize a trajectory-identity/replay-admissibility
+methodology for numerical comparison, or retain the current structural finding
+as the defensible stopping point.
+
+# August 21, 2026 — Desktop Historical Measurement Completeness Repair
+
+The first direct desktop regime report summarized reset values and candidate
+session workload but did not itself persist the exact raw reset tuples or
+per-session workload rows, and Counter serialization omitted zero decreases.
+This was repaired without changing methodology or raw evidence.
+
+`outputs/desktop-regime-characterization-v3-tuples-workloads/` is now the
+active direct desktop report. It contains 6,352 exact raw limit/reset tuple
+rows (3,271 primary and 3,081 secondary) mapped to their integer-normalized
+trajectory epochs, plus eight individual session-workload rows. Counter
+movement uses an explicit three-way schema: primary 1,462 increases, 0
+decreases, 1,656 unchanged; secondary 973 increases, 0 decreases, 2,301
+unchanged. Its manifest verifies every derived artifact.
+
+`outputs/cross-lane-structural-v3-complete-desktop/` is the corresponding
+active structural comparison, linked to the v3 report. Older intermediate
+reports remain retained for provenance and are not overwritten.
+
+# August 21, 2026 — Public Investigation Boundary + Casebook Direction
+
+**Operator correction:** Project Neuter is public-facing. The methods,
+derived outputs, state surfaces, chronology, findings, and future human-facing
+casebook are intended for public use. The only non-public boundary is the
+actual retained raw installation content under
+`evidence/artifacts/laptop/**` and `evidence/artifacts/desktop/**`. Do not copy
+raw rollout bodies into any public report, visualization, screenshot annotation,
+or external release.
+
+**Next product direction:** do not begin another hardening/consolidation pass
+and do not optimize toward either a quota-cut or a no-cut conclusion. Build a
+deterministic evidence-to-human casebook/visualization layer over completed
+derived outputs. It should make concrete chronology, regime tuples,
+per-session workload, reset-trajectory overlap, replay/restamp context, and
+unresolved accounting semantics visible with direct source-artifact links and
+finding-status labels.
+
+**External public context:** screenshots of public Tibo/OpenAI statements or
+operator tweets are useful as a separate public context/provenance lane. They
+may establish what was publicly stated or observed on a date; they do not
+establish client telemetry semantics and must remain separate from the local
+empirical proof chain. They are not required to start the derived-output
+casebook. The case has no accusation/rebuttal posture: stone-cold facts,
+evidence before narrative.
+
+# August 21, 2026 — Thick Cross-Model Casebook Transition Prepared
+
+A wholly different model can now take the public casebook phase without relying
+on conversational context. The transition packet is
+`handoff/2026-08-21-public-casebook-transition/HANDOFF.md`; its adjacent
+`CHECKPOINT.json` contains machine-readable active output paths, raw-boundary
+paths, verifier anchors, structural-comparison status, and active-tool SHA-256
+values.
+
+The packet locks the next deliverable to a source-linked public
+evidence-to-human casebook and explicitly prevents task substitution into a new
+estimator, replay policy, laptop rerun, raw-evidence operation, or quota-cut
+claim. It contains the exact desktop-old and laptop-new structural findings,
+output topology, tool hazards, validation state, public/context policy, and
+required initial human views. It supplements the repository state machine; it
+does not replace AGENTS/STATUS/STATE/NOTEPAD/filetree/CONTEXT/MEMORY.
+
+# August 21, 2026 — Public Casebook v1 Built
+
+The locked casebook deliverable was built and validated in one pass.
+
+- Builder: `tools/build_public_casebook.py` — stdlib-only, deterministic,
+  fails loud. It consumes exactly the 13 named active artifacts from
+  CHECKPOINT.json (verified by hash before entry) plus public state surfaces,
+  and reads no raw evidence.
+- Product: `outputs/casebook-20260821/` with `index.html` (self-contained
+  static page, no JS/third-party deps), `casebook_data.json` (machine-
+  readable extract backing every rendered card), `manifest.json` (SHA-256 +
+  size of all inputs consumed and outputs produced).
+- Views: 1 chronology/regime map (8 desktop regimes chronological + July-12
+  laptop topology transition card); 2 concrete work view (8 earliest-regime
+  session workload rows, workload ≠ entitlement boundary stated);
+  3 counter topology view (nominal tuple → exact reset epoch → trajectory
+  chain; old-secondary overlap 10 pairs / max 3 concurrent / 23 epochs;
+  codex nominal anchoring table; desktop candidate 310/154 epochs with
+  3,664/2,706 overlap pairs); 4 replay/restamp view (laptop 644 runs /
+  longest 2,327; desktop 31 / 387; Case 2 provenance named; structural-only
+  label enforced); 5 finding-status/boundary view (NOT_PERFORMED /
+  NOT_ESTABLISHED, why-list, verification anchors, superseded-material
+  warning including the contaminated 8.180M vs 7.846M headline).
+- Rendering contract is code-enforced: every card = finding status + source
+  paths + measurement/tool name + interpretation boundary via one shared
+  `card()` renderer.
+- Validation: rerun determinism (byte-identical), JSON parse of both JSON
+  outputs, balanced section/table markup, zero `evidence/artifacts` strings
+  in HTML (raw boundary held), lane counts equal CHECKPOINT.json values
+  (69,489 / 4,743 / 58,161 / 4,681 valid / 1,407 rejected, PASS), key claim
+  probes found in rendered text.
+- One defect found and fixed during build: laptop token_count initially fell
+  back to `rollout_files_with_token_count` (446) because parse_stats nests
+  under `parse_stats.rollout`; corrected to `accounting.token_count_events`
+  (69,489) after checking run_summary structure.
+
+# August 21, 2026 — Casebook v1 Transition Verified
+
+After landing, the live state-machine phase was reconciled to **PUBLIC CASEBOOK
+V1 BUILT / OPERATOR REVIEW ACTIVE** in AGENTS, STATUS, STATE, and NOTEPAD.
+No casebook rendering or source measurement was changed during this check.
+
+Independent direct checks passed: all six checkpointed tool SHA-256 values
+match the live files; the checkpoint parses; the builder compiles; and every
+one of the then-current 13 `manifest.json` input hashes and both
+generated-output hashes and sizes matches disk. The static public page has no
+raw laptop/desktop artifact paths. Correction: it intentionally contains a
+reference to the disputed historical laptop estimator; the check established
+only that no new estimator or replay-exclusion policy was introduced. It
+retains the intentional boundary sentence that it makes neither a quota-cut nor
+a no-cut claim. The next action is operator review of `index.html`, not a
+rebuild or further methodology work.
+
+# August 21, 2026 — Public Casebook v1.1 Review Corrections
+
+Operator review identified bounded presentation and provenance defects, not a
+reason to reopen the investigation. V1.1 corrects only that set:
+
+- Section 2 now closes its workload paragraph before provenance details.
+- All absent telemetry identifiers render as `null / missing`, with an
+  explanation that this is absent retained-field data, not a literal `None`.
+- Chronology wording now says **observed rate-limit configurations**; it does
+  not promote first/last observations into regime-change instants.
+- The public framing has an ordinary-English `What this investigation found`
+  entry before forensic measurements: not a single clean counter; multiple
+  observed configurations, overlapping trajectories, and replay/restamp;
+  numerical old-vs-new entitlement comparison unsupported and previous
+  numerical estimate withdrawn; structural complexity established.
+- Case 2 now names its direct existing derived sources:
+  `outputs/laptop-20260820-221938/accounting_events.jsonl` and
+  `outputs/laptop-replay-runs-20260821/replay_runs.jsonl`. The builder validates
+  25 matching `last_usage.total_tokens` values from the Jul 20 source sequence
+  to the Jul 22 replayed session and emits only the sanitized session/time/
+  total facts in `casebook_data.json`; no raw rollout file is read or exposed.
+  The direct records support Case 2's replay/restamp classification, while the
+  broad 644/31 inventories remain structural candidates with no exclusion rule.
+
+The renderer now has 15 derived inputs, up from the original 13. It was rerun
+twice byte-identically after these corrections; markup nesting, five-card
+provenance coverage, 15-input/2-output manifest hashes and sizes, and the raw
+path boundary all passed. The current state is **PUBLIC CASEBOOK V1.1
+CORRECTED / OPERATOR REVIEW ACTIVE**. Next action remains operator review, not
+methodology, lane analysis, or numerical entitlement work.
+
+# August 21, 2026 — Pass 4 Consolidated Forensic Findings
+
+Operator explicitly replaced the public-casebook task lock: public presentation
+is frozen at v1.1 and the investigation is back in forensic mode. The required
+deliverable is a findings package with numbers, tables, plots, written
+conclusions, and inclusive/filtered sensitivity—not a methodology document and
+not a refusal to calculate because contamination exists.
+
+`tools/pass4_forensic_findings.py` was built and executed against only the two
+immutable Pass 1 accounting ledgers plus the persisted laptop/desktop replay-run
+inventories. It writes `outputs/forensic-pass4-20260821/`: Markdown report,
+CSV tables, JSONL audit rows, regime timeline, inclusive and filtered workload
+per displayed-percent SVGs, and a source SHA/size manifest.
+
+Measured baseline: 207,741 role observations, 25,820 exact raw reset epochs,
+13,956 locally monotonic same-session/exact-reset movement intervals, 22
+explicit decrease/zero-work fragment breaks, 14 observed configurations, and
+3 observed monotonic non-replay/non-duplicate 0→100 displayed-percent spans.
+The oldest desktop 299/10079 configuration contains 430,441,194 primary-event
+workload tokens across eight sessions.
+
+Pass 4 reports all locally monotonic intervals inclusively, then a named
+filtered sensitivity view removing only sessions in existing replay-run
+inventories and exact duplicate events. It does not silently discard either
+class and does not call remaining rows clean. The requested desktop-old
+secondary 10079 → laptop-new primary 10080 comparison is 40,748 → 846,246
+tokens per displayed percentage inclusive (20.768×), and 40,748 → 671,488
+filtered (16.479×). The report attaches the exact role/scope-equivalence
+boundary rather than withholding the numbers.
+
+The three strongest observed full displayed-percent spans are laptop
+codex/prolite primary-300, with 106,541,768, 53,877,488, and 57,658,564
+workload tokens respectively. They are non-replay/non-duplicate and monotonic,
+but their nominal stratum has 19 overlap pairs and maximum concurrency three;
+they remain full observed display spans, not a silently promoted account
+entitlement. Next is trajectory-level comparative envelope work from Pass 4,
+not a return to casebook work.
+
+# August 21, 2026 — Pass 5 Trajectory Envelopes and Clustered Bands
+
+Pass 5 is `tools/pass5_trajectory_envelopes.py`, which reads only persisted
+Pass 4 outputs. It groups local movement intervals by lane, label, plan, role,
+window, and **exact reset** into candidate trajectory envelopes. Exact reset is
+still not promoted into server scope or account identity: each envelope retains
+its overlap, concurrency, replay, and duplicate exposure state.
+
+The pass creates 1,015 candidate envelopes from 13,956 Pass 4 intervals and
+uses 1,000 deterministic cluster resamples at the session/reset-fragment level
+for each old/new comparison. This is a stronger uncertainty treatment than
+resampling individual adjacent interval rows. Results are in
+`outputs/forensic-pass5-trajectory-envelopes-20260821/trajectory_findings.md`,
+`trajectory_envelopes.csv`, `comparison_bootstrap_bands.csv`, and
+`comparison_ratio_bands.svg`; source hashes and repeated-build determinism
+passed.
+
+The requested desktop-old secondary 10079 → laptop-new primary 10080 ratio is
+20.77× inclusive with a 90% clustered band of **17.24–25.08×**, and 16.48×
+filtered with a band of **12.40–21.72×**. The bands quantify fragment
+heterogeneity; they do not erase the role/scope-equivalence boundary. Pass 5
+also confirms three exact-reset candidate envelopes containing full observed
+0→100 primary-300 fragments. Their multi-session envelope workload must be
+kept distinct from the individual full-fragment workload, so the report now
+shows both actual local-interval workload and separate slope ×100 rather than
+misnaming either as subscription capacity.
+
+# August 21, 2026 — Pass 6 Full-Span Fragment Topology
+
+`tools/pass6_full_span_fragment_topology.py` traced the only three Pass 4
+individual monotonic 0→100 displayed-percent fragments across every locally
+measured session fragment that shared their *exact* reset epoch. The pass reads
+only Pass 4/5 derived artifacts; it does not change a replay rule or reread raw
+evidence. It writes
+`outputs/forensic-pass6-full-span-fragment-topology-20260821/` with a Markdown
+finding, auditable CSV traces and topology summary, Gantt-like SVG, and source
+manifest.
+
+All three core spans are non-replay/non-duplicate under the existing named
+sensitivity flags, yet each shares its exact reset with concurrent work in
+other sessions: respectively 2, 4, and 13 measured session fragments;
+1, 4, and 52 temporal overlap pairs; and maximum concurrent fragments of 2, 3,
+and 8. The associated additional (parallel) local workload is 3,807,632
+(0.04× core), 62,621,945 (1.16× core), and 45,757,161 (0.79× core) tokens.
+This establishes a bounded numerical distinction: an individual observed 0→100
+span is real local workload, but neither it nor the sum of same-reset fragments
+is automatically a unique account-wide capacity. The result does **not** prove
+simultaneous server execution or settle server counter scope; it proves only
+that retained client observations overlap in time under the same exact reset.
+
+Pass 6 compiled, rebuilt byte-identically, and validated all three source
+hashes and named output presence. Its successor question is direct
+cross-session observational coherence: when same-reset fragments overlap, do
+their time-near displayed percentages behave as a shared snapshot or as
+divergent streams? That measurement must remain in derived ledgers and report
+both agreement and divergence rather than assume either semantics.
+
+# August 21, 2026 — Pass 7 Cross-Session Exact-Reset Coherence
+
+`tools/pass7_cross_session_coherence.py` consumes both persisted Pass 1
+accounting ledgers plus the two existing replay-run inventories. It measures
+cross-session pairs that share lane, nominal metadata, role, window, and an
+**exact reset** within 1/5/30/60 seconds. Its full five-second audit population
+is preserved as 543,748 derived JSONL rows; summary distributions, multi-session
+reset topology, a Markdown report, SVG histogram, and manifest live in
+`outputs/forensic-pass7-cross-session-coherence-20260821/`.
+
+The result is mixed, not binary. In the earliest desktop null/null regime,
+five-second pairs are strongly coherent without replay/duplicate exposure:
+primary 299/300 shows 84.7% exact displayed-percent agreement and 98.7% within
+one point (1,055 pairs); secondary 10079/10080 shows 93.9% exact agreement and
+100% within one point (1,036 pairs). Laptop Pro Lite inclusive observations
+are much more divergent and overwhelmingly replay-run exposed: primary 300m
+has a median absolute difference of 9 points (191,873 pairs; 188,962 replay
+exposed); primary 10080m median 2 (70,844; 68,160); secondary 10080m median 3
+(270,565; 267,595). The named replay/duplicate-filtered sensitivity leaves
+2,911 / 2,638 / 2,970 pairs and shifts their medians to zero, with 77.6% /
+99.5% / 88.6% within one displayed percentage point.
+
+This is a direct client-observation result only. Same percent near in time
+shows snapshots can be coherent across sessions; divergent percent under the
+same exact reset shows that exact reset equality does not force one visible
+counter state. Neither outcome establishes server scope, concurrency, or
+capacity. The large sensitivity swing quantifies why a replay policy must be
+reported rather than silently assumed. Pass 7 compiled, rebuilt byte-identically,
+and passed source hashes/output-presence validation.
+
+# August 21, 2026 — Pass 8 Four-View Contamination Sensitivity Ladder
+
+`tools/pass8_contamination_sensitivity.py` decomposed every Pass 4 local
+interval into neither / replay-only / duplicate-only / both exposure and ran
+four explicit workload-per-displayed-percent views: inclusive, replay-run
+sessions removed only, exact duplicates removed only, and both removed. It
+also attached 1,000 deterministic session/reset cluster bootstrap 90% bands to
+all four desktop-old/laptop-old/new comparisons. Outputs are in
+`outputs/forensic-pass8-contamination-sensitivity-20260821/`; every one of the
+13,956 intervals remains auditable in `interval_contamination_classification.csv`.
+
+For the requested desktop old-secondary 10079 → laptop new-primary 10080
+relation, old is 40,748 tokens/% in every view because the selected desktop
+rows have no named exposure. Laptop new is 846,246 inclusive (20.77×,
+90% 16.19–25.92×); 666,126 replay-removed (16.35×, 10.80–23.11×); 703,436
+duplicate-removed (17.26×, 13.81–21.95×); and 671,488 both removed (16.48×,
+11.27–24.05×). Removing replay-run exposure is the dominant movement; exact
+duplicate removal is a narrower, distinct influence. These are sensitivity
+measurements, not a selected entitlement conclusion. Pass 8 compiled, rebuilt
+byte-identically, and passed all source-manifest checks.
+
+# August 21, 2026 — Pass 9 Observed Topology Sensitivity
+
+Pass 9 classified every Pass 4 local interval by whether another session's
+same-exact-reset local interval overlapped its retained time span. Of 13,956
+intervals, 4,933 are observed-isolated and 9,023 observed-overlapped. The
+requested desktop old-secondary rows are all observed-isolated; laptop-new
+splits into 146 isolated and 3,794 overlapped inclusive rows. The isolated-only
+old-secondary → new-primary comparison is 60.86× (90% cluster band
+24.11–127.53×) inclusive and 60.51× (29.04–134.24×) both contamination
+conditions removed. There is no old observed-overlapped comparator, so no
+ratio is fabricated for that row. This is a topology sensitivity, not proof
+that isolation means a unique server counter. Pass 9 deterministic rebuild and
+source-manifest verification passed.
+
+# August 21, 2026 — Pass 10 Reported Reset Restamping
+
+Pass 10 measured the reset serialization field itself between consecutive
+same-session derived-ledger observations. Old desktop null/null primary-299 and
+secondary-10079 each have 3,420 transitions: 48.7% advance reset by the same
+amount as observation time while remaining seconds stay stable, only 0.1% keep
+the reset fixed, and the median absolute remaining-time change is 3s. Laptop
+Pro Lite is mixed: primary-300 is 18.6% restamped / 79.7% fixed; primary-10080
+42.7% restamped / 48.4% fixed; secondary-10080 18.7% restamped / 80.9% fixed.
+
+This directly invalidates treating raw exact reset-field equality/inequality as
+unqualified trajectory identity, particularly for old desktop. It does not
+invalidate observed local workload intervals or the reported numerical
+sensitivity ladders; it changes the meaning of their reset partition. Further
+identity/scope work must use measured reset dynamics rather than a raw reset
+epoch key. Tool, audit, report, and source manifest are at
+`outputs/forensic-pass10-reset-restamping-20260821/`; deterministic rebuild
+passed.
+
+# August 21, 2026 — Pass 11 Interval Reset-Dynamics Sensitivity
+
+Pass 11 joins measured Pass 10 same-session reset-transition behavior to every
+existing Pass 4 local interval without replacing the Pass 4 partition. Of
+13,956 intervals: 7,585 are fixed-only, 35 restamped-only, 3,104 mixed/other,
+and 3,232 have no contained transition. The selected old desktop-secondary
+intervals all fall in mixed/other, where the old-secondary → laptop-new-primary
+relation is 15.37× inclusive (90% 10.67–21.50×) and 14.62× both-removal
+(8.72–22.72×). There is no old comparator in fixed-only/restamped-only/no-
+internal-transition classes, so no ratio is fabricated. This preserves numeric
+comparison where evidence classes overlap while preventing unqualified raw-reset
+identity claims. Pass 11 deterministic rebuild/source validation passed.
+
+# August 21, 2026 — Pass 12 Raw-Reset-Independent Session Continuity
+
+Pass 12 reconstructed local monotonic percentage intervals within a session and
+nominal stratum without using raw reset epoch as a partition. It preserves 289
+visible percentage-decrease breaks. The requested old-secondary → new-primary
+relation reverses under this raw-reset-independent sensitivity: old 3,531,252
+versus new 1,214,818 tokens/% = 0.34× inclusive (90% session band 0.20–0.70)
+and 0.27× both replay/duplicate removed (0.14–0.61). This does not establish
+that the old counter had greater entitlement: session continuity can bridge an
+unobserved reset. Together with Pass 10, it proves raw reset partition choice
+materially determines the numerical result and must not be silently privileged.
+
+# August 21, 2026 — Pass 13 Consolidated Local-Accounting Finding
+
+Pass 13 consolidates the signed result rather than adding another estimator.
+The six-row matrix makes the central result explicit: raw-reset-keyed and
+matched-dynamics views produce laptop-new higher ratios (14.62×–20.77×), while
+raw-reset-independent session continuity produces desktop-old higher values
+(0.27×–0.34×). Thus local telemetry does not support the direction of an
+entitlement comparison. It does support structural change, high historical
+workload, replay/overlap, and reset-field restamping. The exact resolution
+requirements are authoritative server scope/reset semantics, controlled known-
+boundary experiment, or joined server usage/quota records.
+
+# August 21, 2026 — Pass 4–13 Continuity Audit
+
+All ten forensic output packages, their declared output artifacts, active pass tools, and the ten mandated state surfaces were mechanically checked after Pass 13. This validates repository continuity, not the superseded numerical entitlement claim.
+
+# August 21, 2026 — Operator Correction: Local Script-Only Completion Before Any Ingestion
+
+Operator corrected the proposed next branch. Do **not** ingest screenshots,
+tweets, Tibo statements, official documentation, or any other external/public
+material yet. Screenshots are a last contextual layer and are weaker for the
+quota-accounting question than the retained telemetry. Continue entirely inside
+the existing casefile using deterministic scripts and cross-reference outputs
+until the local corpus has been fully analyzed. Visuals are allowed only as
+script-generated analytical outputs from derived data—not public casebook work,
+not screenshot ingestion, and not a substitute for remaining measurement.
+
+# August 21, 2026 — Pass 14 Scripted Derived-Ledger Coverage Inventory
+
+Pass 14 inventories both derived Pass 1 accounting ledgers and cross-references
+all flattened field tokens against active forensic scripts. It finds 69,489
+laptop events / 58,161 desktop events, 27 flattened field paths per lane, and
+no field path without an active-script lexical touchpoint. This is a coverage
+check, not proof each field's semantics are resolved. It establishes that the
+next internal product may be an analytical visual/cross-reference layer rather
+than screenshot/public work; screenshots remain deferred.
+
+# August 21, 2026 — Laptop-Move Handoff Written
+
+Root `HANDOFF.md` now captures current Pass 13/14 state, operator evidence order, raw boundary, next internal visual action, and VS Code push preflight.
+
+# August 21, 2026 — Git Remote Diagnostic
+
+Read-only live check: `origin/main` remains `da22af1`; local HEAD is `91c743e`, one commit ahead and zero behind. The local commit contains Pass 8/9; later work remains uncommitted. A VS Code pull prompt is not evidence of remote work; commit current public scope then push normally.
+
+**GitHub-size publishing exception:** the complete Pass 7 five-second pair audit (`coherence_pairs_5s.jsonl`, 243.32 MB) remains locally retained but is intentionally excluded from GitHub because of the 100 MB hard limit. It is documented by `outputs/forensic-pass7-cross-session-coherence-20260821/PUBLISHING_EXCEPTION.md`; this is transport-only, never analytical exclusion.

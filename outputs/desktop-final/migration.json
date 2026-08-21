@@ -1,0 +1,15 @@
+{
+  "context_at_boundary": "first file session_meta cli_version=0.144.1, turn_context model=gpt-5.6-sol, multi_agent_version=v2",
+  "description": "NOT an instantaneous flip: old (300-primary) and new (10080-primary) structures coexist in wall-clock time across 7 live files for ~77 minutes; corpus-wide server-side regime change.",
+  "files_new_only": 1,
+  "files_old_only": 202,
+  "first_new_10080_primary": "2026-08-05T02:16:35Z",
+  "first_new_epoch": 1785896195.947,
+  "last_old_300_primary": "2026-06-05T05:27:28Z",
+  "last_old_epoch": 1780637248.101,
+  "limit_id_at_boundary": "codex",
+  "plan_type_at_boundary": "prolite",
+  "propagation_seconds": -5258947.8,
+  "straddling_files": 0,
+  "straddling_files_detail": []
+}

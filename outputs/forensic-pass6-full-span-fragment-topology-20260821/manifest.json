@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "session_fragments": 19,
+    "summaries": 3,
+    "target_resets": 3
+  },
+  "outputs": [
+    "full_span_fragment_findings.md",
+    "full_span_topology_summary.csv",
+    "full_span_fragments.svg",
+    "fragment_traces.csv"
+  ],
+  "sources": {
+    "pass4_full_spans": {
+      "bytes": 829,
+      "sha256": "ed59e2b3fcc047b72a75abd358ae2b55ee409c870c57212f50a32fdef38971ae"
+    },
+    "pass4_intervals": {
+      "bytes": 6814454,
+      "sha256": "6d4ed40825b71167d0a39d485056ee6e4041cd02c6f723038fa5b30ba56d8003"
+    },
+    "pass5_envelopes": {
+      "bytes": 174184,
+      "sha256": "ea44c7cc8d768c23afd0b5574d8c060e925538b49001ddfa215178097e17e177"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "conclusion": "NEW primary is NOT per-stream. Both weekly counters are account-wide; concurrent multi-stream client observation produces same-reset pct oscillation and jittered reset values. Evidence: reset clusters shared across files, models, and multi_agent modes; same-second 74<->75 oscillation at fixed reset.",
+  "correction_note": "Pass 2 'per-stream weekly' description was WRONG and is superseded by this report.",
+  "new_primary_10080_bengalfox": {
+    "description": "separate named-limit stratum (limit_id=codex_bengalfox, limit_name=GPT-5.3-Codex-Spark); excluded from general comparisons",
+    "raw_reset_values": 1695,
+    "reset_clusters_120s": 69,
+    "uses_per_cluster_range": "10-173"
+  },
+  "new_primary_10080_codex_only": {
+    "description": "account-wide weekly counter, shared reset boundary with jitter up to 120s; observed concurrently by multiple client streams",
+    "raw_reset_values": 35,
+    "reset_clusters_120s": 12,
+    "same_reset_pct_decreases_60s": null,
+    "top_cluster_uses": 7634
+  },
+  "old_secondary_10080": {
+    "description": "account-wide weekly counter, shared reset boundary with small jitter (<=18s)",
+    "raw_reset_values": 63,
+    "reset_clusters_120s": 26,
+    "same_reset_pct_regressions_global": null,
+    "top_cluster_uses": 7106
+  }
+}

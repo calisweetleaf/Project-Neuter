@@ -1,0 +1,77 @@
+{
+  "builder": "tools/build_public_casebook.py",
+  "builder_contract": "consumes only named active derived artifacts + public state surfaces; renders OBSERVED/DERIVED/UNRESOLVED cards with source paths, measurement names, and interpretation boundaries; makes no numerical entitlement claim",
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "inputs_consumed": {
+    "outputs/cross-lane-structural-v3-complete-desktop/structural_comparison.json": {
+      "sha256": "129f94309f9d4d7e1173e0154aac19ea65307a1d065ae97cd88d8314267665e6",
+      "size": 6445
+    },
+    "outputs/desktop-20260821-124639/run_summary.json": {
+      "sha256": "3fdba9e05ad651077b590c0b76ec8f4d807e96199a610bd8b09b9460baa0b116",
+      "size": 15472
+    },
+    "outputs/desktop-20260821-124639/verification.json": {
+      "sha256": "5f17697f990e6a9af8fbc728a1016bbe69cc438a33a7f89c65729bbd82b3cd69",
+      "size": 1035
+    },
+    "outputs/desktop-final-v3-context-fixed/verification.json": {
+      "sha256": "5cd3d22efaa3af0104c4e16190b36dc2a4926edef4aca7a8a57ec496c5771620",
+      "size": 1754
+    },
+    "outputs/desktop-regime-characterization-v3-tuples-workloads/desktop_earliest_session_workloads.json": {
+      "sha256": "13744c181e87fd32d3949f35e32fff61dc50c09e9c8c7f24dd8e372ef553da1e",
+      "size": 3623
+    },
+    "outputs/desktop-regime-characterization-v3-tuples-workloads/desktop_regime_inventory.json": {
+      "sha256": "eded3b682a0d1ba4a1c3fea42dabf836cc140bc944aa590d1e47f615e81030c8",
+      "size": 4945
+    },
+    "outputs/desktop-regime-characterization-v3-tuples-workloads/desktop_regime_summary.json": {
+      "sha256": "51c5818a6270829dcd5d8c5338b0942d8c132d7d6e5a99986df1e9893399ba94",
+      "size": 2723
+    },
+    "outputs/desktop-replay-runs-20260821/replay_run_summary.json": {
+      "sha256": "a47ee8ff65e515ebccab2fa3023ab34d7b6e0acd1ca11e6719d559e9cb893086",
+      "size": 805
+    },
+    "outputs/laptop-20260820-221938/accounting_events.jsonl": {
+      "sha256": "96547057e80f4aa5cd3f92e2da8a689c6485bffb1f43a554f4147c4eb879da58",
+      "size": 55632780
+    },
+    "outputs/laptop-20260820-221938/run_summary.json": {
+      "sha256": "d952c33b0b74172abda6e90393ac3f5f34a5b3033b81677480923d6708c65b7d",
+      "size": 13254
+    },
+    "outputs/laptop-20260820-221938/verification.json": {
+      "sha256": "19279f4f13d4e9b5cbf818d80d2d6108349cfe2039c3bce7089c4b8b96db5539",
+      "size": 1033
+    },
+    "outputs/laptop-old-secondary-overlap-20260821/trajectory_overlap_summary.json": {
+      "sha256": "c5542d409db5759b0c2d26520bea1917bad22af6cd38f3060d317f5a91b5ccbb",
+      "size": 1019
+    },
+    "outputs/laptop-replay-runs-20260821/replay_run_summary.json": {
+      "sha256": "05438554f460cef8d07e1574c1b0234da5d240367e68decbed8df43666c4be22",
+      "size": 813
+    },
+    "outputs/laptop-replay-runs-20260821/replay_runs.jsonl": {
+      "sha256": "621162805e254681574b65e2ba85aaeefe948b6d9bacc86283e7fc4a80060804",
+      "size": 381845
+    },
+    "outputs/laptop-trajectory-identity-20260821/trajectory_start_anchoring.json": {
+      "sha256": "bf09b400b7fef7d73966198bc08640c7c859fa1a0f42884c0e277e43ca0ee782",
+      "size": 5748
+    }
+  },
+  "outputs_produced": {
+    "casebook_data.json": {
+      "sha256": "8946a0c7fd177f120b8226e879a5b148d4f8b0f0157cf3457c2131ea7aa75078",
+      "size": 14060
+    },
+    "index.html": {
+      "sha256": "5a52cd7052ac2ab682093868f45f152a4e6a683cbf9771b30a2f19265a19a616",
+      "size": 16748
+    }
+  }
+}

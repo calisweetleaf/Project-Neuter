@@ -1,0 +1,16 @@
+{
+  "INFERRED": [
+    "parallel agent/turn execution streams each observe the shared account-wide counter; client-side reads are not serialized"
+  ],
+  "OBSERVED": [
+    "token_count observations interleave across multiple concurrent turns within one session file",
+    "same-reset used_percent oscillates within the same second (74<->75 observed) at a fixed reset value",
+    "total_token_usage cumulative snapshots from different streams interleave out of order",
+    "24 laptop files contain multiple turn streams (Pass 2)"
+  ],
+  "not_established": [
+    "per-turn independent rate-limit entitlements",
+    "accounting manipulation"
+  ],
+  "strongest_defensible": "Concurrent multi-stream client observation of a shared account-wide counter, with interleaved per-request usage deltas in the same file."
+}

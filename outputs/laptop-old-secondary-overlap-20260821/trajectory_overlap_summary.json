@@ -1,0 +1,29 @@
+{
+  "input": {
+    "exact_reset_epochs": 23,
+    "malformed_matching_rows": 0,
+    "matched_observations": 24684
+  },
+  "measurement": "exact_reset_epoch_observation_window_overlap",
+  "method": {
+    "interpretation_boundary": "Overlap falsifies a single trajectory for the nominal tuple over the observed interval; it does not establish account scope or server-side counter semantics.",
+    "trajectory_identity": "exact reset epoch within target nominal tuple",
+    "window": "minimum to maximum retained observation timestamp per exact reset epoch"
+  },
+  "result": {
+    "max_concurrent_exact_epochs": 3,
+    "overlapping_epoch_pairs": 10
+  },
+  "schema_version": 1,
+  "source": {
+    "relative_ledger": "outputs/laptop-20260820-221938/accounting_events.jsonl",
+    "run_id": "laptop-20260820-221938",
+    "sha256": "96547057e80f4aa5cd3f92e2da8a689c6485bffb1f43a554f4147c4eb879da58"
+  },
+  "target": {
+    "limit_id": "codex",
+    "plan_type": "prolite",
+    "role": "secondary",
+    "window_minutes": 10080
+  }
+}

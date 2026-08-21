@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "comparison_rows": 32,
+    "local_intervals": 13956,
+    "observed_isolated": 4933,
+    "observed_overlapped": 9023,
+    "strata_rows": 120
+  },
+  "outputs": [
+    "comparison_topology_bands.svg",
+    "comparison_topology_sensitivity.csv",
+    "interval_topology_classification.csv",
+    "topology_sensitivity_findings.md",
+    "topology_sensitivity_ladder.csv"
+  ],
+  "sources": {
+    "pass4_intervals": {
+      "bytes": 6814454,
+      "sha256": "6d4ed40825b71167d0a39d485056ee6e4041cd02c6f723038fa5b30ba56d8003"
+    },
+    "pass8_ladder": {
+      "bytes": 4029,
+      "sha256": "81bedc47c5fc5c71c57af74924ad45cb8d92e61b91ec4c1763d8b8f4eac763f9"
+    }
+  }
+}

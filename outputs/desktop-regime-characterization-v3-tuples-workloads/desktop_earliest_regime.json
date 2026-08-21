@@ -1,0 +1,53 @@
+{
+  "assessment": "The earliest observed desktop rate-limit regime is structurally identified. Its numerical burn rows require trajectory identity assessment before use as a baseline; this report supplies that assessment without producing cross-device synthesis.",
+  "first_observed_at": "2025-10-02T03:03:54.815Z",
+  "identity": {
+    "limit_id": null,
+    "plan_type": null,
+    "primary_window_minutes": 299,
+    "secondary_window_minutes": 10079
+  },
+  "last_observed_at": "2025-10-30T11:19:44.507Z",
+  "observations": 3428,
+  "replay_context": {
+    "boundary": "cross-session structural candidates, not an automatic exclusion policy.",
+    "condensed_runs": 31,
+    "longest_matched_snapshot_count": 387,
+    "source_run": "desktop-replay-runs-20260821"
+  },
+  "session_workload_artifact": "desktop_earliest_session_workloads.json",
+  "session_workload_last_usage_total": {
+    "boundary": "whole-session totals for sessions that contain the candidate regime; a session may contain other observed structures.",
+    "max": 120767493.0,
+    "mean": 53867929.625,
+    "median": 42094694.0,
+    "min": 0.0,
+    "n": 8,
+    "sum": 430943437.0
+  },
+  "target_sessions": 8,
+  "trajectory_overlap": {
+    "primary": {
+      "counter_movement": {
+        "decreases": 0,
+        "increases": 1462,
+        "unchanged": 1656
+      },
+      "exact_raw_reset_tuples": 3271,
+      "integer_normalized_reset_epochs": 310,
+      "max_concurrent_epochs": 27,
+      "overlapping_epoch_pairs": 3664
+    },
+    "secondary": {
+      "counter_movement": {
+        "decreases": 0,
+        "increases": 973,
+        "unchanged": 2301
+      },
+      "exact_raw_reset_tuples": 3081,
+      "integer_normalized_reset_epochs": 154,
+      "max_concurrent_epochs": 39,
+      "overlapping_epoch_pairs": 2706
+    }
+  }
+}

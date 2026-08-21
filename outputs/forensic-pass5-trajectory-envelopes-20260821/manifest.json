@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "comparison_bands": 8,
+    "full_observed_envelopes": 3,
+    "intervals": 13956,
+    "trajectory_envelopes": 1015
+  },
+  "outputs": [
+    "comparison_bootstrap_bands.csv",
+    "trajectory_envelopes.csv",
+    "comparison_ratio_bands.svg",
+    "trajectory_findings.md"
+  ],
+  "sources": {
+    "cross_regime_comparisons.csv": {
+      "bytes": 1656,
+      "sha256": "10381ec2b4f79d15d8bff5abf9952b0d0bb546fe5f19895b18ba954383a8db11"
+    },
+    "full_span_candidates.csv": {
+      "bytes": 829,
+      "sha256": "ed59e2b3fcc047b72a75abd358ae2b55ee409c870c57212f50a32fdef38971ae"
+    },
+    "local_intervals.jsonl": {
+      "bytes": 6814454,
+      "sha256": "6d4ed40825b71167d0a39d485056ee6e4041cd02c6f723038fa5b30ba56d8003"
+    },
+    "trajectory_topology.csv": {
+      "bytes": 1240,
+      "sha256": "0c4d4854f32571e1489814c5d2458731ce0a4a650fa390fb89bba0cc1c0f4b49"
+    }
+  }
+}

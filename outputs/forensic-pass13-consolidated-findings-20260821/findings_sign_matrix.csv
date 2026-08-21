@@ -1,0 +1,7 @@
+family,partition,contamination_view,ratio,direction,band,observations,blocker
+Pass 4 raw-reset keyed,raw reported reset field,inclusive,20.7679,laptop-new higher,Pass 5: 17.24–25.08×,"150 / 3,940 intervals",raw reset field can restamp
+Pass 4 raw-reset keyed,raw reported reset field,replay+duplicate removed,16.4791,laptop-new higher,Pass 5: 12.40–21.72×,150 / 671 intervals,raw reset field can restamp
+Pass 11 matched reset dynamics,mixed/other transitions only,inclusive,15.37247018089446,laptop-new higher,10.67–21.50×,150 / 1044 intervals,does not establish server scope
+Pass 11 matched reset dynamics,mixed/other transitions only,replay+duplicate removed,14.619115177805877,laptop-new higher,8.72–22.72×,150 / 313 intervals,does not establish server scope
+Pass 12 session continuity,no raw reset partition,inclusive,0.3440190556434215,desktop-old higher,0.20–0.70×,102 / 3155 intervals,can bridge unobserved reset
+Pass 12 session continuity,no raw reset partition,replay+duplicate removed,0.27058477555986393,desktop-old higher,0.14–0.61×,102 / 523 intervals,can bridge unobserved reset

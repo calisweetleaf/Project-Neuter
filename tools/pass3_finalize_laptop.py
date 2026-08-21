@@ -110,31 +110,38 @@ def family_of(model: Optional[str]) -> str:
 # context loading (streamed)
 # ---------------------------------------------------------------------------
 
-def load_turn_timelines(root: Path) -> Dict[str, List[Tuple[float, str, str, str]]]:
+def load_turn_timelines(root: Path, lane_name: str) -> Dict[str, List[Tuple[float, str, str, str]]]:
     """file -> sorted [(ts, model, multi_agent_version, turn_id)] from turn_context."""
     out: Dict[str, List[Tuple[float, str, str, str]]] = {}
-    lane = root / "evidence" / "artifacts" / "laptop" / "sessions"
-    for f in sorted(lane.rglob("rollout-*.jsonl")):
-        rel = f"sessions/{f.relative_to(lane)}"
-        rows: List[Tuple[float, str, str, str]] = []
-        for line in open(f, "rb"):
-            txt = line.decode("utf-8", errors="replace")
-            if '"turn_context"' not in txt:
-                continue
-            try:
-                r = json.loads(txt)
-            except json.JSONDecodeError:
-                continue
-            if r.get("type") != "turn_context":
-                continue
-            pl = r.get("payload") or {}
-            ts = iso_to_epoch(r.get("timestamp"))
-            if ts:
-                rows.append((ts, pl.get("model"), pl.get("multi_agent_version"),
-                             pl.get("turn_id")))
-        if rows:
-            rows.sort()
-            out[rel] = rows
+    lane_root = root / "evidence" / "artifacts" / lane_name
+    # Laptop stores rollouts under sessions/YYYY/MM/DD; desktop stores them
+    # directly under YYYY/MM/DD.  Preserve the Pass 1 ledger's lane-relative
+    # file identity in either layout.
+    bases = [lane_root / "sessions"] if (lane_root / "sessions").is_dir() else [
+        path for path in sorted(lane_root.iterdir()) if path.is_dir()
+    ]
+    for base in bases:
+        for f in sorted(base.rglob("rollout-*.jsonl")):
+            rel = str(f.relative_to(lane_root))
+            rows: List[Tuple[float, str, str, str]] = []
+            for line in open(f, "rb"):
+                txt = line.decode("utf-8", errors="replace")
+                if '"turn_context"' not in txt:
+                    continue
+                try:
+                    r = json.loads(txt)
+                except json.JSONDecodeError:
+                    continue
+                if r.get("type") != "turn_context":
+                    continue
+                pl = r.get("payload") or {}
+                ts = iso_to_epoch(r.get("timestamp"))
+                if ts:
+                    rows.append((ts, pl.get("model"), pl.get("multi_agent_version"),
+                                 pl.get("turn_id")))
+            if rows:
+                rows.sort()
+                out[rel] = rows
     return out
 
 def load_events(pass1_dir: Path) -> List[Dict[str, Any]]:
@@ -147,13 +154,14 @@ def load_events(pass1_dir: Path) -> List[Dict[str, Any]]:
 # main
 # ---------------------------------------------------------------------------
 
-def main(root: Path, out_dir: Path) -> Dict[str, Any]:
+def main(root: Path, out_dir: Path, lane_name: str = "laptop",
+         pass1_run_name: str = PASS1_RUN) -> Dict[str, Any]:
     t0 = time.time()
-    pass1_dir = root / "outputs" / PASS1_RUN
+    pass1_dir = root / "outputs" / pass1_run_name
     out_dir.mkdir(parents=True, exist_ok=True)
 
     events = load_events(pass1_dir)
-    timelines = load_turn_timelines(root)
+    timelines = load_turn_timelines(root, lane_name)
     n_events = len(events)
 
     # ---------- duplicate detection ----------
@@ -662,8 +670,11 @@ def main(root: Path, out_dir: Path) -> Dict[str, Any]:
     rej_rows = len(rejected_rows)
     checks["valid_rows_positive"] = {"passed": valid_rows > 0, "rows": valid_rows}
     checks["all_valid_identity_fields"] = {
-        "passed": all(iv.get("limit_id") and iv.get("plan_type")
-                      and iv.get("role") and iv.get("window_minutes")
+        # Older desktop records legitimately omit limit_id and plan_type.
+        # Their absence remains explicit in the identity tuple; do not reject
+        # an otherwise well-formed observed interval solely for unavailable
+        # metadata.
+        "passed": all(iv.get("role") and iv.get("window_minutes") is not None
                       and iv.get("request_tokens", 0) > 0
                       and iv.get("delta_pct", 0) > 0 for iv in valid),
         "rows": valid_rows,
@@ -787,7 +798,7 @@ def main(root: Path, out_dir: Path) -> Dict[str, Any]:
     for k, v in {
         "case_id": CASE_ID, "run_id": out_dir.name,
         "tool": TOOL, "version": VERSION,
-        "pass1_run": PASS1_RUN,
+        "pass1_run": pass1_run_name,
         "events": n_events,
         "valid_intervals": valid_rows,
         "rejected_intervals": rej_rows,
@@ -801,10 +812,10 @@ def main(root: Path, out_dir: Path) -> Dict[str, Any]:
     summary = {
         "case_id": CASE_ID, "tool": TOOL, "version": VERSION,
         "run_id": out_dir.name,
-        "pass1_run": PASS1_RUN,
+        "pass1_run": pass1_run_name,
         "generated": epoch_to_iso(time.time()),
         "duration_seconds": round(time.time() - t0, 1),
-        "laptop_evidence_span": {
+        "evidence_span": {
             "first_event": epoch_to_iso(min(e["ts_epoch"] for e in events if e["ts_epoch"])),
             "last_event": epoch_to_iso(max(e["ts_epoch"] for e in events if e["ts_epoch"])),
         },
@@ -849,13 +860,18 @@ def parse_args(argv=None):
     ap = argparse.ArgumentParser(description="Project Neuter Pass 3 finalize")
     ap.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     ap.add_argument("--run-id", type=str, default=None)
+    ap.add_argument("--lane", choices=("laptop", "desktop"), default="laptop")
+    ap.add_argument("--source-run", type=str, default=None,
+                    help="Pass 1 output directory name; defaults to the canonical laptop run or latest supplied desktop run")
     return ap.parse_args(argv if argv is not None else sys.argv[1:])
 
 if __name__ == "__main__":
     args = parse_args()
-    rid = args.run_id or ("laptop-final-" + time.strftime("%Y%m%d-%H%M%S", time.gmtime()))
+    default_source = PASS1_RUN if args.lane == "laptop" else "desktop-20260821-124639"
+    source_run = args.source_run or default_source
+    rid = args.run_id or (f"{args.lane}-final-" + time.strftime("%Y%m%d-%H%M%S", time.gmtime()))
     out = args.root / "outputs" / rid
-    s = main(args.root, out)
+    s = main(args.root, out, args.lane, source_run)
     print(json.dumps({
         "run_id": rid,
         "valid": s["counts"]["valid_intervals"],

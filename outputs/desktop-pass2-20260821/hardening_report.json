@@ -1,0 +1,419 @@
+{
+  "anchors": {
+    "3d_after": {
+      "events": 0,
+      "primary_burn": {
+        "n": 0
+      },
+      "primary_intervals": 0,
+      "secondary_burn": {
+        "n": 0
+      },
+      "secondary_intervals": 0
+    },
+    "3d_before": {
+      "events": 0,
+      "primary_burn": {
+        "n": 0
+      },
+      "primary_intervals": 0,
+      "secondary_burn": {
+        "n": 0
+      },
+      "secondary_intervals": 0
+    },
+    "7d_after": {
+      "events": 0,
+      "primary_burn": {
+        "n": 0
+      },
+      "primary_intervals": 0,
+      "secondary_burn": {
+        "n": 0
+      },
+      "secondary_intervals": 0
+    },
+    "7d_before": {
+      "events": 0,
+      "primary_burn": {
+        "n": 0
+      },
+      "primary_intervals": 0,
+      "secondary_burn": {
+        "n": 0
+      },
+      "secondary_intervals": 0
+    }
+  },
+  "burn_envelope_primary_prolite_new_weekly_nospark": {
+    "n": 0
+  },
+  "burn_envelope_secondary_prolite_old_weekly_nospark": {
+    "iqr": 0.0,
+    "max": 799689.0,
+    "mean": 799689.0,
+    "median": 799689.0,
+    "min": 799689.0,
+    "n": 1,
+    "p10": 799689.0,
+    "p25": 799689.0,
+    "p75": 799689.0,
+    "p90": 799689.0,
+    "stdev": null
+  },
+  "burn_primary_prolite_300": {
+    "n": 0
+  },
+  "burn_primary_prolite_new_weekly_nospark": {
+    "n": 0
+  },
+  "burn_secondary_prolite_old_weekly_nospark": {
+    "n": 0
+  },
+  "burn_validity": {
+    "rejected_primary": {
+      "cycle_boundary": 118,
+      "zero_tokens": 1
+    },
+    "rejected_secondary": {
+      "cycle_boundary": 11,
+      "zero_tokens": 1
+    },
+    "rejection_sample": [],
+    "valid_primary_intervals": 3801,
+    "valid_secondary_intervals": 1429
+  },
+  "capacity": {},
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "duplicates": {
+    "counter_regressions": 13,
+    "dup_rows_by_day_top": [
+      [
+        "2026-03-14",
+        118
+      ],
+      [
+        "2026-01-15",
+        63
+      ],
+      [
+        "2026-03-25",
+        4
+      ]
+    ],
+    "dup_rows_by_file_top": [
+      [
+        "2026/03/13/rollout-2026-03-13T20-28-41-019ce9f5-bc80-7e92-8600-7b663d5cee87.jsonl",
+        59
+      ],
+      [
+        "2026/01/14/rollout-2026-01-14T21-55-07-019bbfca-f352-7f71-a5e6-dab0d61d0583.jsonl",
+        32
+      ],
+      [
+        "2026/03/25/rollout-2026-03-25T13-00-59-019d2628-2965-7532-ad0d-b5e95af4bb2b.jsonl",
+        1
+      ],
+      [
+        "2026/03/25/rollout-2026-03-25T13-10-57-019d2631-47f9-7b53-82f5-d3a4af283db4.jsonl",
+        1
+      ]
+    ],
+    "exact_duplicate_extra_rows": 93,
+    "exact_duplicate_signatures": 92,
+    "percent_regressions": 1086,
+    "repeated_cumulative_states": 28569
+  },
+  "duration_seconds": 11.6,
+  "estimator_defensibility": {
+    "envelope": "Assumes a single account-wide counter with stale/racy reads below running max. Not evidence-backed; reported for comparison only.",
+    "per_stream": "Within-turn pct streams are near-monotonic; turnId is the only observable scope carrier; merging parallel streams is invalid."
+  },
+  "events_loaded": 58161,
+  "generated": "2026-08-21T13:08:48Z",
+  "harness": {
+    "after": {
+      "cache_ratio": {
+        "iqr": 0.0,
+        "max": 0.9,
+        "mean": 0.9,
+        "median": 0.9,
+        "min": 0.9,
+        "n": 1,
+        "p10": 0.9,
+        "p25": 0.9,
+        "p75": 0.9,
+        "p90": 0.9,
+        "stdev": null
+      },
+      "cached_input_per_session": {
+        "iqr": 0,
+        "max": 1199872,
+        "mean": 1199872.0,
+        "median": 1199872,
+        "min": 1199872,
+        "n": 1,
+        "p10": 1199872,
+        "p25": 1199872,
+        "p75": 1199872,
+        "p90": 1199872,
+        "stdev": null
+      },
+      "duration_s": {
+        "iqr": 0.0,
+        "max": 391.3,
+        "mean": 391.3,
+        "median": 391.3,
+        "min": 391.3,
+        "n": 1,
+        "p10": 391.3,
+        "p25": 391.3,
+        "p75": 391.3,
+        "p90": 391.3,
+        "stdev": null
+      },
+      "events_per_session": {
+        "iqr": 0,
+        "max": 26,
+        "mean": 26.0,
+        "median": 26,
+        "min": 26,
+        "n": 1,
+        "p10": 26,
+        "p25": 26,
+        "p75": 26,
+        "p90": 26,
+        "stdev": null
+      },
+      "fresh_input_per_session": {
+        "iqr": 0,
+        "max": 94922,
+        "mean": 94922.0,
+        "median": 94922,
+        "min": 94922,
+        "n": 1,
+        "p10": 94922,
+        "p25": 94922,
+        "p75": 94922,
+        "p90": 94922,
+        "stdev": null
+      },
+      "output_per_session": {
+        "iqr": 0,
+        "max": 12623,
+        "mean": 12623.0,
+        "median": 12623,
+        "min": 12623,
+        "n": 1,
+        "p10": 12623,
+        "p25": 12623,
+        "p75": 12623,
+        "p90": 12623,
+        "stdev": null
+      },
+      "reasoning_per_session": {
+        "iqr": 0,
+        "max": 3046,
+        "mean": 3046.0,
+        "median": 3046,
+        "min": 3046,
+        "n": 1,
+        "p10": 3046,
+        "p25": 3046,
+        "p75": 3046,
+        "p90": 3046,
+        "stdev": null
+      },
+      "sessions": 1,
+      "tokens_per_session": {
+        "iqr": 0,
+        "max": 1307417,
+        "mean": 1307417.0,
+        "median": 1307417,
+        "min": 1307417,
+        "n": 1,
+        "p10": 1307417,
+        "p25": 1307417,
+        "p75": 1307417,
+        "p90": 1307417,
+        "stdev": null
+      }
+    },
+    "before": {
+      "cache_ratio": {
+        "iqr": 0.1,
+        "max": 1.0,
+        "mean": 0.9,
+        "median": 0.9,
+        "min": 0.0,
+        "n": 216,
+        "p10": 0.8,
+        "p25": 0.9,
+        "p75": 1.0,
+        "p90": 1.0,
+        "stdev": 0.1
+      },
+      "cached_input_per_session": {
+        "iqr": 29749504,
+        "max": 245326592,
+        "mean": 26114138.7,
+        "median": 7816320,
+        "min": 0,
+        "n": 216,
+        "p10": 415360,
+        "p25": 2011264,
+        "p75": 31760768,
+        "p90": 84058496,
+        "stdev": 41727237.2
+      },
+      "duration_s": {
+        "iqr": 21409.7,
+        "max": 2742076.9,
+        "mean": 41582.9,
+        "median": 5505.2,
+        "min": 2.4,
+        "n": 215,
+        "p10": 182.1,
+        "p25": 842.6,
+        "p75": 22252.4,
+        "p90": 68815.8,
+        "stdev": 207489.4
+      },
+      "events_per_session": {
+        "iqr": 303,
+        "max": 2038,
+        "mean": 258.4,
+        "median": 118,
+        "min": 1,
+        "n": 225,
+        "p10": 16,
+        "p25": 41,
+        "p75": 344,
+        "p90": 764,
+        "stdev": 339.0
+      },
+      "fresh_input_per_session": {
+        "iqr": 1580912,
+        "max": 24825394,
+        "mean": 1641654.4,
+        "median": 656039,
+        "min": 1416,
+        "n": 216,
+        "p10": 64819,
+        "p25": 236791,
+        "p75": 1817703,
+        "p90": 4318788,
+        "stdev": 2704872.9
+      },
+      "output_per_session": {
+        "iqr": 123478,
+        "max": 942963,
+        "mean": 116524.8,
+        "median": 63694,
+        "min": 38,
+        "n": 216,
+        "p10": 8478,
+        "p25": 22866,
+        "p75": 146344,
+        "p90": 291558,
+        "stdev": 149844.5
+      },
+      "reasoning_per_session": {
+        "iqr": 61634,
+        "max": 472520,
+        "mean": 56261.4,
+        "median": 27792,
+        "min": 0,
+        "n": 225,
+        "p10": 2624,
+        "p25": 9472,
+        "p75": 71106,
+        "p90": 134208,
+        "stdev": 78206.2
+      },
+      "sessions": 225,
+      "tokens_per_session": {
+        "iqr": 31618578,
+        "max": 257403912,
+        "mean": 27394235.7,
+        "median": 8382820,
+        "min": 13201,
+        "n": 220,
+        "p10": 376892,
+        "p25": 1960330,
+        "p75": 33578908,
+        "p90": 86996301,
+        "stdev": 43968858.2
+      }
+    },
+    "note": "session composition: all sessions starting before vs on/after 2026-07-12T19:15:48Z; caveat: no activity 2026-07-15..07-20 (gap) and plan changes prolite->plus 2026-08-10 confound the after window"
+  },
+  "july12_transition": {
+    "boundary_epoch": 1783883748.528,
+    "boundary_ts": "2026-07-12T19:15:48.528Z",
+    "note": "Evidence gap 2026-07-15..07-20 (no activity; operator idle) means '7d_after' samples only through 07-20+.",
+    "propagation": "7 files straddle: last 300-primary at 2026-07-12T20:32:24.953Z (+76.6 min after the first 10080-primary). All straddling files flip at the same wall-clock moments (19:15:48, 19:25:32, 19:25:36, 19:25:59, 20:32:15-24), i.e., the change is a corpus-wide wall-clock server-side regime change, NOT a session-local artifact. 172 files never see 10080; 212 files never see 300."
+  },
+  "lane": "desktop",
+  "oscillation": {
+    "explanation_status": "RESOLVED_MECHANISM (see oscillation_analysis)",
+    "files_with_multiple_turn_streams": 0,
+    "per_turn_residual_regressions": {}
+  },
+  "pass1_run": "desktop-20260821-124639",
+  "plan_chronology": {
+    "plus": {
+      "first": "2026-03-13T23:43:00Z",
+      "last": "2026-05-23T21:32:57Z",
+      "n": 856
+    },
+    "prolite": {
+      "first": "2026-06-05T04:45:36Z",
+      "last": "2026-08-05T02:23:07Z",
+      "n": 45
+    },
+    "team": {
+      "first": "2026-03-06T23:04:42Z",
+      "last": "2026-03-10T00:52:20Z",
+      "n": 1030
+    }
+  },
+  "quantization": {
+    "distinct_fractional_parts": {
+      "0.0": 115112
+    },
+    "integer_bucketed": true
+  },
+  "reset_semantics": {
+    "implication": "Old weekly secondary and new weekly primary are NOT scope-equivalent: old = account-wide weekly; new = per-stream weekly. Same-duration burn comparison is valid only as a workload-composition comparison, not entitlement.",
+    "new_primary_10080": "1730 distinct raw reset values collapsing to ~81 clusters at 120s tolerance; heavy clusters are shared weekly boundaries with \u00b11-120s jitter; Aug 5-6 shows per-stream resets spaced ~2min apart; counter scope is BELOW the whole account (per-stream/per-model), unlike the old secondary weekly counter",
+    "old_primary_300": "143 distinct reset values, 41 reused >100x; 5h rolling window, account-level counter",
+    "old_secondary_10080": "63 distinct reset values, top values reused thousands of times; weekly boundary, account-level counter"
+  },
+  "run_id": "desktop-pass2-20260821",
+  "spark_stratum": {
+    "events": 1978,
+    "note": "codex_bengalfox/GPT-5.3-Codex-Spark stratum, excluded from general burn",
+    "sessions": 12
+  },
+  "tool": "pass2_harden_accounting",
+  "usage_semantics": {
+    "monotonic_sessions": 200,
+    "regressing_sessions": 12,
+    "sessions_evaluated": 212,
+    "sum_last_over_max_total_ratio": {
+      "iqr": 0.1,
+      "max": 3.0,
+      "mean": 1.9,
+      "median": 2.0,
+      "min": 1.0,
+      "n": 212,
+      "p10": 1.0,
+      "p25": 1.9,
+      "p75": 2.0,
+      "p90": 2.1,
+      "stdev": 0.4
+    }
+  },
+  "version": "1.0.0"
+}

@@ -1,0 +1,26 @@
+{
+  "input": {
+    "malformed_rows": 0,
+    "parsed_rows_with_last_usage": 57918,
+    "sessions": 223,
+    "unique_sequence_windows": 55662
+  },
+  "measurement": "cross_session_last_usage_sequence_candidates",
+  "method": {
+    "exclusions": "null or non-positive last_usage.total_tokens",
+    "interpretation_boundary": "Candidates indicate retained cross-session sequence identity, not proven client replay without content/context confirmation.",
+    "minimum_consecutive_values": 8,
+    "signature": "SHA-256 of ordered last_usage.total_tokens values"
+  },
+  "result": {
+    "candidate_sequences": 643,
+    "case2_candidate_count": 0,
+    "case2_session_pair_detected": false
+  },
+  "schema_version": 1,
+  "source": {
+    "relative_ledger": "outputs/desktop-20260821-124639/accounting_events.jsonl",
+    "run_id": "desktop-20260821-124639",
+    "sha256": "71d1f5aba640da2726c4f6a283853b4cf7cc5e0980175b9b19317e1e1207ec49"
+  }
+}

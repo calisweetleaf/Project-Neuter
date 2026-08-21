@@ -1,0 +1,25 @@
+{
+  "files": {
+    "desktop_earliest_exact_reset_tuples.jsonl": {
+      "bytes": 2589223,
+      "sha256": "4b6e041c9c9415737c773115824879a48711b5c56e78ab9f85f5b9a371a214c6"
+    },
+    "desktop_earliest_regime.json": {
+      "bytes": 1795,
+      "sha256": "043a2f58d773f45e6a32a2f8b361897af07a7851d269be3f829f33bc72ee6139"
+    },
+    "desktop_earliest_session_workloads.json": {
+      "bytes": 3623,
+      "sha256": "13744c181e87fd32d3949f35e32fff61dc50c09e9c8c7f24dd8e372ef553da1e"
+    },
+    "desktop_regime_inventory.json": {
+      "bytes": 4945,
+      "sha256": "eded3b682a0d1ba4a1c3fea42dabf836cc140bc944aa590d1e47f615e81030c8"
+    },
+    "desktop_regime_summary.json": {
+      "bytes": 2723,
+      "sha256": "51c5818a6270829dcd5d8c5338b0942d8c132d7d6e5a99986df1e9893399ba94"
+    }
+  },
+  "schema_version": 1
+}

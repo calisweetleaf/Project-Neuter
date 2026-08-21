@@ -1,0 +1,389 @@
+{
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "generated_from": {
+    "case2_accounting_ledger": "outputs/laptop-20260820-221938/accounting_events.jsonl",
+    "case2_condensed_runs": "outputs/laptop-replay-runs-20260821/replay_runs.jsonl",
+    "cross_lane_structural": "outputs/cross-lane-structural-v3-complete-desktop/structural_comparison.json",
+    "desktop_pass3_verification": "outputs/desktop-final-v3-context-fixed/verification.json",
+    "desktop_regime_inventory": "outputs/desktop-regime-characterization-v3-tuples-workloads/desktop_regime_inventory.json",
+    "desktop_regime_summary": "outputs/desktop-regime-characterization-v3-tuples-workloads/desktop_regime_summary.json",
+    "desktop_replay_summary": "outputs/desktop-replay-runs-20260821/replay_run_summary.json",
+    "desktop_run_summary": "outputs/desktop-20260821-124639/run_summary.json",
+    "desktop_session_workloads": "outputs/desktop-regime-characterization-v3-tuples-workloads/desktop_earliest_session_workloads.json",
+    "desktop_verification": "outputs/desktop-20260821-124639/verification.json",
+    "laptop_replay_summary": "outputs/laptop-replay-runs-20260821/replay_run_summary.json",
+    "laptop_run_summary": "outputs/laptop-20260820-221938/run_summary.json",
+    "laptop_secondary_overlap": "outputs/laptop-old-secondary-overlap-20260821/trajectory_overlap_summary.json",
+    "laptop_trajectory_anchoring": "outputs/laptop-trajectory-identity-20260821/trajectory_start_anchoring.json",
+    "laptop_verification": "outputs/laptop-20260820-221938/verification.json"
+  },
+  "lane_counts": {
+    "desktop": {
+      "rejected_intervals": 1407,
+      "token_count_events": 58161,
+      "valid_intervals": 4681,
+      "verifier": "PASS"
+    },
+    "laptop": {
+      "rate_limit_observations": 4743,
+      "token_count_events": 69489,
+      "verifier": "PASS"
+    }
+  },
+  "schema_version": 1,
+  "state_sources": {
+    "casebook_contract": "SPEC.md#Evidence-to-human_casebook_contract",
+    "negative_space": "ANTITHESIS.md",
+    "runtime_truth": "STATE.md",
+    "task_lock": "handoff/2026-08-21-public-casebook-transition/HANDOFF.md"
+  },
+  "views": {
+    "boundary": {
+      "defensible_finding": "The desktop corpus provides direct historical evidence of an older 299/10079 dual-window configuration predating the laptop corpus, but it does not provide a clean pre-change numerical counter baseline under the retained evidence.",
+      "numeric_entitlement_comparison": "NOT_PERFORMED",
+      "scope_equivalence": "NOT_ESTABLISHED",
+      "why_numeric_not_performed": [
+        "The earliest observed desktop historical candidate has severe reset-epoch overlap.",
+        "Desktop historical records omit limit_id and plan_type, preventing nominal identity equivalence to the selected laptop target.",
+        "Both lanes retain replay/restamp candidates without an evidence-backed exclusion policy.",
+        "Existing laptop estimator and scope semantics are disputed; their aggregate slopes are not entitlement measurements."
+      ]
+    },
+    "chronology": {
+      "desktop_regimes_chronological": [
+        {
+          "distinct_sessions": 8,
+          "first_observed_at": "2025-10-02T03:03:54.815Z",
+          "identity": {
+            "limit_id": null,
+            "plan_type": null,
+            "primary_window_minutes": 299,
+            "secondary_window_minutes": 10079
+          },
+          "last_observed_at": "2025-10-30T11:19:44.507Z",
+          "observations": 3428
+        },
+        {
+          "distinct_sessions": 122,
+          "first_observed_at": "2025-10-30T23:03:52.300Z",
+          "identity": {
+            "limit_id": null,
+            "plan_type": null,
+            "primary_window_minutes": 300,
+            "secondary_window_minutes": 10080
+          },
+          "last_observed_at": "2026-02-13T05:25:41.231Z",
+          "observations": 39837
+        },
+        {
+          "distinct_sessions": 57,
+          "first_observed_at": "2026-02-14T03:32:24.620Z",
+          "identity": {
+            "limit_id": "codex",
+            "plan_type": null,
+            "primary_window_minutes": 300,
+            "secondary_window_minutes": 10080
+          },
+          "last_observed_at": "2026-03-14T01:28:42.281Z",
+          "observations": 10395
+        },
+        {
+          "distinct_sessions": 12,
+          "first_observed_at": "2026-02-27T06:05:32.674Z",
+          "identity": {
+            "limit_id": "codex_bengalfox",
+            "plan_type": null,
+            "primary_window_minutes": 300,
+            "secondary_window_minutes": 10080
+          },
+          "last_observed_at": "2026-03-01T13:33:23.378Z",
+          "observations": 1978
+        },
+        {
+          "distinct_sessions": 14,
+          "first_observed_at": "2026-03-06T23:04:42.745Z",
+          "identity": {
+            "limit_id": "codex",
+            "plan_type": "team",
+            "primary_window_minutes": 300,
+            "secondary_window_minutes": 10080
+          },
+          "last_observed_at": "2026-03-10T00:52:20.121Z",
+          "observations": 1030
+        },
+        {
+          "distinct_sessions": 10,
+          "first_observed_at": "2026-03-13T23:43:00.101Z",
+          "identity": {
+            "limit_id": "codex",
+            "plan_type": "plus",
+            "primary_window_minutes": 300,
+            "secondary_window_minutes": 10080
+          },
+          "last_observed_at": "2026-05-23T21:32:57.247Z",
+          "observations": 856
+        },
+        {
+          "distinct_sessions": 2,
+          "first_observed_at": "2026-06-05T04:45:36.835Z",
+          "identity": {
+            "limit_id": "codex",
+            "plan_type": "prolite",
+            "primary_window_minutes": 300,
+            "secondary_window_minutes": 10080
+          },
+          "last_observed_at": "2026-06-05T05:27:28.101Z",
+          "observations": 19
+        },
+        {
+          "distinct_sessions": 1,
+          "first_observed_at": "2026-08-05T02:16:35.947Z",
+          "identity": {
+            "limit_id": "codex",
+            "plan_type": "prolite",
+            "primary_window_minutes": 10080,
+            "secondary_window_minutes": null
+          },
+          "last_observed_at": "2026-08-05T02:23:07.272Z",
+          "observations": 26
+        }
+      ],
+      "laptop_july12_topology_transition": {
+        "boundary_ts": "2026-07-12T19:15:48Z",
+        "from_structure": {
+          "limit_id": "codex",
+          "plan_type": "prolite",
+          "primary_window_minutes": 300,
+          "secondary_window_minutes": 10080
+        },
+        "propagation_overlap_minutes_approx": 77,
+        "straddling_files": 7,
+        "to_structure": {
+          "limit_id": "codex",
+          "plan_type": "prolite",
+          "primary_window_minutes": 10080,
+          "secondary_window_minutes": null
+        }
+      }
+    },
+    "counter_topology": {
+      "codex_nominal_trajectories": [
+        {
+          "exact_reset_epochs": 2,
+          "ledger_role_observations": 36,
+          "max_first_offset_seconds": 3.389,
+          "median_first_offset_seconds": 1.6945,
+          "nominal": {
+            "limit_id": "codex",
+            "plan_type": "free",
+            "role": "primary",
+            "window_minutes": 43200
+          }
+        },
+        {
+          "exact_reset_epochs": 7,
+          "ledger_role_observations": 1488,
+          "max_first_offset_seconds": 234.707,
+          "median_first_offset_seconds": 4.781,
+          "nominal": {
+            "limit_id": "codex",
+            "plan_type": "plus",
+            "role": "primary",
+            "window_minutes": 10080
+          }
+        },
+        {
+          "exact_reset_epochs": 103,
+          "ledger_role_observations": 24684,
+          "max_first_offset_seconds": 224806.091,
+          "median_first_offset_seconds": 6.805,
+          "nominal": {
+            "limit_id": "codex",
+            "plan_type": "prolite",
+            "role": "primary",
+            "window_minutes": 300
+          }
+        },
+        {
+          "exact_reset_epochs": 28,
+          "ledger_role_observations": 38513,
+          "max_first_offset_seconds": 9936.952,
+          "median_first_offset_seconds": 57.8745,
+          "nominal": {
+            "limit_id": "codex",
+            "plan_type": "prolite",
+            "role": "primary",
+            "window_minutes": 10080
+          }
+        },
+        {
+          "exact_reset_epochs": 23,
+          "ledger_role_observations": 24684,
+          "max_first_offset_seconds": 40115.733,
+          "median_first_offset_seconds": 21.03,
+          "nominal": {
+            "limit_id": "codex",
+            "plan_type": "prolite",
+            "role": "secondary",
+            "window_minutes": 10080
+          }
+        }
+      ],
+      "desktop_earliest_overlap": {
+        "primary": {
+          "counter_movement": {
+            "decreases": 0,
+            "increases": 1462,
+            "unchanged": 1656
+          },
+          "exact_raw_reset_tuples": 3271,
+          "integer_normalized_reset_epochs": 310,
+          "max_concurrent_epochs": 27,
+          "overlapping_epoch_pairs": 3664
+        },
+        "secondary": {
+          "counter_movement": {
+            "decreases": 0,
+            "increases": 973,
+            "unchanged": 2301
+          },
+          "exact_raw_reset_tuples": 3081,
+          "integer_normalized_reset_epochs": 154,
+          "max_concurrent_epochs": 39,
+          "overlapping_epoch_pairs": 2706
+        }
+      },
+      "overlap_result": {
+        "max_concurrent_exact_epochs": 3,
+        "overlapping_epoch_pairs": 10
+      },
+      "target_nominal": {
+        "limit_id": "codex",
+        "plan_type": "prolite",
+        "role": "secondary",
+        "window_minutes": 10080
+      }
+    },
+    "replay": {
+      "candidate_width": 8,
+      "case2_provenance": {
+        "condensed_run": {
+          "candidate_windows_condensed": 18,
+          "matched_snapshot_count": 25,
+          "ordinal_offset_right_minus_left": 0
+        },
+        "first_total_tokens": 29936,
+        "identity_kind": "identical last_usage.total_tokens values",
+        "last_total_tokens": 81177,
+        "matching_last_usage_snapshots": 25,
+        "replay_session_id": "019f87de-4054-78a3-b423-a3900c1dc6ac",
+        "replayed_at_from": "2026-07-22T03:28:37.635Z",
+        "replayed_at_to": "2026-07-22T03:28:37.639Z",
+        "replayed_span_ms": 4.0,
+        "source_observed_from": "2026-07-20T22:05:22.430Z",
+        "source_observed_span_ms": 105789788.0,
+        "source_observed_to": "2026-07-22T03:28:32.218Z",
+        "source_session_id": "019f818e-f813-7322-ae5c-591de854c6b9"
+      },
+      "desktop": {
+        "candidate_rows": 643,
+        "condensed_runs": 31,
+        "known_case2_runs": 0,
+        "longest_matched_snapshot_count": 387
+      },
+      "laptop": {
+        "candidate_rows": 5984,
+        "condensed_runs": 644,
+        "known_case2_runs": 2,
+        "longest_matched_snapshot_count": 2327
+      }
+    },
+    "work": {
+      "earliest_regime_identity": {
+        "limit_id": null,
+        "plan_type": null,
+        "primary_window_minutes": 299,
+        "secondary_window_minutes": 10079
+      },
+      "earliest_regime_window": [
+        "2025-10-02T03:03:54.815Z",
+        "2025-10-30T11:19:44.507Z"
+      ],
+      "session_workload_rows": [
+        {
+          "events": 394,
+          "first_observed_at": "2025-10-02T03:03:54.815Z",
+          "last_observed_at": "2025-10-02T05:55:13.244Z",
+          "max_cum_total": 17358318,
+          "session_id": "0199a2e0-4e54-7cc1-9886-74b07c2f66b4",
+          "sum_last_total": 34884379
+        },
+        {
+          "events": 1,
+          "first_observed_at": "2025-10-16T23:12:44.080Z",
+          "last_observed_at": "2025-10-16T23:12:44.080Z",
+          "max_cum_total": 0,
+          "session_id": "0199ef46-c168-7602-8a46-1df25a2b9b5d",
+          "sum_last_total": 0
+        },
+        {
+          "events": 189,
+          "first_observed_at": "2025-10-18T23:43:53.492Z",
+          "last_observed_at": "2025-10-19T01:08:27.014Z",
+          "max_cum_total": 5194548,
+          "session_id": "0199f9b3-2fc2-7fe1-a532-2383c3b636c9",
+          "sum_last_total": 10443517
+        },
+        {
+          "events": 263,
+          "first_observed_at": "2025-10-19T01:28:18.635Z",
+          "last_observed_at": "2025-10-19T03:03:18.584Z",
+          "max_cum_total": 8028429,
+          "session_id": "0199fa0d-8d40-7f82-a6be-f637d633dcf8",
+          "sum_last_total": 16019547
+        },
+        {
+          "events": 788,
+          "first_observed_at": "2025-10-28T20:35:08.396Z",
+          "last_observed_at": "2025-10-29T02:36:26.192Z",
+          "max_cum_total": 54595435,
+          "session_id": "019a2c81-bcda-7e63-97ac-fc01ef5964b9",
+          "sum_last_total": 112527191
+        },
+        {
+          "events": 585,
+          "first_observed_at": "2025-10-29T02:37:58.160Z",
+          "last_observed_at": "2025-10-29T10:30:38.571Z",
+          "max_cum_total": 42451119,
+          "session_id": "019a2dd2-f277-7643-9f94-f66fe517d71b",
+          "sum_last_total": 86996301
+        },
+        {
+          "events": 764,
+          "first_observed_at": "2025-10-29T17:26:12.734Z",
+          "last_observed_at": "2025-10-30T06:47:00.224Z",
+          "max_cum_total": 55498002,
+          "session_id": "019a30fd-ca3b-7170-861d-ad857a027574",
+          "sum_last_total": 120767493
+        },
+        {
+          "events": 446,
+          "first_observed_at": "2025-10-30T07:02:48.347Z",
+          "last_observed_at": "2025-10-30T23:04:16.578Z",
+          "max_cum_total": 24334923,
+          "session_id": "019a33eb-896d-7450-94c8-4c120e281297",
+          "sum_last_total": 49305009
+        }
+      ],
+      "workload_totals": {
+        "boundary": "whole-session totals for sessions that contain the candidate regime; a session may contain other observed structures.",
+        "max": 120767493.0,
+        "mean": 53867929.625,
+        "median": 42094694.0,
+        "min": 0.0,
+        "n": 8,
+        "sum": 430943437.0
+      }
+    }
+  }
+}

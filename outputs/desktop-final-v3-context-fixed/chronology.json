@@ -1,0 +1,68 @@
+[
+  {
+    "anomalies": "spark v1 parallel turns (multi-agent) present",
+    "models": "5.3-spark(v1) / 5.4 / 5.5",
+    "plan": "prolite",
+    "primary": "300 min sliding",
+    "range": "2026-05-27 -> 2026-07-03",
+    "reset_semantics": "account-wide; 5h rolling + weekly fixed",
+    "scope": "account-wide counters",
+    "secondary": "10080 min fixed",
+    "workload": "moderate; tokens/session median ~3.8M"
+  },
+  {
+    "anomalies": "codex_bengalfox / GPT-5.3-Codex-Spark stratum",
+    "models": "5.5 / 5.6-sol (v2)",
+    "plan": "prolite",
+    "primary": "300 min sliding",
+    "range": "2026-07-03 -> 2026-07-12",
+    "reset_semantics": "as above; bengalfox named-limit appears 07-03",
+    "scope": "account-wide + separate named-limit stratum",
+    "secondary": "10080 min fixed",
+    "workload": "rising; heavy sessions late July-06"
+  },
+  {
+    "anomalies": "brief plan_type=free blip",
+    "models": "unknown",
+    "plan": "free",
+    "primary": "43200 min",
+    "range": "2026-07-07T07:40 -> 08:40 (1 hour)",
+    "reset_semantics": "single short observation window",
+    "scope": "transient",
+    "secondary": "null",
+    "workload": "negligible (35 obs)"
+  },
+  {
+    "anomalies": "same-reset pct oscillation (concurrent streams); propagation overlap ~77 min at boundary",
+    "models": "5.6-sol / terra / luna (v2)",
+    "plan": "prolite",
+    "primary": "10080 min fixed",
+    "range": "2026-07-12T19:15:48 -> 2026-08-07",
+    "reset_semantics": "weekly fixed; jittered reset values; concurrent multi-stream observation",
+    "scope": "account-wide weekly (single structure)",
+    "secondary": "null",
+    "workload": "heavy; tokens/session median ~11.6M; cache ratio ~0.9-1.0"
+  },
+  {
+    "anomalies": "rare Spark/Bengalfox usage concentrated here",
+    "models": "mixed (bengalfox workload)",
+    "plan": "prolite",
+    "primary": "10080 min fixed",
+    "range": "2026-08-05 -> 2026-08-07",
+    "reset_semantics": "bengalfox per-model named limits (1695 reset values)",
+    "scope": "separate named-limit stratum concurrent with codex weekly",
+    "secondary": "null",
+    "workload": "bengalfox burst (Aug 5-7)"
+  },
+  {
+    "anomalies": "plan transition prolite->plus matches operator anchor",
+    "models": "5.6 family",
+    "plan": "plus",
+    "primary": "10080 min fixed",
+    "range": "2026-08-10 -> 2026-08-13 (lane end)",
+    "reset_semantics": "weekly fixed",
+    "scope": "account-wide weekly",
+    "secondary": "null",
+    "workload": "light tail (270-1141 obs)"
+  }
+]

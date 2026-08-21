@@ -1,0 +1,65 @@
+{
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "checks": {
+    "all_rejections_have_reason": {
+      "passed": true,
+      "rows": 1407
+    },
+    "all_valid_identity_fields": {
+      "passed": true,
+      "rows": 4681
+    },
+    "distribution_recompute": {
+      "passed": true
+    },
+    "duplicate_accounting": {
+      "dup_rows_total": 93,
+      "dup_skipped": 370,
+      "expected_skips": 370,
+      "passed": true
+    },
+    "identity_enumeration": {
+      "identities": [
+        "('codex', 'plus', 'primary', 300)",
+        "('codex', 'plus', 'secondary', 10080)",
+        "('codex', 'prolite', 'primary', 300)",
+        "('codex', 'prolite', 'secondary', 10080)",
+        "('codex', 'team', 'primary', 300)",
+        "('codex', 'team', 'secondary', 10080)",
+        "('codex', None, 'primary', 300)",
+        "('codex', None, 'secondary', 10080)",
+        "(None, None, 'primary', 299)",
+        "(None, None, 'primary', 300)",
+        "(None, None, 'secondary', 10079)",
+        "(None, None, 'secondary', 10080)"
+      ],
+      "passed": true
+    },
+    "no_nan": {
+      "passed": true
+    },
+    "valid_rows_positive": {
+      "passed": true,
+      "rows": 4681
+    }
+  },
+  "counts": {
+    "absorbed_stale_reads": 723,
+    "counter_regressions": 13,
+    "cycle_boundaries": 1405,
+    "duplicates_skipped": 370,
+    "events": 58161,
+    "exact_duplicate_rows": 93,
+    "exact_duplicate_signatures": 92,
+    "percent_regressions": 1086,
+    "rejected_intervals": 1407,
+    "repeated_cumulative_states": 28569,
+    "valid_intervals": 4681,
+    "zero_token_increases": 2
+  },
+  "overall_status": "PASS",
+  "reasons": [],
+  "run_id": "desktop-final-v3-context-fixed",
+  "tool": "pass3_finalize_laptop",
+  "version": "1.0.0"
+}

@@ -1,0 +1,12 @@
+field_count,ledger_fields_lexically_referenced,tool
+27,ctx_window;cum_snapshot.cache_write_input_tokens;cum_snapshot.cached_input_tokens;cum_snapshot.input_tokens;cum_snapshot.output_tokens;cum_snapshot.reasoning_output_tokens;cum_snapshot.total_tokens;file;last_usage.cache_write_input_tokens;last_usage.cached_input_tokens;last_usage.input_tokens;last_usage.output_tokens;last_usage.reasoning_output_tokens;last_usage.total_tokens;limit_id;limit_name;line;plan_type;primary_pct;primary_reset;primary_window;secondary_pct;secondary_reset;secondary_window;session_id;ts;ts_epoch,codex_forensics.py
+11,cum_snapshot.total_tokens;file;last_usage.total_tokens;limit_id;line;plan_type;primary_window;secondary_window;session_id;ts;ts_epoch,pass4_forensic_findings.py
+3,limit_id;plan_type;session_id,pass5_trajectory_envelopes.py
+1,session_id,pass6_full_span_fragment_topology.py
+9,cum_snapshot.total_tokens;file;last_usage.total_tokens;limit_id;line;plan_type;session_id;ts;ts_epoch,pass7_cross_session_coherence.py
+3,limit_id;plan_type;session_id,pass8_contamination_sensitivity.py
+3,limit_id;plan_type;session_id,pass9_topology_sensitivity.py
+6,file;limit_id;line;plan_type;session_id;ts_epoch,pass10_reset_restamping.py
+3,limit_id;plan_type;session_id,pass11_interval_reset_dynamics.py
+9,cum_snapshot.total_tokens;file;last_usage.total_tokens;limit_id;line;plan_type;session_id;ts;ts_epoch,pass12_session_continuity.py
+0,,pass13_consolidate_findings.py

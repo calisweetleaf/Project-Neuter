@@ -1,0 +1,4 @@
+duplicate_event,first_observed,intervals,lane,last_observed,limit_id,monotonic,nominal_max_concurrent,nominal_overlap_pairs,observed_full_span_workload,observed_pct_max,observed_pct_min,plan_type,reset_epoch,role,session_id,session_in_replay_run,window_minutes,workload_tokens
+False,2026-06-11T19:38:13Z,99,laptop,2026-06-11T23:34:26Z,codex,True,3,19,106541768.0,100.0,0.0,prolite,1781224672.0,primary,019eb82b-725f-7720-aece-97c97adb5046,False,300,106541768.0
+False,2026-07-04T21:53:33Z,97,laptop,2026-07-05T00:03:21Z,codex,True,3,19,53877488.0,100.0,0.0,prolite,1783219990.0,primary,019f2ea5-ba62-7d72-8cb9-e24c20686ee9,False,300,53877488.0
+False,2026-07-05T00:03:31Z,92,laptop,2026-07-05T02:17:21Z,codex,True,3,19,57658564.0,100.0,0.0,prolite,1783227801.0,primary,019f2ea5-ba62-7d72-8cb9-e24c20686ee9,False,300,57658564.0

@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "classes": {
+      "fixed_only": 7585,
+      "mixed_or_other": 3104,
+      "no_internal_transition": 3232,
+      "restamped_only": 35
+    },
+    "intervals": 13956,
+    "requested_rows": 8,
+    "strata_rows": 120
+  },
+  "outputs": [
+    "dynamics_sensitivity_ladder.csv",
+    "interval_reset_dynamics_classification.csv",
+    "interval_reset_dynamics_findings.md",
+    "requested_relation_dynamics_sensitivity.csv"
+  ],
+  "sources": {
+    "pass10_audit": {
+      "bytes": 40678084,
+      "sha256": "1d03207b20145dfb99c4270d8823dfbe8ad3536ce66554a5a6a15c231192a682"
+    },
+    "pass4_intervals": {
+      "bytes": 6814454,
+      "sha256": "6d4ed40825b71167d0a39d485056ee6e4041cd02c6f723038fa5b30ba56d8003"
+    }
+  }
+}

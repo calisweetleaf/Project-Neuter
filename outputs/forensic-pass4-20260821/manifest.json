@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "exact_epochs": 25820,
+    "full_span_candidates": 3,
+    "local_intervals": 13956,
+    "regime_configurations": 14,
+    "rejected_fragments": 22,
+    "role_observations": 207741
+  },
+  "outputs": [
+    "trajectory_topology.csv",
+    "local_intervals.jsonl",
+    "full_span_candidates.csv",
+    "epoch_inventory.csv",
+    "cross_regime_comparisons.csv",
+    "regime_catalog.csv",
+    "rejected_fragments.jsonl",
+    "forensic_findings.md",
+    "workload_per_pct_filtered.svg",
+    "regime_timeline.svg",
+    "strata_comparison.csv",
+    "workload_per_pct_inclusive.svg"
+  ],
+  "sources": {
+    "outputs/desktop-20260821-124639/accounting_events.jsonl": {
+      "bytes": 44335896,
+      "sha256": "71d1f5aba640da2726c4f6a283853b4cf7cc5e0980175b9b19317e1e1207ec49"
+    },
+    "outputs/desktop-replay-runs-20260821/replay_runs.jsonl": {
+      "bytes": 17755,
+      "sha256": "6cfd8070acfd71024cf1c6c0c77efaa8125b71529e13b17214b08d6b78406fbf"
+    },
+    "outputs/laptop-20260820-221938/accounting_events.jsonl": {
+      "bytes": 55632780,
+      "sha256": "96547057e80f4aa5cd3f92e2da8a689c6485bffb1f43a554f4147c4eb879da58"
+    },
+    "outputs/laptop-replay-runs-20260821/replay_runs.jsonl": {
+      "bytes": 381845,
+      "sha256": "621162805e254681574b65e2ba85aaeefe948b6d9bacc86283e7fc4a80060804"
+    }
+  }
+}

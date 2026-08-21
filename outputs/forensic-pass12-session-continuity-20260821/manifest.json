@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "comparison_rows": 2,
+    "continuity_intervals": 13213,
+    "decrease_breaks": 289,
+    "role_observations": 207741
+  },
+  "outputs": [
+    "continuity_rejections.csv",
+    "continuity_strata_ladder.csv",
+    "requested_relation_continuity.csv",
+    "session_continuity_findings.md",
+    "session_continuity_intervals.csv"
+  ],
+  "sources": {
+    "desktop": {
+      "bytes": 44335896,
+      "sha256": "71d1f5aba640da2726c4f6a283853b4cf7cc5e0980175b9b19317e1e1207ec49"
+    },
+    "desktop_replay": {
+      "bytes": 17755,
+      "sha256": "6cfd8070acfd71024cf1c6c0c77efaa8125b71529e13b17214b08d6b78406fbf"
+    },
+    "laptop": {
+      "bytes": 55632780,
+      "sha256": "96547057e80f4aa5cd3f92e2da8a689c6485bffb1f43a554f4147c4eb879da58"
+    },
+    "laptop_replay": {
+      "bytes": 381845,
+      "sha256": "621162805e254681574b65e2ba85aaeefe948b6d9bacc86283e7fc4a80060804"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "comparison_rows": 16,
+    "local_intervals": 13956,
+    "strata_rows": 60
+  },
+  "outputs": [
+    "comparison_sensitivity_bands.svg",
+    "comparison_sensitivity_ladder.csv",
+    "contamination_sensitivity_findings.md",
+    "interval_contamination_classification.csv",
+    "strata_sensitivity_ladder.csv"
+  ],
+  "sources": {
+    "pass4_comparisons": {
+      "bytes": 1656,
+      "sha256": "10381ec2b4f79d15d8bff5abf9952b0d0bb546fe5f19895b18ba954383a8db11"
+    },
+    "pass4_intervals": {
+      "bytes": 6814454,
+      "sha256": "6d4ed40825b71167d0a39d485056ee6e4041cd02c6f723038fa5b30ba56d8003"
+    },
+    "pass5_envelopes": {
+      "bytes": 174184,
+      "sha256": "ea44c7cc8d768c23afd0b5574d8c060e925538b49001ddfa215178097e17e177"
+    }
+  }
+}

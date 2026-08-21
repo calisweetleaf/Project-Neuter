@@ -1,0 +1,21 @@
+{
+  "files": {
+    "desktop_earliest_exact_reset_tuples.jsonl": {
+      "bytes": 2589223,
+      "sha256": "4b6e041c9c9415737c773115824879a48711b5c56e78ab9f85f5b9a371a214c6"
+    },
+    "desktop_earliest_regime.json": {
+      "bytes": 1721,
+      "sha256": "b095083785be5470ed94fcc42c54a84d196d6e0ccea9f6562d42d266b26c07ac"
+    },
+    "desktop_regime_inventory.json": {
+      "bytes": 4945,
+      "sha256": "eded3b682a0d1ba4a1c3fea42dabf836cc140bc944aa590d1e47f615e81030c8"
+    },
+    "desktop_regime_summary.json": {
+      "bytes": 2647,
+      "sha256": "d7fafdf1f0211b8c0e97cc346f7e7f63296be6eb322381e986c0f607b4c42b9e"
+    }
+  },
+  "schema_version": 1
+}

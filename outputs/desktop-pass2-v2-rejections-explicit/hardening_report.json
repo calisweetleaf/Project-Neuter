@@ -1,0 +1,1120 @@
+{
+  "anchors": {
+    "3d_after": {
+      "events": 0,
+      "primary_burn": {
+        "n": 0
+      },
+      "primary_intervals": 0,
+      "secondary_burn": {
+        "n": 0
+      },
+      "secondary_intervals": 0
+    },
+    "3d_before": {
+      "events": 0,
+      "primary_burn": {
+        "n": 0
+      },
+      "primary_intervals": 0,
+      "secondary_burn": {
+        "n": 0
+      },
+      "secondary_intervals": 0
+    },
+    "7d_after": {
+      "events": 0,
+      "primary_burn": {
+        "n": 0
+      },
+      "primary_intervals": 0,
+      "secondary_burn": {
+        "n": 0
+      },
+      "secondary_intervals": 0
+    },
+    "7d_before": {
+      "events": 0,
+      "primary_burn": {
+        "n": 0
+      },
+      "primary_intervals": 0,
+      "secondary_burn": {
+        "n": 0
+      },
+      "secondary_intervals": 0
+    }
+  },
+  "burn_envelope_primary_prolite_new_weekly_nospark": {
+    "n": 0
+  },
+  "burn_envelope_secondary_prolite_old_weekly_nospark": {
+    "iqr": 0.0,
+    "max": 799689.0,
+    "mean": 799689.0,
+    "median": 799689.0,
+    "min": 799689.0,
+    "n": 1,
+    "p10": 799689.0,
+    "p25": 799689.0,
+    "p75": 799689.0,
+    "p90": 799689.0,
+    "stdev": null
+  },
+  "burn_primary_prolite_300": {
+    "n": 0
+  },
+  "burn_primary_prolite_new_weekly_nospark": {
+    "n": 0
+  },
+  "burn_secondary_prolite_old_weekly_nospark": {
+    "n": 0
+  },
+  "burn_validity": {
+    "rejected_primary": {
+      "cycle_boundary": 118,
+      "zero_tokens": 1
+    },
+    "rejected_secondary": {
+      "cycle_boundary": 11,
+      "zero_tokens": 1
+    },
+    "rejection_sample": [
+      {
+        "file": "2025/10/28/rollout-2025-10-28T15-28-11-019a2c81-bcda-7e63-97ac-fc01ef5964b9.jsonl",
+        "limit_id": null,
+        "pct_from": 64.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a2c81-bcda-7e63-97ac-fc01ef5964b9",
+        "ts": "2025-10-29T01:45:31.285Z",
+        "ts_epoch": 1761702331.285,
+        "turn_id": null,
+        "window_minutes": 299
+      },
+      {
+        "file": "2025/10/28/rollout-2025-10-28T21-36-30-019a2dd2-f277-7643-9f94-f66fe517d71b.jsonl",
+        "limit_id": null,
+        "pct_from": 60.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a2dd2-f277-7643-9f94-f66fe517d71b",
+        "ts": "2025-10-29T06:51:41.791Z",
+        "ts_epoch": 1761720701.791,
+        "turn_id": null,
+        "window_minutes": 299
+      },
+      {
+        "file": "2025/10/29/rollout-2025-10-29T12-22-10-019a30fd-ca3b-7170-861d-ad857a027574.jsonl",
+        "limit_id": null,
+        "pct_from": 24.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a30fd-ca3b-7170-861d-ad857a027574",
+        "ts": "2025-10-29T23:00:20.648Z",
+        "ts_epoch": 1761778820.648,
+        "turn_id": null,
+        "window_minutes": 299
+      },
+      {
+        "file": "2025/10/29/rollout-2025-10-29T12-22-10-019a30fd-ca3b-7170-861d-ad857a027574.jsonl",
+        "limit_id": null,
+        "pct_from": 45.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a30fd-ca3b-7170-861d-ad857a027574",
+        "ts": "2025-10-30T04:03:02.411Z",
+        "ts_epoch": 1761796982.411,
+        "turn_id": null,
+        "window_minutes": 299
+      },
+      {
+        "file": "2025/10/30/rollout-2025-10-30T02-01-05-019a33eb-896d-7450-94c8-4c120e281297.jsonl",
+        "limit_id": null,
+        "pct_from": 31.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a33eb-896d-7450-94c8-4c120e281297",
+        "ts": "2025-10-30T09:03:30.982Z",
+        "ts_epoch": 1761815010.982,
+        "turn_id": null,
+        "window_minutes": 299
+      },
+      {
+        "file": "2025/10/30/rollout-2025-10-30T19-14-20-019a379d-8128-7ab2-8812-5b1400bc149e.jsonl",
+        "limit_id": null,
+        "pct_from": 45.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a379d-8128-7ab2-8812-5b1400bc149e",
+        "ts": "2025-10-31T04:27:34.991Z",
+        "ts_epoch": 1761884854.991,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/10/31/rollout-2025-10-31T02-24-16-019a3927-1e62-7a63-8084-ea7a1b0f6350.jsonl",
+        "limit_id": null,
+        "pct_from": 58.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a3927-1e62-7a63-8084-ea7a1b0f6350",
+        "ts": "2025-10-31T13:05:21.693Z",
+        "ts_epoch": 1761915921.693,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/01/rollout-2025-11-01T00-06-00-019a3dce-e68a-7802-8148-ffaa1be9c3a0.jsonl",
+        "limit_id": null,
+        "pct_from": 52.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a3dce-e68a-7802-8148-ffaa1be9c3a0",
+        "ts": "2025-11-01T10:08:18.810Z",
+        "ts_epoch": 1761991698.81,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/01/rollout-2025-11-01T07-24-04-019a3f5f-f377-7933-9a70-cc4d5f5ca3ba.jsonl",
+        "limit_id": null,
+        "pct_from": 39.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a3f5f-f377-7933-9a70-cc4d5f5ca3ba",
+        "ts": "2025-11-01T15:34:03.014Z",
+        "ts_epoch": 1762011243.014,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/01/rollout-2025-11-01T07-24-04-019a3f5f-f377-7933-9a70-cc4d5f5ca3ba.jsonl",
+        "limit_id": null,
+        "pct_from": 1.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a3f5f-f377-7933-9a70-cc4d5f5ca3ba",
+        "ts": "2025-11-02T04:52:43.862Z",
+        "ts_epoch": 1762059163.862,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/03/rollout-2025-11-03T00-12-08-019a4858-27d2-76e1-81c7-744cdb7ac730.jsonl",
+        "limit_id": null,
+        "pct_from": 9.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a4858-27d2-76e1-81c7-744cdb7ac730",
+        "ts": "2025-11-03T06:44:30.358Z",
+        "ts_epoch": 1762152270.358,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/05/rollout-2025-11-05T22-16-03-019a5760-f4c2-7dd2-ac68-fb7026dbe0d6.jsonl",
+        "limit_id": null,
+        "pct_from": 15.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a5760-f4c2-7dd2-ac68-fb7026dbe0d6",
+        "ts": "2025-11-07T18:07:58.040Z",
+        "ts_epoch": 1762538878.04,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/07/rollout-2025-11-07T13-05-03-019a5fb5-38d9-7ab1-be42-61fc114e60bc.jsonl",
+        "limit_id": null,
+        "pct_from": 51.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a5fb5-38d9-7ab1-be42-61fc114e60bc",
+        "ts": "2025-11-07T23:43:30.655Z",
+        "ts_epoch": 1762559010.655,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/07/rollout-2025-11-07T19-48-43-019a6126-c917-7db2-a494-2ced1e12ddf1.jsonl",
+        "limit_id": null,
+        "pct_from": 15.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a6126-c917-7db2-a494-2ced1e12ddf1",
+        "ts": "2025-11-08T04:46:53.337Z",
+        "ts_epoch": 1762577213.337,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/07/rollout-2025-11-07T19-48-43-019a6126-c917-7db2-a494-2ced1e12ddf1.jsonl",
+        "limit_id": null,
+        "pct_from": 4.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a6126-c917-7db2-a494-2ced1e12ddf1",
+        "ts": "2025-11-09T02:10:51.963Z",
+        "ts_epoch": 1762654251.963,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/09/rollout-2025-11-09T01-03-25-019a676d-42fe-7e70-8751-f463981c2bd4.jsonl",
+        "limit_id": null,
+        "pct_from": 51.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a676d-42fe-7e70-8751-f463981c2bd4",
+        "ts": "2025-11-09T07:11:05.496Z",
+        "ts_epoch": 1762672265.496,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/09/rollout-2025-11-09T19-43-58-019a6b6f-27af-7121-b2f9-76c3a7eed46f.jsonl",
+        "limit_id": null,
+        "pct_from": 34.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a6b6f-27af-7121-b2f9-76c3a7eed46f",
+        "ts": "2025-11-10T07:26:25.813Z",
+        "ts_epoch": 1762759585.813,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/08/rollout-2025-11-08T21-57-31-019a66c3-12d7-79b3-8fdf-2e0b821f0038.jsonl",
+        "limit_id": null,
+        "pct_from": 48.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a66c3-12d7-79b3-8fdf-2e0b821f0038",
+        "ts": "2025-11-10T21:00:59.969Z",
+        "ts_epoch": 1762808459.969,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/10/rollout-2025-11-10T15-36-18-019a6fb2-c67d-7ba0-b522-53a7a25530dc.jsonl",
+        "limit_id": null,
+        "pct_from": 12.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a6fb2-c67d-7ba0-b522-53a7a25530dc",
+        "ts": "2025-11-11T02:22:42.682Z",
+        "ts_epoch": 1762827762.682,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/11/rollout-2025-11-11T02-28-49-019a7208-2c52-7dc0-b814-117f1b5c0822.jsonl",
+        "limit_id": null,
+        "pct_from": 7.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a7208-2c52-7dc0-b814-117f1b5c0822",
+        "ts": "2025-11-11T22:23:31.599Z",
+        "ts_epoch": 1762899811.599,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/11/rollout-2025-11-11T16-38-06-019a7511-b5ef-7b00-8ce8-4a7f982ba9af.jsonl",
+        "limit_id": null,
+        "pct_from": 36.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a7511-b5ef-7b00-8ce8-4a7f982ba9af",
+        "ts": "2025-11-12T03:23:43.870Z",
+        "ts_epoch": 1762917823.87,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/12/rollout-2025-11-12T13-01-46-019a7972-02bb-7513-8aba-0a889f82adba.jsonl",
+        "limit_id": null,
+        "pct_from": 21.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a7972-02bb-7513-8aba-0a889f82adba",
+        "ts": "2025-11-13T00:07:55.611Z",
+        "ts_epoch": 1762992475.611,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/14/rollout-2025-11-14T22-38-48-019a85cf-0684-7410-85ed-bd74dd3cd181.jsonl",
+        "limit_id": null,
+        "pct_from": 27.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a85cf-0684-7410-85ed-bd74dd3cd181",
+        "ts": "2025-11-16T19:44:45.986Z",
+        "ts_epoch": 1763322285.986,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/16/rollout-2025-11-16T14-58-53-019a8e76-ad27-7002-b693-a33925675842.jsonl",
+        "limit_id": null,
+        "pct_from": 20.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a8e76-ad27-7002-b693-a33925675842",
+        "ts": "2025-11-17T01:03:02.166Z",
+        "ts_epoch": 1763341382.166,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/16/rollout-2025-11-16T23-01-45-019a9030-c238-7cf2-b476-b41623622e21.jsonl",
+        "limit_id": null,
+        "pct_from": 31.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a9030-c238-7cf2-b476-b41623622e21",
+        "ts": "2025-11-17T06:03:25.171Z",
+        "ts_epoch": 1763359405.171,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/17/rollout-2025-11-17T17-17-15-019a941b-b617-7461-9f9c-52b21299563e.jsonl",
+        "limit_id": null,
+        "pct_from": 35.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a941b-b617-7461-9f9c-52b21299563e",
+        "ts": "2025-11-18T04:18:45.492Z",
+        "ts_epoch": 1763439525.492,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/25/rollout-2025-11-25T20-19-44-019abdf5-a6c8-7081-94ad-80eea42f4194.jsonl",
+        "limit_id": null,
+        "pct_from": 21.0,
+        "pct_to": 7.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019abdf5-a6c8-7081-94ad-80eea42f4194",
+        "ts": "2025-11-26T06:44:35.028Z",
+        "ts_epoch": 1764139475.028,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/26/rollout-2025-11-26T16-41-32-019ac254-40fd-7151-8952-35448ebceb28.jsonl",
+        "limit_id": null,
+        "pct_from": 24.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019ac254-40fd-7151-8952-35448ebceb28",
+        "ts": "2025-11-27T00:23:31.977Z",
+        "ts_epoch": 1764203011.977,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/26/rollout-2025-11-26T16-41-32-019ac254-40fd-7151-8952-35448ebceb28.jsonl",
+        "limit_id": null,
+        "pct_from": 30.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019ac254-40fd-7151-8952-35448ebceb28",
+        "ts": "2025-11-27T05:24:20.021Z",
+        "ts_epoch": 1764221060.021,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/26/rollout-2025-11-26T16-41-32-019ac254-40fd-7151-8952-35448ebceb28.jsonl",
+        "limit_id": null,
+        "pct_from": 20.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019ac254-40fd-7151-8952-35448ebceb28",
+        "ts": "2025-11-27T20:28:51.220Z",
+        "ts_epoch": 1764275331.22,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/26/rollout-2025-11-26T16-41-32-019ac254-40fd-7151-8952-35448ebceb28.jsonl",
+        "limit_id": null,
+        "pct_from": 18.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019ac254-40fd-7151-8952-35448ebceb28",
+        "ts": "2025-11-28T01:58:59.762Z",
+        "ts_epoch": 1764295139.762,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/27/rollout-2025-11-27T21-58-08-019ac89c-77ed-7370-a433-656a0926abda.jsonl",
+        "limit_id": null,
+        "pct_from": 37.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019ac89c-77ed-7370-a433-656a0926abda",
+        "ts": "2025-11-28T07:01:07.847Z",
+        "ts_epoch": 1764313267.847,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/26/rollout-2025-11-26T16-41-32-019ac254-40fd-7151-8952-35448ebceb28.jsonl",
+        "limit_id": null,
+        "pct_from": 37.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019ac254-40fd-7151-8952-35448ebceb28",
+        "ts": "2025-11-28T07:04:30.307Z",
+        "ts_epoch": 1764313470.307,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/27/rollout-2025-11-27T21-58-08-019ac89c-77ed-7370-a433-656a0926abda.jsonl",
+        "limit_id": null,
+        "pct_from": 56.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019ac89c-77ed-7370-a433-656a0926abda",
+        "ts": "2025-11-28T13:07:36.340Z",
+        "ts_epoch": 1764335256.34,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/28/rollout-2025-11-28T17-44-53-019accda-f598-72d3-b7a5-ee51f79e5a63.jsonl",
+        "limit_id": null,
+        "pct_from": 15.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019accda-f598-72d3-b7a5-ee51f79e5a63",
+        "ts": "2025-11-29T19:28:52.591Z",
+        "ts_epoch": 1764444532.591,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/28/rollout-2025-11-28T17-44-53-019accda-f598-72d3-b7a5-ee51f79e5a63.jsonl",
+        "limit_id": null,
+        "pct_from": 3.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019accda-f598-72d3-b7a5-ee51f79e5a63",
+        "ts": "2025-12-01T05:11:03.557Z",
+        "ts_epoch": 1764565863.557,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/28/rollout-2025-11-28T17-44-53-019accda-f598-72d3-b7a5-ee51f79e5a63.jsonl",
+        "limit_id": null,
+        "pct_from": 4.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019accda-f598-72d3-b7a5-ee51f79e5a63",
+        "ts": "2025-12-07T21:36:15.966Z",
+        "ts_epoch": 1765143375.966,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/11/08/rollout-2025-11-08T21-57-31-019a66c3-12d7-79b3-8fdf-2e0b821f0038.jsonl",
+        "limit_id": null,
+        "pct_from": 5.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019a66c3-12d7-79b3-8fdf-2e0b821f0038",
+        "ts": "2025-12-10T21:33:53.085Z",
+        "ts_epoch": 1765402433.085,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/12/13/rollout-2025-12-13T23-39-48-019b1b5f-4b2c-7461-94c8-c2e3b2475828.jsonl",
+        "limit_id": null,
+        "pct_from": 25.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019b1b5f-4b2c-7461-94c8-c2e3b2475828",
+        "ts": "2025-12-15T04:32:03.785Z",
+        "ts_epoch": 1765773123.785,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/12/13/rollout-2025-12-13T23-39-48-019b1b5f-4b2c-7461-94c8-c2e3b2475828.jsonl",
+        "limit_id": null,
+        "pct_from": 3.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019b1b5f-4b2c-7461-94c8-c2e3b2475828",
+        "ts": "2025-12-15T23:26:36.419Z",
+        "ts_epoch": 1765841196.419,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/12/15/rollout-2025-12-15T20-29-07-019b24fd-7018-7893-af58-038fe88a82d4.jsonl",
+        "limit_id": null,
+        "pct_from": 8.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019b24fd-7018-7893-af58-038fe88a82d4",
+        "ts": "2025-12-16T04:48:25.109Z",
+        "ts_epoch": 1765860505.109,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/12/15/rollout-2025-12-15T20-29-07-019b24fd-7018-7893-af58-038fe88a82d4.jsonl",
+        "limit_id": null,
+        "pct_from": 3.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019b24fd-7018-7893-af58-038fe88a82d4",
+        "ts": "2025-12-16T19:10:55.156Z",
+        "ts_epoch": 1765912255.156,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/12/16/rollout-2025-12-16T21-11-38-019b2a4a-b816-7e10-bdee-2f5ef7d42ad9.jsonl",
+        "limit_id": null,
+        "pct_from": 32.0,
+        "pct_to": 11.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019b2a4a-b816-7e10-bdee-2f5ef7d42ad9",
+        "ts": "2025-12-17T10:29:11.730Z",
+        "ts_epoch": 1765967351.73,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/12/17/rollout-2025-12-17T22-07-34-019b2fa4-48e3-7d02-8ab5-7c76b85135b1.jsonl",
+        "limit_id": null,
+        "pct_from": 50.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019b2fa4-48e3-7d02-8ab5-7c76b85135b1",
+        "ts": "2025-12-18T09:24:19.658Z",
+        "ts_epoch": 1766049859.658,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/12/17/rollout-2025-12-17T22-07-34-019b2fa4-48e3-7d02-8ab5-7c76b85135b1.jsonl",
+        "limit_id": null,
+        "pct_from": 30.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019b2fa4-48e3-7d02-8ab5-7c76b85135b1",
+        "ts": "2025-12-18T20:28:10.197Z",
+        "ts_epoch": 1766089690.197,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/12/18/rollout-2025-12-18T14-35-59-019b332d-34ba-7511-840b-1a109d3f4296.jsonl",
+        "limit_id": null,
+        "pct_from": 74.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019b332d-34ba-7511-840b-1a109d3f4296",
+        "ts": "2025-12-19T01:37:42.119Z",
+        "ts_epoch": 1766108262.119,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/12/18/rollout-2025-12-18T17-25-29-019b33c8-62fa-7493-b9ca-0880ed43bcc0.jsonl",
+        "limit_id": null,
+        "pct_from": 74.0,
+        "pct_to": 44.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019b33c8-62fa-7493-b9ca-0880ed43bcc0",
+        "ts": "2025-12-19T06:35:22.902Z",
+        "ts_epoch": 1766126122.902,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/12/18/rollout-2025-12-18T14-35-59-019b332d-34ba-7511-840b-1a109d3f4296.jsonl",
+        "limit_id": null,
+        "pct_from": 46.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019b332d-34ba-7511-840b-1a109d3f4296",
+        "ts": "2025-12-19T06:38:54.903Z",
+        "ts_epoch": 1766126334.903,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/12/18/rollout-2025-12-18T17-25-29-019b33c8-62fa-7493-b9ca-0880ed43bcc0.jsonl",
+        "limit_id": null,
+        "pct_from": 46.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019b33c8-62fa-7493-b9ca-0880ed43bcc0",
+        "ts": "2025-12-19T06:40:17.929Z",
+        "ts_epoch": 1766126417.929,
+        "turn_id": null,
+        "window_minutes": 300
+      },
+      {
+        "file": "2025/12/18/rollout-2025-12-18T17-25-29-019b33c8-62fa-7493-b9ca-0880ed43bcc0.jsonl",
+        "limit_id": null,
+        "pct_from": 18.0,
+        "pct_to": 0.0,
+        "plan_type": null,
+        "reason": "cycle_boundary",
+        "role": "primary",
+        "session_id": "019b33c8-62fa-7493-b9ca-0880ed43bcc0",
+        "ts": "2025-12-19T19:52:31.193Z",
+        "ts_epoch": 1766173951.193,
+        "turn_id": null,
+        "window_minutes": 300
+      }
+    ],
+    "valid_primary_intervals": 3801,
+    "valid_secondary_intervals": 1429
+  },
+  "capacity": {},
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "duplicates": {
+    "counter_regressions": 13,
+    "dup_rows_by_day_top": [
+      [
+        "2026-03-14",
+        118
+      ],
+      [
+        "2026-01-15",
+        63
+      ],
+      [
+        "2026-03-25",
+        4
+      ]
+    ],
+    "dup_rows_by_file_top": [
+      [
+        "2026/03/13/rollout-2026-03-13T20-28-41-019ce9f5-bc80-7e92-8600-7b663d5cee87.jsonl",
+        59
+      ],
+      [
+        "2026/01/14/rollout-2026-01-14T21-55-07-019bbfca-f352-7f71-a5e6-dab0d61d0583.jsonl",
+        32
+      ],
+      [
+        "2026/03/25/rollout-2026-03-25T13-00-59-019d2628-2965-7532-ad0d-b5e95af4bb2b.jsonl",
+        1
+      ],
+      [
+        "2026/03/25/rollout-2026-03-25T13-10-57-019d2631-47f9-7b53-82f5-d3a4af283db4.jsonl",
+        1
+      ]
+    ],
+    "exact_duplicate_extra_rows": 93,
+    "exact_duplicate_signatures": 92,
+    "percent_regressions": 1086,
+    "repeated_cumulative_states": 28569
+  },
+  "duration_seconds": 11.7,
+  "estimator_defensibility": {
+    "envelope": "Assumes a single account-wide counter with stale/racy reads below running max. Not evidence-backed; reported for comparison only.",
+    "per_stream": "Within-turn pct streams are near-monotonic; turnId is the only observable scope carrier; merging parallel streams is invalid."
+  },
+  "events_loaded": 58161,
+  "generated": "2026-08-21T13:09:40Z",
+  "harness": {
+    "after": {
+      "cache_ratio": {
+        "iqr": 0.0,
+        "max": 0.9,
+        "mean": 0.9,
+        "median": 0.9,
+        "min": 0.9,
+        "n": 1,
+        "p10": 0.9,
+        "p25": 0.9,
+        "p75": 0.9,
+        "p90": 0.9,
+        "stdev": null
+      },
+      "cached_input_per_session": {
+        "iqr": 0,
+        "max": 1199872,
+        "mean": 1199872.0,
+        "median": 1199872,
+        "min": 1199872,
+        "n": 1,
+        "p10": 1199872,
+        "p25": 1199872,
+        "p75": 1199872,
+        "p90": 1199872,
+        "stdev": null
+      },
+      "duration_s": {
+        "iqr": 0.0,
+        "max": 391.3,
+        "mean": 391.3,
+        "median": 391.3,
+        "min": 391.3,
+        "n": 1,
+        "p10": 391.3,
+        "p25": 391.3,
+        "p75": 391.3,
+        "p90": 391.3,
+        "stdev": null
+      },
+      "events_per_session": {
+        "iqr": 0,
+        "max": 26,
+        "mean": 26.0,
+        "median": 26,
+        "min": 26,
+        "n": 1,
+        "p10": 26,
+        "p25": 26,
+        "p75": 26,
+        "p90": 26,
+        "stdev": null
+      },
+      "fresh_input_per_session": {
+        "iqr": 0,
+        "max": 94922,
+        "mean": 94922.0,
+        "median": 94922,
+        "min": 94922,
+        "n": 1,
+        "p10": 94922,
+        "p25": 94922,
+        "p75": 94922,
+        "p90": 94922,
+        "stdev": null
+      },
+      "output_per_session": {
+        "iqr": 0,
+        "max": 12623,
+        "mean": 12623.0,
+        "median": 12623,
+        "min": 12623,
+        "n": 1,
+        "p10": 12623,
+        "p25": 12623,
+        "p75": 12623,
+        "p90": 12623,
+        "stdev": null
+      },
+      "reasoning_per_session": {
+        "iqr": 0,
+        "max": 3046,
+        "mean": 3046.0,
+        "median": 3046,
+        "min": 3046,
+        "n": 1,
+        "p10": 3046,
+        "p25": 3046,
+        "p75": 3046,
+        "p90": 3046,
+        "stdev": null
+      },
+      "sessions": 1,
+      "tokens_per_session": {
+        "iqr": 0,
+        "max": 1307417,
+        "mean": 1307417.0,
+        "median": 1307417,
+        "min": 1307417,
+        "n": 1,
+        "p10": 1307417,
+        "p25": 1307417,
+        "p75": 1307417,
+        "p90": 1307417,
+        "stdev": null
+      }
+    },
+    "before": {
+      "cache_ratio": {
+        "iqr": 0.1,
+        "max": 1.0,
+        "mean": 0.9,
+        "median": 0.9,
+        "min": 0.0,
+        "n": 216,
+        "p10": 0.8,
+        "p25": 0.9,
+        "p75": 1.0,
+        "p90": 1.0,
+        "stdev": 0.1
+      },
+      "cached_input_per_session": {
+        "iqr": 29749504,
+        "max": 245326592,
+        "mean": 26114138.7,
+        "median": 7816320,
+        "min": 0,
+        "n": 216,
+        "p10": 415360,
+        "p25": 2011264,
+        "p75": 31760768,
+        "p90": 84058496,
+        "stdev": 41727237.2
+      },
+      "duration_s": {
+        "iqr": 21409.7,
+        "max": 2742076.9,
+        "mean": 41582.9,
+        "median": 5505.2,
+        "min": 2.4,
+        "n": 215,
+        "p10": 182.1,
+        "p25": 842.6,
+        "p75": 22252.4,
+        "p90": 68815.8,
+        "stdev": 207489.4
+      },
+      "events_per_session": {
+        "iqr": 303,
+        "max": 2038,
+        "mean": 258.4,
+        "median": 118,
+        "min": 1,
+        "n": 225,
+        "p10": 16,
+        "p25": 41,
+        "p75": 344,
+        "p90": 764,
+        "stdev": 339.0
+      },
+      "fresh_input_per_session": {
+        "iqr": 1580912,
+        "max": 24825394,
+        "mean": 1641654.4,
+        "median": 656039,
+        "min": 1416,
+        "n": 216,
+        "p10": 64819,
+        "p25": 236791,
+        "p75": 1817703,
+        "p90": 4318788,
+        "stdev": 2704872.9
+      },
+      "output_per_session": {
+        "iqr": 123478,
+        "max": 942963,
+        "mean": 116524.8,
+        "median": 63694,
+        "min": 38,
+        "n": 216,
+        "p10": 8478,
+        "p25": 22866,
+        "p75": 146344,
+        "p90": 291558,
+        "stdev": 149844.5
+      },
+      "reasoning_per_session": {
+        "iqr": 61634,
+        "max": 472520,
+        "mean": 56261.4,
+        "median": 27792,
+        "min": 0,
+        "n": 225,
+        "p10": 2624,
+        "p25": 9472,
+        "p75": 71106,
+        "p90": 134208,
+        "stdev": 78206.2
+      },
+      "sessions": 225,
+      "tokens_per_session": {
+        "iqr": 31618578,
+        "max": 257403912,
+        "mean": 27394235.7,
+        "median": 8382820,
+        "min": 13201,
+        "n": 220,
+        "p10": 376892,
+        "p25": 1960330,
+        "p75": 33578908,
+        "p90": 86996301,
+        "stdev": 43968858.2
+      }
+    },
+    "note": "session composition: all sessions starting before vs on/after 2026-07-12T19:15:48Z; caveat: no activity 2026-07-15..07-20 (gap) and plan changes prolite->plus 2026-08-10 confound the after window"
+  },
+  "july12_transition": {
+    "boundary_epoch": 1783883748.528,
+    "boundary_ts": "2026-07-12T19:15:48.528Z",
+    "note": "Evidence gap 2026-07-15..07-20 (no activity; operator idle) means '7d_after' samples only through 07-20+.",
+    "propagation": "7 files straddle: last 300-primary at 2026-07-12T20:32:24.953Z (+76.6 min after the first 10080-primary). All straddling files flip at the same wall-clock moments (19:15:48, 19:25:32, 19:25:36, 19:25:59, 20:32:15-24), i.e., the change is a corpus-wide wall-clock server-side regime change, NOT a session-local artifact. 172 files never see 10080; 212 files never see 300."
+  },
+  "lane": "desktop",
+  "oscillation": {
+    "explanation_status": "RESOLVED_MECHANISM (see oscillation_analysis)",
+    "files_with_multiple_turn_streams": 0,
+    "per_turn_residual_regressions": {}
+  },
+  "pass1_run": "desktop-20260821-124639",
+  "plan_chronology": {
+    "plus": {
+      "first": "2026-03-13T23:43:00Z",
+      "last": "2026-05-23T21:32:57Z",
+      "n": 856
+    },
+    "prolite": {
+      "first": "2026-06-05T04:45:36Z",
+      "last": "2026-08-05T02:23:07Z",
+      "n": 45
+    },
+    "team": {
+      "first": "2026-03-06T23:04:42Z",
+      "last": "2026-03-10T00:52:20Z",
+      "n": 1030
+    }
+  },
+  "quantization": {
+    "distinct_fractional_parts": {
+      "0.0": 115112
+    },
+    "integer_bucketed": true
+  },
+  "reset_semantics": {
+    "implication": "Old weekly secondary and new weekly primary are NOT scope-equivalent: old = account-wide weekly; new = per-stream weekly. Same-duration burn comparison is valid only as a workload-composition comparison, not entitlement.",
+    "new_primary_10080": "1730 distinct raw reset values collapsing to ~81 clusters at 120s tolerance; heavy clusters are shared weekly boundaries with \u00b11-120s jitter; Aug 5-6 shows per-stream resets spaced ~2min apart; counter scope is BELOW the whole account (per-stream/per-model), unlike the old secondary weekly counter",
+    "old_primary_300": "143 distinct reset values, 41 reused >100x; 5h rolling window, account-level counter",
+    "old_secondary_10080": "63 distinct reset values, top values reused thousands of times; weekly boundary, account-level counter"
+  },
+  "run_id": "desktop-pass2-v2-rejections-explicit",
+  "spark_stratum": {
+    "events": 1978,
+    "note": "codex_bengalfox/GPT-5.3-Codex-Spark stratum, excluded from general burn",
+    "sessions": 12
+  },
+  "tool": "pass2_harden_accounting",
+  "usage_semantics": {
+    "monotonic_sessions": 200,
+    "regressing_sessions": 12,
+    "sessions_evaluated": 212,
+    "sum_last_over_max_total_ratio": {
+      "iqr": 0.1,
+      "max": 3.0,
+      "mean": 1.9,
+      "median": 2.0,
+      "min": 1.0,
+      "n": 212,
+      "p10": 1.0,
+      "p25": 1.9,
+      "p75": 2.0,
+      "p90": 2.1,
+      "stdev": 0.4
+    }
+  },
+  "version": "1.0.1"
+}

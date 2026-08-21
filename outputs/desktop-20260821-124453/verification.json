@@ -1,0 +1,126 @@
+{
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "checks": {
+    "dropped_records": {
+      "bad_line_detail_rows": 1,
+      "note": "bad_lines capped at 500 detail rows; total counts exact",
+      "passed": true,
+      "rollout_dropped": 1,
+      "session_index_dropped": 0
+    },
+    "evidence_immutability": {
+      "failures": [
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/08/rollout-2025-09-08T19-46-10-bc92a071-77ee-469b-862f-acffb8bc466d.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/08/rollout-2025-09-08T19-47-59-e36b0327-d538-4760-aacf-9d02482cd350.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/08/rollout-2025-09-08T19-48-38-b426c122-7d0c-4382-b873-23ae46511b7b.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/09/rollout-2025-09-09T01-18-48-765137f4-4027-4c90-b2bd-7a7c5ed086d0.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/09/rollout-2025-09-09T09-17-01-7bfda7a6-d5ce-42d4-9a53-86f6233acd31.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/09/rollout-2025-09-09T12-58-42-f8e25cb0-ea06-4eab-aae9-edf4f49e279e.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/11/rollout-2025-09-11T23-16-21-0a43218a-3510-46e3-a1a9-c754636330d5.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/11/rollout-2025-09-11T23-59-38-ba15cf17-1369-4bdf-8654-7a641e3ed843.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/12/rollout-2025-09-12T05-03-36-951ae3f3-2c51-4fd6-a6d4-af9c0061e3be.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/12/rollout-2025-09-12T18-29-05-6af3b025-e4f9-4093-ad31-be212aa46cde.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/12/rollout-2025-09-12T22-12-32-07efa705-a466-4813-9b86-da82a9edeedf.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/13/rollout-2025-09-13T00-16-17-1c8cf052-a537-402c-861e-289129a676a4.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/13/rollout-2025-09-13T00-19-07-4964e2bb-4f9c-4246-b099-0e23cbd7b74d.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/13/rollout-2025-09-13T01-31-02-4235af69-e909-4c1d-a576-1f553adb4ddf.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/13/rollout-2025-09-13T03-27-40-effbd458-b5e5-4fa7-a8a2-89741b92aecf.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/13/rollout-2025-09-13T04-23-26-3b4a1a31-d21a-412d-a17c-4daeb1dbbde2.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/13/rollout-2025-09-13T08-55-01-384c5fd3-82a4-431b-aece-803471113843.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/13/rollout-2025-09-13T20-54-48-9bc74d3e-fb46-4fcc-a0bf-ef9fe529df51.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/14/rollout-2025-09-14T20-32-57-756c8171-87ae-4858-b136-cc2329874aae.jsonl"
+        },
+        {
+          "error": "missing",
+          "file": "desktop/sessions/09/15/rollout-2025-09-15T21-05-14-4babd27e-b0cb-495f-b859-37f083a45d27.jsonl"
+        }
+      ],
+      "files": 310,
+      "passed": false
+    },
+    "parse_accounting": {
+      "issues": [],
+      "passed": true
+    },
+    "session_consistency": {
+      "passed": true,
+      "sessions_in_agg": 226,
+      "sessions_in_events": 226
+    },
+    "timestamp_ordering": {
+      "event_rows": 58161,
+      "files_with_backwards_ts": 0,
+      "passed": true
+    }
+  },
+  "counts": {
+    "rate_limit_observations": 16592,
+    "rollout_files": 309,
+    "rollout_files_with_token_count": 226,
+    "sessions_reconstructed": 253,
+    "token_count_events": 58161
+  },
+  "lane": "desktop",
+  "overall_status": "FAIL",
+  "reasons": [
+    "EVIDENCE_HASH_FAIL"
+  ],
+  "run_id": "20260821-124453",
+  "tool_version": "0.2.0"
+}

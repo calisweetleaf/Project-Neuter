@@ -1,0 +1,246 @@
+{
+  "finding_status": "measurement only; no scope or reset-causality conclusion",
+  "input": {
+    "exact_reset_trajectories": 1938,
+    "ledger_rows": 69489,
+    "malformed_ledger_rows": 0,
+    "sessions_with_ledger_events": 446
+  },
+  "measurement": "trajectory_start_anchoring",
+  "method": {
+    "anchoring_test": "first retained observation of an exact reset epoch minus session_start of the observing session",
+    "interpretation_boundary": "A small offset supports only session-observation co-occurrence; it cannot establish server-side reset creation or client restart causality.",
+    "session_start": "earliest retained accounting-ledger event for session_id",
+    "trajectory_identity": "exact (limit_id, plan_type, role, window_minutes, reset_epoch)"
+  },
+  "nominal_summaries": [
+    {
+      "exact_reset_epochs": 2,
+      "first_observation_offsets_seconds": {
+        "at_or_under_seconds": {
+          "1": 1,
+          "30": 2,
+          "300": 2,
+          "5": 2,
+          "60": 2
+        },
+        "max": 3.389,
+        "median": 1.6945,
+        "min": 0.0
+      },
+      "ledger_role_observations": 36,
+      "nominal": {
+        "limit_id": "codex",
+        "plan_type": "free",
+        "role": "primary",
+        "window_minutes": 43200
+      }
+    },
+    {
+      "exact_reset_epochs": 7,
+      "first_observation_offsets_seconds": {
+        "at_or_under_seconds": {
+          "1": 3,
+          "30": 5,
+          "300": 7,
+          "5": 4,
+          "60": 6
+        },
+        "max": 234.707,
+        "median": 4.781,
+        "min": 0.0
+      },
+      "ledger_role_observations": 1488,
+      "nominal": {
+        "limit_id": "codex",
+        "plan_type": "plus",
+        "role": "primary",
+        "window_minutes": 10080
+      }
+    },
+    {
+      "exact_reset_epochs": 103,
+      "first_observation_offsets_seconds": {
+        "at_or_under_seconds": {
+          "1": 43,
+          "30": 63,
+          "300": 69,
+          "5": 50,
+          "60": 64
+        },
+        "max": 224806.091,
+        "median": 6.805,
+        "min": 0.0
+      },
+      "ledger_role_observations": 24684,
+      "nominal": {
+        "limit_id": "codex",
+        "plan_type": "prolite",
+        "role": "primary",
+        "window_minutes": 300
+      }
+    },
+    {
+      "exact_reset_epochs": 28,
+      "first_observation_offsets_seconds": {
+        "at_or_under_seconds": {
+          "1": 7,
+          "30": 12,
+          "300": 18,
+          "5": 8,
+          "60": 14
+        },
+        "max": 9936.952,
+        "median": 57.8745,
+        "min": 0.0
+      },
+      "ledger_role_observations": 38513,
+      "nominal": {
+        "limit_id": "codex",
+        "plan_type": "prolite",
+        "role": "primary",
+        "window_minutes": 10080
+      }
+    },
+    {
+      "exact_reset_epochs": 23,
+      "first_observation_offsets_seconds": {
+        "at_or_under_seconds": {
+          "1": 8,
+          "30": 12,
+          "300": 14,
+          "5": 9,
+          "60": 13
+        },
+        "max": 40115.733,
+        "median": 21.03,
+        "min": 0.0
+      },
+      "ledger_role_observations": 24684,
+      "nominal": {
+        "limit_id": "codex",
+        "plan_type": "prolite",
+        "role": "secondary",
+        "window_minutes": 10080
+      }
+    },
+    {
+      "exact_reset_epochs": 40,
+      "first_observation_offsets_seconds": {
+        "at_or_under_seconds": {
+          "1": 0,
+          "30": 0,
+          "300": 0,
+          "5": 0,
+          "60": 0
+        },
+        "max": 3029.68,
+        "median": 1858.4595,
+        "min": 1001.85
+      },
+      "ledger_role_observations": 40,
+      "nominal": {
+        "limit_id": "codex_bengalfox",
+        "plan_type": "prolite",
+        "role": "primary",
+        "window_minutes": 300
+      }
+    },
+    {
+      "exact_reset_epochs": 1695,
+      "first_observation_offsets_seconds": {
+        "at_or_under_seconds": {
+          "1": 0,
+          "30": 0,
+          "300": 0,
+          "5": 0,
+          "60": 0
+        },
+        "max": 32000.763,
+        "median": 23817.773,
+        "min": 11287.622
+      },
+      "ledger_role_observations": 3144,
+      "nominal": {
+        "limit_id": "codex_bengalfox",
+        "plan_type": "prolite",
+        "role": "primary",
+        "window_minutes": 10080
+      }
+    },
+    {
+      "exact_reset_epochs": 40,
+      "first_observation_offsets_seconds": {
+        "at_or_under_seconds": {
+          "1": 0,
+          "30": 0,
+          "300": 0,
+          "5": 0,
+          "60": 0
+        },
+        "max": 3029.68,
+        "median": 1858.4595,
+        "min": 1001.85
+      },
+      "ledger_role_observations": 40,
+      "nominal": {
+        "limit_id": "codex_bengalfox",
+        "plan_type": "prolite",
+        "role": "secondary",
+        "window_minutes": 10080
+      }
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "relative_ledger": "outputs/laptop-20260820-221938/accounting_events.jsonl",
+    "run_id": "laptop-20260820-221938",
+    "sha256": "96547057e80f4aa5cd3f92e2da8a689c6485bffb1f43a554f4147c4eb879da58"
+  },
+  "target": {
+    "at_or_under_seconds": {
+      "1": 7,
+      "30": 12,
+      "300": 18,
+      "5": 8,
+      "60": 14
+    },
+    "nominal": {
+      "limit_id": "codex",
+      "plan_type": "prolite",
+      "role": "primary",
+      "window_minutes": 10080
+    },
+    "offsets_seconds": [
+      6095.364,
+      12.582,
+      293.244,
+      9919.624,
+      9936.952,
+      0.0,
+      7.338,
+      0.0,
+      8.021,
+      49.893,
+      2448.843,
+      210.542,
+      2468.362,
+      300.35,
+      764.404,
+      0.0,
+      189.872,
+      0.0,
+      6.952,
+      54.04,
+      0.0,
+      1029.139,
+      3021.202,
+      0.0,
+      0.0,
+      4.33,
+      312.556,
+      61.709
+    ],
+    "trajectory_count": 28
+  }
+}

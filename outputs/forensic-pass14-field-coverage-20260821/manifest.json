@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "active_tools": 11,
+    "desktop_events": 58161,
+    "field_rows": 54,
+    "laptop_events": 69489,
+    "lexical_gap_rows": 0
+  },
+  "outputs": [
+    "field_coverage_findings.md",
+    "ledger_field_inventory.csv",
+    "lexical_analysis_gaps.csv",
+    "tool_field_cross_reference.csv"
+  ],
+  "sources": {
+    "desktop": {
+      "bytes": 44335896,
+      "sha256": "71d1f5aba640da2726c4f6a283853b4cf7cc5e0980175b9b19317e1e1207ec49"
+    },
+    "laptop": {
+      "bytes": 55632780,
+      "sha256": "96547057e80f4aa5cd3f92e2da8a689c6485bffb1f43a554f4147c4eb879da58"
+    }
+  }
+}

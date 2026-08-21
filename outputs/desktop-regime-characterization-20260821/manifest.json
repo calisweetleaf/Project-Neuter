@@ -1,0 +1,17 @@
+{
+  "files": {
+    "desktop_earliest_regime.json": {
+      "bytes": 1597,
+      "sha256": "93081d193b347161809f888a83cf3fc69676fb14b812e11e85d1d53dea116e61"
+    },
+    "desktop_regime_inventory.json": {
+      "bytes": 4945,
+      "sha256": "eded3b682a0d1ba4a1c3fea42dabf836cc140bc944aa590d1e47f615e81030c8"
+    },
+    "desktop_regime_summary.json": {
+      "bytes": 2515,
+      "sha256": "c6691d9c55ae2f3fccaf5e6c6ff7ff07e507afd86f4ac81313d9f1ebd2023ed6"
+    }
+  },
+  "schema_version": 1
+}

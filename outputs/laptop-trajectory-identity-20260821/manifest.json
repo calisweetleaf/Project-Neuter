@@ -1,0 +1,13 @@
+{
+  "files": {
+    "trajectory_start_anchoring.json": {
+      "bytes": 5748,
+      "sha256": "bf09b400b7fef7d73966198bc08640c7c859fa1a0f42884c0e277e43ca0ee782"
+    },
+    "trajectory_start_anchoring_target.jsonl": {
+      "bytes": 15600,
+      "sha256": "992f59bff87deb7860f0111681b1ef34ce9fb8990631e458d792a5092202212d"
+    }
+  },
+  "schema_version": 1
+}

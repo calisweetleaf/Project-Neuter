@@ -1,0 +1,160 @@
+{
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "comparison_kind": "structural chronology and counter-identity comparison",
+  "comparison_outcome": {
+    "defensible_finding": "The desktop corpus provides direct historical evidence of an older 299/10079 dual-window configuration predating the laptop corpus, but it does not provide a clean pre-change numerical counter baseline under the retained evidence.",
+    "desktop_old_vs_laptop_new_scope_equivalence": "NOT_ESTABLISHED",
+    "next_decision_surface": "A numerical old-versus-new claim requires an operator-approved, trajectory-identity and replay-admissibility methodology; no such method is introduced by this report.",
+    "numeric_entitlement_comparison": "NOT_PERFORMED",
+    "structural_comparison": "COMPLETE",
+    "why_numeric_comparison_is_not_performed": [
+      "The earliest observed desktop historical candidate has severe reset-epoch overlap.",
+      "Desktop historical records omit limit_id and plan_type, preventing nominal identity equivalence to the selected laptop target.",
+      "Both lanes retain replay/restamp candidates without an evidence-backed exclusion policy.",
+      "Existing laptop estimator and scope semantics are disputed; their aggregate slopes are not entitlement measurements."
+    ]
+  },
+  "counter_identity_comparison": {
+    "desktop_historical_candidate": {
+      "baseline_status": "NOT_CLEAN",
+      "identity": {
+        "limit_id": null,
+        "plan_type": null,
+        "primary_window_minutes": 299,
+        "secondary_window_minutes": 10079
+      },
+      "primary": {
+        "counter_movement": {
+          "decreases": 0,
+          "increases": 1462,
+          "unchanged": 1656
+        },
+        "exact_raw_reset_tuples": 3271,
+        "integer_normalized_reset_epochs": 310,
+        "max_concurrent_epochs": 27,
+        "overlapping_epoch_pairs": 3664
+      },
+      "reason": "Multiple overlapping integer-normalized reset epochs occur under the candidate regime, so the nominal tuple does not identify one counter trajectory.",
+      "secondary": {
+        "counter_movement": {
+          "decreases": 0,
+          "increases": 973,
+          "unchanged": 2301
+        },
+        "exact_raw_reset_tuples": 3081,
+        "integer_normalized_reset_epochs": 154,
+        "max_concurrent_epochs": 39,
+        "overlapping_epoch_pairs": 2706
+      }
+    },
+    "laptop_new_target": {
+      "anchoring_boundary": "A small offset supports only session-observation co-occurrence; it cannot establish server-side reset creation or client restart causality.",
+      "exact_reset_epochs": 28,
+      "identity": {
+        "limit_id": "codex",
+        "plan_type": "prolite",
+        "role": "primary",
+        "window_minutes": 10080
+      }
+    },
+    "laptop_old_secondary_control": {
+      "exact_reset_epochs": 23,
+      "identity": {
+        "limit_id": "codex",
+        "plan_type": "prolite",
+        "role": "secondary",
+        "window_minutes": 10080
+      },
+      "interpretation_boundary": "Overlap falsifies a single trajectory for the nominal tuple over the observed interval; it does not establish account scope or server-side counter semantics.",
+      "overlap": {
+        "max_concurrent_exact_epochs": 3,
+        "overlapping_epoch_pairs": 10
+      }
+    }
+  },
+  "generated": "2026-08-21T13:17:59Z",
+  "inputs": {
+    "desktop_base": {
+      "bytes": 15472,
+      "relative_path": "outputs/desktop-20260821-124639/run_summary.json",
+      "sha256": "3fdba9e05ad651077b590c0b76ec8f4d807e96199a610bd8b09b9460baa0b116"
+    },
+    "desktop_regime": {
+      "bytes": 2723,
+      "relative_path": "outputs/desktop-regime-characterization-v3-tuples-workloads/desktop_regime_summary.json",
+      "sha256": "51c5818a6270829dcd5d8c5338b0942d8c132d7d6e5a99986df1e9893399ba94"
+    },
+    "desktop_replay": {
+      "bytes": 805,
+      "relative_path": "outputs/desktop-replay-runs-20260821/replay_run_summary.json",
+      "sha256": "a47ee8ff65e515ebccab2fa3023ab34d7b6e0acd1ca11e6719d559e9cb893086"
+    },
+    "laptop_base": {
+      "bytes": 13254,
+      "relative_path": "outputs/laptop-20260820-221938/run_summary.json",
+      "sha256": "d952c33b0b74172abda6e90393ac3f5f34a5b3033b81677480923d6708c65b7d"
+    },
+    "laptop_new_trajectory": {
+      "bytes": 5748,
+      "relative_path": "outputs/laptop-trajectory-identity-20260821/trajectory_start_anchoring.json",
+      "sha256": "bf09b400b7fef7d73966198bc08640c7c859fa1a0f42884c0e277e43ca0ee782"
+    },
+    "laptop_old_secondary": {
+      "bytes": 1019,
+      "relative_path": "outputs/laptop-old-secondary-overlap-20260821/trajectory_overlap_summary.json",
+      "sha256": "c5542d409db5759b0c2d26520bea1917bad22af6cd38f3060d317f5a91b5ccbb"
+    },
+    "laptop_replay": {
+      "bytes": 813,
+      "relative_path": "outputs/laptop-replay-runs-20260821/replay_run_summary.json",
+      "sha256": "05438554f460cef8d07e1574c1b0234da5d240367e68decbed8df43666c4be22"
+    }
+  },
+  "lane_coverage": {
+    "desktop": {
+      "base_run": "20260821-124639",
+      "earliest_observed_regime": {
+        "first_observed_at": "2025-10-02T03:03:54.815Z",
+        "identity": {
+          "limit_id": null,
+          "plan_type": null,
+          "primary_window_minutes": 299,
+          "secondary_window_minutes": 10079
+        },
+        "last_observed_at": "2025-10-30T11:19:44.507Z",
+        "observations": 3428,
+        "sessions": 8
+      },
+      "rate_limit_observations": 16592,
+      "token_count_events": 58161
+    },
+    "laptop": {
+      "base_run": "20260820-221938",
+      "measurement_boundary": "measurement only; no scope or reset-causality conclusion",
+      "rate_limit_observations": 4743,
+      "selected_new_exact_reset_epochs": 28,
+      "selected_new_trajectory_target": {
+        "limit_id": "codex",
+        "plan_type": "prolite",
+        "role": "primary",
+        "window_minutes": 10080
+      },
+      "token_count_events": 69489
+    }
+  },
+  "replay_context": {
+    "boundary": "Both lanes contain structural cross-session sequence candidates. They are retained context only; no candidate is automatically excluded as non-live accounting.",
+    "desktop": {
+      "case2_runs": 0,
+      "condensed_runs": 31,
+      "longest_matched_snapshot_count": 387
+    },
+    "laptop": {
+      "case2_runs": 2,
+      "condensed_runs": 644,
+      "longest_matched_snapshot_count": 2327
+    }
+  },
+  "tool": "compare_lane_structures",
+  "version": "1.0.0"
+}

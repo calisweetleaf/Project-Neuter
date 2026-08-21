@@ -1,0 +1,74 @@
+{
+  "earliest_regime": {
+    "assessment": "The earliest observed desktop rate-limit regime is structurally identified. Its numerical burn rows require trajectory identity assessment before use as a baseline; this report supplies that assessment without producing cross-device synthesis.",
+    "first_observed_at": "2025-10-02T03:03:54.815Z",
+    "identity": {
+      "limit_id": null,
+      "plan_type": null,
+      "primary_window_minutes": 299,
+      "secondary_window_minutes": 10079
+    },
+    "last_observed_at": "2025-10-30T11:19:44.507Z",
+    "observations": 3428,
+    "replay_context": {
+      "boundary": "cross-session structural candidates, not an automatic exclusion policy.",
+      "condensed_runs": 31,
+      "longest_matched_snapshot_count": 387,
+      "source_run": "desktop-replay-runs-20260821"
+    },
+    "session_workload_artifact": "desktop_earliest_session_workloads.json",
+    "session_workload_last_usage_total": {
+      "boundary": "whole-session totals for sessions that contain the candidate regime; a session may contain other observed structures.",
+      "max": 120767493.0,
+      "mean": 53867929.625,
+      "median": 42094694.0,
+      "min": 0.0,
+      "n": 8,
+      "sum": 430943437.0
+    },
+    "target_sessions": 8,
+    "trajectory_overlap": {
+      "primary": {
+        "counter_movement": {
+          "decreases": 0,
+          "increases": 1462,
+          "unchanged": 1656
+        },
+        "exact_raw_reset_tuples": 3271,
+        "integer_normalized_reset_epochs": 310,
+        "max_concurrent_epochs": 27,
+        "overlapping_epoch_pairs": 3664
+      },
+      "secondary": {
+        "counter_movement": {
+          "decreases": 0,
+          "increases": 973,
+          "unchanged": 2301
+        },
+        "exact_raw_reset_tuples": 3081,
+        "integer_normalized_reset_epochs": 154,
+        "max_concurrent_epochs": 39,
+        "overlapping_epoch_pairs": 2706
+      }
+    }
+  },
+  "input": {
+    "ledger_rows": 58161,
+    "malformed_ledger_rows": 0,
+    "observed_regimes": 8,
+    "rate_limit_rows": 57569
+  },
+  "measurement": "desktop_regime_characterization",
+  "method": {
+    "cross_device": "not performed",
+    "historical_candidate_rule": "earliest observed rate-limit regime; lane label is not used as a regime assumption",
+    "regime_identity": "(limit_id, plan_type, primary_window_minutes, secondary_window_minutes)",
+    "trajectory_identity": "integer-normalized reset epoch within the evidence-selected regime"
+  },
+  "schema_version": 1,
+  "source": {
+    "relative_ledger": "outputs/desktop-20260821-124639/accounting_events.jsonl",
+    "run_id": "desktop-20260821-124639",
+    "sha256": "71d1f5aba640da2726c4f6a283853b4cf7cc5e0980175b9b19317e1e1207ec49"
+  }
+}

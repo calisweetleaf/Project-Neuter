@@ -1,0 +1,15 @@
+{
+  "conclusion": "Interleaved parallel-turn streams explain the 47 same-resets_at oscillations; NOT evidence of accounting manipulation.",
+  "evidence_file": "sessions/2026/06/04/rollout-...019e95b3...",
+  "identity_fields_in_token_count": [
+    "none"
+  ],
+  "identity_fields_surrounding": [
+    "thread_goal_updated.turnId",
+    "task_started.turn_id",
+    "turn_context.turn_id"
+  ],
+  "mechanism": "token_count events carry NO identity field; thread_goal_updated events expose turnId which is the only observable scope carrier. Multi-turn files show interleaved cumulative streams (one per turn). task_started/turn_context confirm parallel turns with distinct model+multi_agent_version.",
+  "multi_turn_files": 0,
+  "per_turn_monotonic_after_grouping": "within-turn pct/total streams are near-monotonic; residual regressions are cross-turn interleaving"
+}

@@ -1,0 +1,9 @@
+boundary,comparison,new_clusters,new_tpp,old_clusters,old_tpp,ratio_median,ratio_p05,ratio_p95,ratio_point,view
+near-window; identifiers/scope differ,desktop primary 299 → laptop old primary 300,176,483694.845,117,14347.264,33.6974,28.2838,40.0934,33.7134,inclusive
+near-window; identifiers/scope differ,desktop primary 299 → laptop old primary 300,128,525615.606,117,14347.264,36.6528,29.9075,44.5089,36.6353,filtered
+near-week; identifiers/scope differ,desktop secondary 10079 → laptop old secondary 10080,141,2806899.483,135,40747.776,68.4599,57.7258,81.8535,68.8847,inclusive
+near-week; identifiers/scope differ,desktop secondary 10079 → laptop old secondary 10080,103,2903729.9,135,40747.776,71.3861,53.605,91.0747,71.2611,filtered
+pre/post topology; windows and identifiers differ,desktop primary 299 → laptop new primary 10080,295,846245.578,117,14347.264,58.7762,47.8421,71.5245,58.9831,inclusive
+pre/post topology; windows and identifiers differ,desktop primary 299 → laptop new primary 10080,91,671488.017,117,14347.264,47.2759,35.0516,63.9121,46.8025,filtered
+role/scope equivalence not established,desktop secondary 10079 → laptop new primary 10080,295,846245.578,135,40747.776,20.8922,17.244,25.0801,20.7679,inclusive
+role/scope equivalence not established,desktop secondary 10079 → laptop new primary 10080,91,671488.017,135,40747.776,16.3986,12.4022,21.7152,16.4791,filtered

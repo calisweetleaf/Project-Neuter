@@ -50,7 +50,7 @@ from typing import Any, Dict, List, Optional, Tuple
 
 CASE_ID = "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY"
 TOOL = "pass2_harden_accounting"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 
 PASS1_RUN = "laptop-20260820-221938"  # Pass 1 run to consume
 # Live-session transition epoch, measured from Pass 1 events:
@@ -109,13 +109,20 @@ def dist(vals: List[float]) -> Dict[str, Any]:
 # event loading with identity context
 # ---------------------------------------------------------------------------
 
-def load_turn_contexts(root: Path) -> Dict[str, Dict[str, Any]]:
+def rollout_files(root: Path, lane_name: str) -> List[Path]:
+    """Return the lane rollout files in the layout used by that installation."""
+    lane_root = root / "evidence" / "artifacts" / lane_name
+    base = lane_root / "sessions" if (lane_root / "sessions").is_dir() else lane_root
+    return sorted(base.rglob("rollout-*.jsonl"))
+
+
+def load_turn_contexts(root: Path, lane_name: str) -> Dict[str, Dict[str, Any]]:
     """Map (file -> {turn_id -> model}) from turn_context events.
     Keys are normalized to 'sessions/...' to match accounting_events file ids."""
     out: Dict[str, Dict[str, Any]] = {}
-    lane_root = root / "evidence" / "artifacts" / "laptop" / "sessions"
-    for f in sorted(lane_root.rglob("rollout-*.jsonl")):
-        rel = f"sessions/{f.relative_to(lane_root)}"
+    lane_root = root / "evidence" / "artifacts" / lane_name
+    for f in rollout_files(root, lane_name):
+        rel = str(f.relative_to(lane_root))
         out[rel] = {}
         try:
             for line in open(f, "rb"):
@@ -141,13 +148,13 @@ def load_turn_contexts(root: Path) -> Dict[str, Dict[str, Any]]:
             continue
     return out
 
-def load_turn_sequence(root: Path) -> Dict[str, List[Tuple[float, str]]]:
+def load_turn_sequence(root: Path, lane_name: str) -> Dict[str, List[Tuple[float, str]]]:
     """Map file -> [(ts_epoch, turn_id)] from thread_goal_updated events.
     Keys are normalized to 'sessions/...' to match accounting_events file ids."""
     out: Dict[str, List[Tuple[float, str]]] = {}
-    lane_root = root / "evidence" / "artifacts" / "laptop" / "sessions"
-    for f in sorted(lane_root.rglob("rollout-*.jsonl")):
-        rel = f"sessions/{f.relative_to(lane_root)}"
+    lane_root = root / "evidence" / "artifacts" / lane_name
+    for f in rollout_files(root, lane_name):
+        rel = str(f.relative_to(lane_root))
         seq: List[Tuple[float, str]] = []
         try:
             for line in open(f, "rb"):
@@ -175,7 +182,7 @@ def load_turn_sequence(root: Path) -> Dict[str, List[Tuple[float, str]]]:
 # main hardening pass
 # ---------------------------------------------------------------------------
 
-def main(root: Path, pass1: str, out_dir: Path) -> Dict[str, Any]:
+def main(root: Path, pass1: str, out_dir: Path, lane_name: str = "laptop") -> Dict[str, Any]:
     t0 = time.time()
     ev_path = root / "outputs" / pass1 / "accounting_events.jsonl"
     sess_path = root / "outputs" / pass1 / "sessions.jsonl"
@@ -184,8 +191,8 @@ def main(root: Path, pass1: str, out_dir: Path) -> Dict[str, Any]:
 
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    turn_ctx = load_turn_contexts(root)
-    turn_seq = load_turn_sequence(root)
+    turn_ctx = load_turn_contexts(root, lane_name)
+    turn_seq = load_turn_sequence(root, lane_name)
 
     # --- load events ---
     events: List[Dict[str, Any]] = []
@@ -397,6 +404,20 @@ def main(root: Path, pass1: str, out_dir: Path) -> Dict[str, Any]:
             st["acc"] += lu
             if p < st["prev_pct"] - 0.5:
                 rej["cycle_boundary"] += 1
+                rejection_rows.append({
+                    "role": which,
+                    "reason": "cycle_boundary",
+                    "ts": e["ts"],
+                    "ts_epoch": e["ts_epoch"],
+                    "file": e["file"],
+                    "session_id": e.get("session_id"),
+                    "limit_id": e.get("limit_id"),
+                    "plan_type": e.get("plan_type"),
+                    "window_minutes": e.get(wkey),
+                    "pct_from": st["prev_pct"],
+                    "pct_to": p,
+                    "turn_id": tid,
+                })
                 st["prev_pct"], st["acc"] = p, 0.0
                 continue
             if p > st["prev_pct"]:
@@ -418,6 +439,20 @@ def main(root: Path, pass1: str, out_dir: Path) -> Dict[str, Any]:
                     })
                 else:
                     rej["zero_tokens"] += 1
+                    rejection_rows.append({
+                        "role": which,
+                        "reason": "zero_tokens",
+                        "ts": e["ts"],
+                        "ts_epoch": e["ts_epoch"],
+                        "file": e["file"],
+                        "session_id": e.get("session_id"),
+                        "limit_id": e.get("limit_id"),
+                        "plan_type": e.get("plan_type"),
+                        "window_minutes": e.get(wkey),
+                        "pct_from": st["prev_pct"],
+                        "pct_to": p,
+                        "turn_id": tid,
+                    })
                 st["prev_pct"], st["acc"] = p, 0.0
 
     accumulate("primary", valid_intervals, rejected)
@@ -642,7 +677,7 @@ def main(root: Path, pass1: str, out_dir: Path) -> Dict[str, Any]:
     # --- report ---
     report = {
         "case_id": CASE_ID, "tool": TOOL, "version": VERSION,
-        "pass1_run": pass1, "run_id": out_dir.name,
+        "pass1_run": pass1, "lane": lane_name, "run_id": out_dir.name,
         "generated": epoch_to_iso(time.time()),
         "duration_seconds": round(time.time() - t0, 1),
         "events_loaded": n_events,
@@ -776,13 +811,14 @@ def main(root: Path, pass1: str, out_dir: Path) -> Dict[str, Any]:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Project Neuter Pass 2 hardening")
     ap.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
+    ap.add_argument("--lane", choices=("laptop", "desktop"), default="laptop")
     ap.add_argument("--pass1", type=str, default=PASS1_RUN)
     ap.add_argument("--run-id", type=str, default=None,
                     help="custom run id (default: pass2-<timestamp>)")
     args = ap.parse_args()
     rid = args.run_id or ("pass2-" + time.strftime("%Y%m%d-%H%M%S", time.gmtime()))
     out = args.root / "outputs" / rid
-    rep = main(args.root, args.pass1, out)
+    rep = main(args.root, args.pass1, out, args.lane)
     print(json.dumps({
         "run_id": rid,
         "events": rep["events_loaded"],

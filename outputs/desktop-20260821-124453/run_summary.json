@@ -1,0 +1,569 @@
+{
+  "accounting": {
+    "rate_limit_observations": 16592,
+    "rollout_dropped": 1,
+    "rollout_lines": 255187,
+    "rollout_parsed": 255186,
+    "sessions_with_accounting": 226,
+    "token_count_events": 58161
+  },
+  "artifacts": [
+    "accounting_events.jsonl",
+    "analysis.db",
+    "anomalies.json",
+    "rate_limits.jsonl",
+    "regimes.json",
+    "session_accounting.json",
+    "sessions.jsonl",
+    "verification.json",
+    "windows.json"
+  ],
+  "bad_line_count": 1,
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "duration_seconds": 21.04,
+  "evidence": {
+    "files_hashed": 310,
+    "lane_root": "evidence/artifacts/desktop",
+    "rollout_files": 309,
+    "rollout_files_with_token_count": 226
+  },
+  "lane": "desktop",
+  "limit_files": null,
+  "observed": {
+    "cli_versions": {
+      "0.101.0": 20,
+      "0.103.0": 6,
+      "0.105.0": 6,
+      "0.106.0": 17,
+      "0.107.0": 2,
+      "0.111.0": 19,
+      "0.112.0": 2,
+      "0.114.0": 9,
+      "0.125.0": 2,
+      "0.130.0": 1,
+      "0.136.0-alpha.2": 1,
+      "0.137.0": 1,
+      "0.146.0-alpha.9.2": 1,
+      "0.42.0-alpha.3": 1,
+      "0.46.0": 39,
+      "0.63.0": 8,
+      "0.69.0": 3,
+      "0.73.0": 13,
+      "0.77.0": 15,
+      "0.78.0": 5,
+      "0.79.0": 17,
+      "0.80.0": 12,
+      "0.84.0": 3,
+      "0.92.0": 11,
+      "0.93.0": 8,
+      "0.98.0": 18
+    },
+    "context_windows": {
+      "258400": 46311,
+      "272000": 11601
+    },
+    "event_type_counts": {
+      "<null>": 10832,
+      "compacted": 98,
+      "event_msg": 93383,
+      "function_call": 3817,
+      "function_call_output": 3817,
+      "message": 2151,
+      "reasoning": 2749,
+      "response_item": 110223,
+      "session_meta": 270,
+      "turn_context": 27845,
+      "world_state": 1
+    },
+    "limit_ids": {
+      "codex": 12326,
+      "codex_bengalfox": 1978
+    },
+    "limit_names": {
+      "GPT-5.3-Codex-Spark": 1978
+    },
+    "model_providers": {
+      "openai": 200
+    },
+    "originators": {
+      "Codex Desktop": 2,
+      "codex-tui": 4,
+      "codex_cli_rs": 232,
+      "codex_exec": 1,
+      "codex_vscode": 1
+    },
+    "plan_types": {
+      "plus": 856,
+      "prolite": 45,
+      "team": 1030
+    },
+    "rollout_files": 309,
+    "rollout_files_with_token_count": 226,
+    "window_pairs": {
+      "(10080, None)": 26,
+      "(299, 10079)": 3428,
+      "(300, 10080)": 54115,
+      "(None, None)": 592
+    }
+  },
+  "out_dir": "outputs/desktop-20260821-124453",
+  "parse_stats": {
+    "rollout": {
+      "dropped": 1,
+      "files": 309,
+      "files_with_token_count": 226,
+      "lines": 255187,
+      "parsed": 255186,
+      "token_count_events": 58161
+    },
+    "session_index": {
+      "dropped": 0,
+      "lines": 14,
+      "parsed": 14
+    }
+  },
+  "regime_summary": {
+    "anomaly_count": 204,
+    "burn_row_count": 6449,
+    "change_points": [
+      {
+        "first_epoch": 1771039944.62,
+        "first_file": "2026/02/10/rollout-2026-02-10T19-20-23-019c4a48-fcaa-7771-849c-587d8ea6cb05.jsonl",
+        "first_ts": "2026-02-14T03:32:24Z",
+        "last_epoch": 1785896195.947,
+        "last_file": "2026/08/04/rollout-2026-08-04T21-16-20-019fcfb5-1c55-7961-97a7-6ae8d96b5ece.jsonl",
+        "last_ts": "2026-08-05T02:16:35Z",
+        "observations": 966,
+        "structure": "limit_id=codex"
+      },
+      {
+        "first_epoch": 1772172332.674,
+        "first_file": "2026/02/26/rollout-2026-02-26T18-58-46-019c9c9a-f32c-7071-8dbd-fc718eba9f56.jsonl",
+        "first_ts": "2026-02-27T06:05:32Z",
+        "last_epoch": 1772371997.524,
+        "last_file": "2026/03/01/rollout-2026-03-01T03-19-14-019ca8b1-daf5-7340-b193-acdf7a6fec2d.jsonl",
+        "last_ts": "2026-03-01T13:33:17Z",
+        "observations": 993,
+        "structure": "limit_id=codex_bengalfox"
+      },
+      {
+        "first_epoch": 1772172332.674,
+        "first_file": "2026/02/26/rollout-2026-02-26T18-58-46-019c9c9a-f32c-7071-8dbd-fc718eba9f56.jsonl",
+        "first_ts": "2026-02-27T06:05:32Z",
+        "last_epoch": 1772371997.524,
+        "last_file": "2026/03/01/rollout-2026-03-01T03-19-14-019ca8b1-daf5-7340-b193-acdf7a6fec2d.jsonl",
+        "last_ts": "2026-03-01T13:33:17Z",
+        "observations": 993,
+        "structure": "limit_name=GPT-5.3-Codex-Spark"
+      },
+      {
+        "first_epoch": 1773445380.101,
+        "first_file": "2026/03/01/rollout-2026-03-01T18-28-01-019cabf1-de7d-7461-9363-72cb0615f993.jsonl",
+        "first_ts": "2026-03-13T23:43:00Z",
+        "last_epoch": 1779571740.708,
+        "last_file": "2026/05/23/rollout-2026-05-23T16-26-26-019e56bb-7776-7123-b8c4-e10a6f9bbd58.jsonl",
+        "last_ts": "2026-05-23T21:29:00Z",
+        "observations": 41,
+        "structure": "plan_type=plus"
+      },
+      {
+        "first_epoch": 1780634736.835,
+        "first_file": "2026/06/04/rollout-2026-06-04T23-42-51-019e9617-5310-77e1-8311-3caeb25be949.jsonl",
+        "first_ts": "2026-06-05T04:45:36Z",
+        "last_epoch": 1785896195.947,
+        "last_file": "2026/08/04/rollout-2026-08-04T21-16-20-019fcfb5-1c55-7961-97a7-6ae8d96b5ece.jsonl",
+        "last_ts": "2026-08-05T02:16:35Z",
+        "observations": 3,
+        "structure": "plan_type=prolite"
+      },
+      {
+        "first_epoch": 1772838282.745,
+        "first_file": "2026/03/06/rollout-2026-03-06T16-58-07-019cc55f-5d58-7e43-81bf-fa647718cf72.jsonl",
+        "first_ts": "2026-03-06T23:04:42Z",
+        "last_epoch": 1773103540.632,
+        "last_file": "2026/03/09/rollout-2026-03-09T14-48-11-019cd424-8cfd-7710-bc30-c94dd1f6cf45.jsonl",
+        "last_ts": "2026-03-10T00:45:40Z",
+        "observations": 40,
+        "structure": "plan_type=team"
+      },
+      {
+        "first_epoch": 1785896195.947,
+        "first_file": "2026/08/04/rollout-2026-08-04T21-16-20-019fcfb5-1c55-7961-97a7-6ae8d96b5ece.jsonl",
+        "first_ts": "2026-08-05T02:16:35Z",
+        "last_epoch": 1785896195.947,
+        "last_file": "2026/08/04/rollout-2026-08-04T21-16-20-019fcfb5-1c55-7961-97a7-6ae8d96b5ece.jsonl",
+        "last_ts": "2026-08-05T02:16:35Z",
+        "observations": 1,
+        "structure": "primary_window=10080"
+      },
+      {
+        "first_epoch": 1759374234.815,
+        "first_file": "2025/10/01/rollout-2025-10-01T22-03-53-0199a2e0-4e54-7cc1-9886-74b07c2f66b4.jsonl",
+        "first_ts": "2025-10-02T03:03:54Z",
+        "last_epoch": 1761823184.507,
+        "last_file": "2025/10/30/rollout-2025-10-30T02-01-05-019a33eb-896d-7450-94c8-4c120e281297.jsonl",
+        "last_ts": "2025-10-30T11:19:44Z",
+        "observations": 3421,
+        "structure": "primary_window=299"
+      },
+      {
+        "first_epoch": 1761865432.3,
+        "first_file": "2025/10/30/rollout-2025-10-30T02-01-05-019a33eb-896d-7450-94c8-4c120e281297.jsonl",
+        "first_ts": "2025-10-30T23:03:52Z",
+        "last_epoch": 1780637248.101,
+        "last_file": "2026/06/05/rollout-2026-06-05T00-20-20-019e9639-a059-7c50-ab53-6010b908aba5.jsonl",
+        "last_ts": "2026-06-05T05:27:28Z",
+        "observations": 13170,
+        "structure": "primary_window=300"
+      },
+      {
+        "first_epoch": 1785896195.947,
+        "first_file": "2026/08/04/rollout-2026-08-04T21-16-20-019fcfb5-1c55-7961-97a7-6ae8d96b5ece.jsonl",
+        "first_ts": "2026-08-05T02:16:35Z",
+        "last_epoch": 1785896195.947,
+        "last_file": "2026/08/04/rollout-2026-08-04T21-16-20-019fcfb5-1c55-7961-97a7-6ae8d96b5ece.jsonl",
+        "last_ts": "2026-08-05T02:16:35Z",
+        "observations": 1,
+        "structure": "secondary_null=true"
+      },
+      {
+        "first_epoch": 1759374234.815,
+        "first_file": "2025/10/01/rollout-2025-10-01T22-03-53-0199a2e0-4e54-7cc1-9886-74b07c2f66b4.jsonl",
+        "first_ts": "2025-10-02T03:03:54Z",
+        "last_epoch": 1761823184.507,
+        "last_file": "2025/10/30/rollout-2025-10-30T02-01-05-019a33eb-896d-7450-94c8-4c120e281297.jsonl",
+        "last_ts": "2025-10-30T11:19:44Z",
+        "observations": 3421,
+        "structure": "secondary_window=10079"
+      },
+      {
+        "first_epoch": 1761865432.3,
+        "first_file": "2025/10/30/rollout-2025-10-30T02-01-05-019a33eb-896d-7450-94c8-4c120e281297.jsonl",
+        "first_ts": "2025-10-30T23:03:52Z",
+        "last_epoch": 1780637248.101,
+        "last_file": "2026/06/05/rollout-2026-06-05T00-20-20-019e9639-a059-7c50-ab53-6010b908aba5.jsonl",
+        "last_ts": "2026-06-05T05:27:28Z",
+        "observations": 13170,
+        "structure": "secondary_window=10080"
+      }
+    ],
+    "hypotheses": {
+      "H1_named_limit": {
+        "statement": "Named limits (['GPT-5.3-Codex-Spark']) correspond to a distinct accounting regime.",
+        "status": "open",
+        "support": "limit_name field non-null in a subset of records"
+      },
+      "H2_window_change": {
+        "statement": "Multiple primary/secondary window structures coexist over time; window changes are candidate regime boundaries.",
+        "status": "open",
+        "support": "4 distinct window pairs"
+      },
+      "H3_plan_change": {
+        "statement": "Plan type varies over the lane; accounting behavior may vary with plan.",
+        "status": "open",
+        "support": "3 plan types"
+      },
+      "H4_primary_secondary_semantics": {
+        "statement": "Primary/secondary windows correspond to short/long usage windows; semantics to be confirmed by reset-cycle analysis.",
+        "status": "open",
+        "support": "window_minutes pairs observed in evidence"
+      }
+    },
+    "quota_burn_by_structure": [
+      {
+        "n_pairs": 150,
+        "structure": "None|None|primary|299",
+        "tokens_per_pct_max": 197347.0,
+        "tokens_per_pct_mean": 7799.2,
+        "tokens_per_pct_median": 9241.8,
+        "tokens_per_pct_min": 1224.4
+      },
+      {
+        "n_pairs": 2627,
+        "structure": "None|None|primary|300",
+        "tokens_per_pct_max": 13597193.0,
+        "tokens_per_pct_mean": 464236.2,
+        "tokens_per_pct_median": 527156.0,
+        "tokens_per_pct_min": 0.0
+      },
+      {
+        "n_pairs": 329,
+        "structure": "None|None|secondary|10079",
+        "tokens_per_pct_max": 267558.0,
+        "tokens_per_pct_mean": 8498.3,
+        "tokens_per_pct_median": 11910.6,
+        "tokens_per_pct_min": 0.0
+      },
+      {
+        "n_pairs": 2034,
+        "structure": "None|None|secondary|10080",
+        "tokens_per_pct_max": 28726462.0,
+        "tokens_per_pct_mean": 115765.7,
+        "tokens_per_pct_median": 65115.0,
+        "tokens_per_pct_min": 0.0
+      },
+      {
+        "n_pairs": 802,
+        "structure": "codex|None|primary|300",
+        "tokens_per_pct_max": 13030190.0,
+        "tokens_per_pct_mean": 848510.8,
+        "tokens_per_pct_median": 687900.0,
+        "tokens_per_pct_min": 0.0
+      },
+      {
+        "n_pairs": 369,
+        "structure": "codex|None|secondary|10080",
+        "tokens_per_pct_max": 17417536.0,
+        "tokens_per_pct_mean": 2190746.2,
+        "tokens_per_pct_median": 1882670.0,
+        "tokens_per_pct_min": 0.0
+      },
+      {
+        "n_pairs": 43,
+        "structure": "codex|plus|primary|300",
+        "tokens_per_pct_max": 2319379.0,
+        "tokens_per_pct_mean": 484080.4,
+        "tokens_per_pct_median": 718040.0,
+        "tokens_per_pct_min": 17153.7
+      },
+      {
+        "n_pairs": 22,
+        "structure": "codex|plus|secondary|10080",
+        "tokens_per_pct_max": 7232521.0,
+        "tokens_per_pct_mean": 1532663.2,
+        "tokens_per_pct_median": 1596343.2,
+        "tokens_per_pct_min": 13304.3
+      },
+      {
+        "n_pairs": 1,
+        "structure": "codex|prolite|primary|300",
+        "tokens_per_pct_max": 399844.5,
+        "tokens_per_pct_mean": 399844.5,
+        "tokens_per_pct_median": 399844.5,
+        "tokens_per_pct_min": 399844.5
+      },
+      {
+        "n_pairs": 1,
+        "structure": "codex|prolite|secondary|10080",
+        "tokens_per_pct_max": 799689.0,
+        "tokens_per_pct_mean": 799689.0,
+        "tokens_per_pct_median": 799689.0,
+        "tokens_per_pct_min": 799689.0
+      },
+      {
+        "n_pairs": 34,
+        "structure": "codex|team|primary|300",
+        "tokens_per_pct_max": 1900626.0,
+        "tokens_per_pct_mean": 273810.3,
+        "tokens_per_pct_median": 332476.6,
+        "tokens_per_pct_min": 16492.8
+      },
+      {
+        "n_pairs": 37,
+        "structure": "codex|team|secondary|10080",
+        "tokens_per_pct_max": 6848303.0,
+        "tokens_per_pct_mean": 773008.1,
+        "tokens_per_pct_median": 739030.0,
+        "tokens_per_pct_min": 58902.7
+      }
+    ],
+    "regime_segments": [
+      {
+        "boundary_epoch": 1759374234.815,
+        "boundary_ts": "2025-10-02T03:03:54Z",
+        "structures_introduced": [
+          "primary_window=299",
+          "secondary_window=10079"
+        ]
+      },
+      {
+        "boundary_epoch": 1761865432.3,
+        "boundary_ts": "2025-10-30T23:03:52Z",
+        "structures_introduced": [
+          "primary_window=300",
+          "secondary_window=10080"
+        ]
+      },
+      {
+        "boundary_epoch": 1771039944.62,
+        "boundary_ts": "2026-02-14T03:32:24Z",
+        "structures_introduced": [
+          "limit_id=codex"
+        ]
+      },
+      {
+        "boundary_epoch": 1772172332.674,
+        "boundary_ts": "2026-02-27T06:05:32Z",
+        "structures_introduced": [
+          "limit_id=codex_bengalfox",
+          "limit_name=GPT-5.3-Codex-Spark"
+        ]
+      },
+      {
+        "boundary_epoch": 1772838282.745,
+        "boundary_ts": "2026-03-06T23:04:42Z",
+        "structures_introduced": [
+          "plan_type=team"
+        ]
+      },
+      {
+        "boundary_epoch": 1773445380.101,
+        "boundary_ts": "2026-03-13T23:43:00Z",
+        "structures_introduced": [
+          "plan_type=plus"
+        ]
+      },
+      {
+        "boundary_epoch": 1780634736.835,
+        "boundary_ts": "2026-06-05T04:45:36Z",
+        "structures_introduced": [
+          "plan_type=prolite"
+        ]
+      },
+      {
+        "boundary_epoch": 1785896195.947,
+        "boundary_ts": "2026-08-05T02:16:35Z",
+        "structures_introduced": [
+          "primary_window=10080",
+          "secondary_null=true"
+        ]
+      }
+    ]
+  },
+  "root": ".",
+  "run_id": "20260821-124453",
+  "sessions": {
+    "session_index_rows": 14,
+    "session_index_used": 13,
+    "session_meta_events": 270,
+    "session_meta_used": 240,
+    "sessions": 253
+  },
+  "tool_version": "0.2.0",
+  "verifier": {
+    "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+    "checks": {
+      "dropped_records": {
+        "bad_line_detail_rows": 1,
+        "note": "bad_lines capped at 500 detail rows; total counts exact",
+        "passed": true,
+        "rollout_dropped": 1,
+        "session_index_dropped": 0
+      },
+      "evidence_immutability": {
+        "failures": [
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/08/rollout-2025-09-08T19-46-10-bc92a071-77ee-469b-862f-acffb8bc466d.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/08/rollout-2025-09-08T19-47-59-e36b0327-d538-4760-aacf-9d02482cd350.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/08/rollout-2025-09-08T19-48-38-b426c122-7d0c-4382-b873-23ae46511b7b.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/09/rollout-2025-09-09T01-18-48-765137f4-4027-4c90-b2bd-7a7c5ed086d0.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/09/rollout-2025-09-09T09-17-01-7bfda7a6-d5ce-42d4-9a53-86f6233acd31.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/09/rollout-2025-09-09T12-58-42-f8e25cb0-ea06-4eab-aae9-edf4f49e279e.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/11/rollout-2025-09-11T23-16-21-0a43218a-3510-46e3-a1a9-c754636330d5.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/11/rollout-2025-09-11T23-59-38-ba15cf17-1369-4bdf-8654-7a641e3ed843.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/12/rollout-2025-09-12T05-03-36-951ae3f3-2c51-4fd6-a6d4-af9c0061e3be.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/12/rollout-2025-09-12T18-29-05-6af3b025-e4f9-4093-ad31-be212aa46cde.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/12/rollout-2025-09-12T22-12-32-07efa705-a466-4813-9b86-da82a9edeedf.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/13/rollout-2025-09-13T00-16-17-1c8cf052-a537-402c-861e-289129a676a4.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/13/rollout-2025-09-13T00-19-07-4964e2bb-4f9c-4246-b099-0e23cbd7b74d.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/13/rollout-2025-09-13T01-31-02-4235af69-e909-4c1d-a576-1f553adb4ddf.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/13/rollout-2025-09-13T03-27-40-effbd458-b5e5-4fa7-a8a2-89741b92aecf.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/13/rollout-2025-09-13T04-23-26-3b4a1a31-d21a-412d-a17c-4daeb1dbbde2.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/13/rollout-2025-09-13T08-55-01-384c5fd3-82a4-431b-aece-803471113843.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/13/rollout-2025-09-13T20-54-48-9bc74d3e-fb46-4fcc-a0bf-ef9fe529df51.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/14/rollout-2025-09-14T20-32-57-756c8171-87ae-4858-b136-cc2329874aae.jsonl"
+          },
+          {
+            "error": "missing",
+            "file": "desktop/sessions/09/15/rollout-2025-09-15T21-05-14-4babd27e-b0cb-495f-b859-37f083a45d27.jsonl"
+          }
+        ],
+        "files": 310,
+        "passed": false
+      },
+      "parse_accounting": {
+        "issues": [],
+        "passed": true
+      },
+      "session_consistency": {
+        "passed": true,
+        "sessions_in_agg": 226,
+        "sessions_in_events": 226
+      },
+      "timestamp_ordering": {
+        "event_rows": 58161,
+        "files_with_backwards_ts": 0,
+        "passed": true
+      }
+    },
+    "counts": {
+      "rate_limit_observations": 16592,
+      "rollout_files": 309,
+      "rollout_files_with_token_count": 226,
+      "sessions_reconstructed": 253,
+      "token_count_events": 58161
+    },
+    "lane": "desktop",
+    "overall_status": "FAIL",
+    "reasons": [
+      "EVIDENCE_HASH_FAIL"
+    ],
+    "run_id": "20260821-124453",
+    "tool_version": "0.2.0"
+  }
+}

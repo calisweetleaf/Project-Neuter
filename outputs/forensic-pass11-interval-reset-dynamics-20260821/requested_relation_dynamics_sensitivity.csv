@@ -1,0 +1,9 @@
+contamination_view,new_clusters,new_intervals,new_tokens_per_pct,old_clusters,old_intervals,old_tokens_per_pct,p05_ratio,p95_ratio,ratio,reset_dynamics_class
+inclusive,149,1214,1039272.8472702142,0,0,,,,,fixed_only
+both_removed,57,301,982995.3808290155,0,0,,,,,fixed_only
+inclusive,10,28,1643427.6785714286,0,0,,,,,restamped_only
+both_removed,1,1,203653.0,0,0,,,,,restamped_only
+inclusive,230,1044,626393.9696789536,135,150,40747.77588168373,10.670891989399015,21.502372779990463,15.37247018089446,mixed_or_other
+both_removed,65,313,595696.4288537549,135,150,40747.77588168373,8.716953402060842,22.7224272420493,14.619115177805877,mixed_or_other
+inclusive,177,1654,872735.609016712,0,0,,,,,no_internal_transition
+both_removed,18,56,63850.22388059701,0,0,,,,,no_internal_transition
