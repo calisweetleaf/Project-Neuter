@@ -254,3 +254,6 @@ After field/tool coverage, deterministic visual synthesis from derived outputs i
 A VS Code sync/pull prompt does not establish remote divergence. Check live ancestry; current state is local-ahead only. Commit the public checkpoint then push, never force/rebase/reset.
 
 **GitHub-size publishing exception:** the complete Pass 7 five-second pair audit (`coherence_pairs_5s.jsonl`, 243.32 MB) remains locally retained but is intentionally excluded from GitHub because of the 100 MB hard limit. It is documented by `outputs/forensic-pass7-cross-session-coherence-20260821/PUBLISHING_EXCEPTION.md`; this is transport-only, never analytical exclusion.
+
+### GitHub transport exception
+The complete 243.32 MB Pass 7 pair audit is locally retained but absent from GitHub due its hard 100 MB per-file limit; summary, tool, manifest, and public exception note preserve provenance.

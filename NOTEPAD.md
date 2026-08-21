@@ -561,3 +561,7 @@ Pass 4–13 packages/declared outputs, active pass tools, and all ten mandated s
 Live remote is not ahead; local `91c743e` is one commit ahead and later work is uncommitted. VS Code “pull” is not a remote-work signal. Current action: stage public scope, inspect raw exclusion, commit, normal push.
 
 **GitHub-size publishing exception:** the complete Pass 7 five-second pair audit (`coherence_pairs_5s.jsonl`, 243.32 MB) remains locally retained but is intentionally excluded from GitHub because of the 100 MB hard limit. It is documented by `outputs/forensic-pass7-cross-session-coherence-20260821/PUBLISHING_EXCEPTION.md`; this is transport-only, never analytical exclusion.
+
+### Git checkpoint complete
+
+Public snapshot pushed successfully at `f2b2a84`; no pull is required. Pass 7 243.32 MB pair audit remains local/ignored by GitHub limit, with transparent exception note.

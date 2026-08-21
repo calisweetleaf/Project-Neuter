@@ -278,3 +278,5 @@ validated state enough to keep walking.
 **Git diagnostic (2026-08-21):** live origin is 0 ahead; local main is 1 ahead at `91c743e`, with later work uncommitted. If VS Code shows pull, do not force-pull/rebase/reset; commit public scope then push.
 
 **GitHub-size publishing exception:** the complete Pass 7 five-second pair audit (`coherence_pairs_5s.jsonl`, 243.32 MB) remains locally retained but is intentionally excluded from GitHub because of the 100 MB hard limit. It is documented by `outputs/forensic-pass7-cross-session-coherence-20260821/PUBLISHING_EXCEPTION.md`; this is transport-only, never analytical exclusion.
+
+**Git checkpoint complete:** `main` and `origin/main` are synchronized at `f2b2a84`. The Pass 7 243.32 MB audit remains local/ignored due GitHub transport limit and is documented; never treat that as analytical exclusion.

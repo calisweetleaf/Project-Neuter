@@ -135,3 +135,5 @@ Raw evidence remains private. Git operations are the operator's.
 **Git diagnostic marker:** local-ahead/remote-not-ahead state verified by live read-only remote check.
 
 **GitHub-size publishing exception:** the complete Pass 7 five-second pair audit (`coherence_pairs_5s.jsonl`, 243.32 MB) remains locally retained but is intentionally excluded from GitHub because of the 100 MB hard limit. It is documented by `outputs/forensic-pass7-cross-session-coherence-20260821/PUBLISHING_EXCEPTION.md`; this is transport-only, never analytical exclusion.
+
+**Git checkpoint:** push succeeded; `main == origin/main == f2b2a84`. The 243.32 MB Pass 7 audit is retained locally and documented as a GitHub transport exception.

@@ -140,3 +140,5 @@ Operator evidence-order correction: screenshots/public statements are deferred a
 Git diagnostic: local main is one commit ahead of live origin with later public work uncommitted. Push procedure must use normal commit/push after raw-boundary review; never force/rebase/reset.
 
 **GitHub-size publishing exception:** the complete Pass 7 five-second pair audit (`coherence_pairs_5s.jsonl`, 243.32 MB) remains locally retained but is intentionally excluded from GitHub because of the 100 MB hard limit. It is documented by `outputs/forensic-pass7-cross-session-coherence-20260821/PUBLISHING_EXCEPTION.md`; this is transport-only, never analytical exclusion.
+
+GitHub transport exception completed: `coherence_pairs_5s.jsonl` (243.32 MB) remains locally retained and omitted from GitHub only; `PUBLISHING_EXCEPTION.md` documents regeneration/provenance. Public checkpoint pushed at `f2b2a84`.

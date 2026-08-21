@@ -1401,3 +1401,7 @@ Root `HANDOFF.md` now captures current Pass 13/14 state, operator evidence order
 Read-only live check: `origin/main` remains `da22af1`; local HEAD is `91c743e`, one commit ahead and zero behind. The local commit contains Pass 8/9; later work remains uncommitted. A VS Code pull prompt is not evidence of remote work; commit current public scope then push normally.
 
 **GitHub-size publishing exception:** the complete Pass 7 five-second pair audit (`coherence_pairs_5s.jsonl`, 243.32 MB) remains locally retained but is intentionally excluded from GitHub because of the 100 MB hard limit. It is documented by `outputs/forensic-pass7-cross-session-coherence-20260821/PUBLISHING_EXCEPTION.md`; this is transport-only, never analytical exclusion.
+
+# August 21, 2026 — Public Checkpoint Push Succeeded
+
+GitHub rejected the 243.32 MB Pass 7 pair audit. It was retained locally, removed from the Git index only, and documented with a publishing exception; no raw evidence or analysis was deleted. Rewritten public snapshot pushed normally: local/main and origin/main now equal `f2b2a84`.

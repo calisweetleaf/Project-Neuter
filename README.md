@@ -296,3 +296,5 @@ reparsing raw evidence.
 - **Git diagnostic:** live `origin/main` is not ahead; local `main` is one commit ahead (`91c743e`) and later forensic work is uncommitted. VS Code should commit the current public snapshot, then push—never force-pull/rebase/reset.
 
 **GitHub-size publishing exception:** the complete Pass 7 five-second pair audit (`coherence_pairs_5s.jsonl`, 243.32 MB) remains locally retained but is intentionally excluded from GitHub because of the 100 MB hard limit. It is documented by `outputs/forensic-pass7-cross-session-coherence-20260821/PUBLISHING_EXCEPTION.md`; this is transport-only, never analytical exclusion.
+
+- **Git checkpoint pushed:** public script-only forensic snapshot is now at `origin/main` commit `f2b2a84`. The only omitted GitHub artifact is the retained local 243.32 MB Pass 7 pair audit, documented as a transport exception.
