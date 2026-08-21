@@ -1,0 +1,14 @@
+{
+  "counter_regressions": 13,
+  "exact_duplicate_rows": 785,
+  "exact_duplicate_signatures": 715,
+  "percent_regressions": 115,
+  "quantization": {
+    "distinct_fractional_parts": {
+      "0.0": 92629
+    },
+    "integer_bucketed": true,
+    "note": "used_percent strictly integer 0-100 in all observations; dpct=1 intervals carry large relative quantization error"
+  },
+  "repeated_cumulative_states": 2608
+}

@@ -1,0 +1,43 @@
+{
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "checks": {
+    "dropped_records": {
+      "bad_line_detail_rows": 2,
+      "note": "bad_lines capped at 500 detail rows; total counts exact",
+      "passed": true,
+      "rollout_dropped": 2,
+      "session_index_dropped": 0
+    },
+    "evidence_immutability": {
+      "failures": [],
+      "files": 452,
+      "passed": true
+    },
+    "parse_accounting": {
+      "issues": [],
+      "passed": true
+    },
+    "session_consistency": {
+      "passed": true,
+      "sessions_in_agg": 446,
+      "sessions_in_events": 446
+    },
+    "timestamp_ordering": {
+      "event_rows": 69489,
+      "files_with_backwards_ts": 0,
+      "passed": true
+    }
+  },
+  "counts": {
+    "rate_limit_observations": 4743,
+    "rollout_files": 451,
+    "rollout_files_with_token_count": 446,
+    "sessions_reconstructed": 468,
+    "token_count_events": 69489
+  },
+  "lane": "laptop",
+  "overall_status": "PASS",
+  "reasons": [],
+  "run_id": "20260820-221938",
+  "tool_version": "0.2.0"
+}

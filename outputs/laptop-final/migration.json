@@ -1,0 +1,51 @@
+{
+  "context_at_boundary": "first file session_meta cli_version=0.144.1, turn_context model=gpt-5.6-sol, multi_agent_version=v2",
+  "description": "NOT an instantaneous flip: old (300-primary) and new (10080-primary) structures coexist in wall-clock time across 7 live files for ~77 minutes; corpus-wide server-side regime change.",
+  "files_new_only": 212,
+  "files_old_only": 172,
+  "first_new_10080_primary": "2026-07-12T19:15:48Z",
+  "first_new_epoch": 1783883748.528,
+  "last_old_300_primary": "2026-07-12T20:32:24Z",
+  "last_old_epoch": 1783888344.953,
+  "limit_id_at_boundary": "codex",
+  "plan_type_at_boundary": "prolite",
+  "propagation_seconds": 4596.4,
+  "straddling_files": 7,
+  "straddling_files_detail": [
+    {
+      "file": "sessions/2026/07/12/rollout-2026-07-12T12-11-46-019f5750-446c-7351-b98f-275d049a8500.jsonl",
+      "first10080": "2026-07-12T19:15:48Z",
+      "last300": "2026-07-12T19:15:20Z"
+    },
+    {
+      "file": "sessions/2026/07/12/rollout-2026-07-12T14-25-32-019f57ca-bc50-78c1-927c-ee893070566d.jsonl",
+      "first10080": "2026-07-12T19:25:32Z",
+      "last300": "2026-07-12T19:25:32Z"
+    },
+    {
+      "file": "sessions/2026/07/12/rollout-2026-07-12T14-25-36-019f57ca-ceb4-7662-8bf4-b21186eee3a5.jsonl",
+      "first10080": "2026-07-12T19:25:36Z",
+      "last300": "2026-07-12T19:25:36Z"
+    },
+    {
+      "file": "sessions/2026/07/12/rollout-2026-07-12T14-25-59-019f57cb-26cb-7061-9b41-175021dcc43c.jsonl",
+      "first10080": "2026-07-12T19:25:59Z",
+      "last300": "2026-07-12T19:25:59Z"
+    },
+    {
+      "file": "sessions/2026/07/12/rollout-2026-07-12T15-32-15-019f5807-d12b-7791-8afc-e32d9032f7d0.jsonl",
+      "first10080": "2026-07-12T20:32:15Z",
+      "last300": "2026-07-12T20:32:15Z"
+    },
+    {
+      "file": "sessions/2026/07/12/rollout-2026-07-12T15-32-20-019f5807-e550-7d71-a690-9c5ed1775a8a.jsonl",
+      "first10080": "2026-07-12T20:32:20Z",
+      "last300": "2026-07-12T20:32:20Z"
+    },
+    {
+      "file": "sessions/2026/07/12/rollout-2026-07-12T15-32-24-019f5807-f731-7eb2-96a5-97db5fe60f5d.jsonl",
+      "first10080": "2026-07-12T20:32:24Z",
+      "last300": "2026-07-12T20:32:24Z"
+    }
+  ]
+}

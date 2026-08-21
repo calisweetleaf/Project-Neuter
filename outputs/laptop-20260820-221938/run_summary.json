@@ -1,0 +1,395 @@
+{
+  "accounting": {
+    "rate_limit_observations": 4743,
+    "rollout_dropped": 2,
+    "rollout_lines": 375889,
+    "rollout_parsed": 375887,
+    "sessions_with_accounting": 446,
+    "token_count_events": 69489
+  },
+  "artifacts": [
+    "accounting_events.jsonl",
+    "analysis.db",
+    "anomalies.json",
+    "rate_limits.jsonl",
+    "regimes.json",
+    "session_accounting.json",
+    "sessions.jsonl",
+    "verification.json",
+    "windows.json"
+  ],
+  "bad_line_count": 2,
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "duration_seconds": 17.89,
+  "evidence": {
+    "files_hashed": 452,
+    "lane_root": "/home/daeron/.codex/skills/custom/somnus-intelligent-workspace/casefiles/SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY/evidence/artifacts/laptop",
+    "rollout_files": 451,
+    "rollout_files_with_token_count": 446
+  },
+  "lane": "laptop",
+  "limit_files": null,
+  "observed": {
+    "cli_versions": {
+      "0.133.0-alpha.1": 3,
+      "0.134.0": 1,
+      "0.135.0": 2,
+      "0.136.0": 9,
+      "0.137.0": 51,
+      "0.138.0": 2,
+      "0.139.0": 20,
+      "0.141.0": 7,
+      "0.142.0": 13,
+      "0.142.1": 4,
+      "0.142.5": 30,
+      "0.143.0": 11,
+      "0.144.1": 46,
+      "0.144.3": 20,
+      "0.144.4": 21,
+      "0.144.6": 12,
+      "0.145.0": 71,
+      "0.146.0": 23,
+      "0.146.1": 11,
+      "0.147.0": 14,
+      "0.147.0-alpha.6.6": 17
+    },
+    "context_windows": {
+      "121600": 1381,
+      "258400": 60513,
+      "353400": 7539
+    },
+    "event_type_counts": {
+      "compacted": 460,
+      "event_msg": 201248,
+      "inter_agent_communication_metadata": 2088,
+      "response_item": 168170,
+      "session_meta": 589,
+      "turn_context": 2386,
+      "world_state": 946
+    },
+    "limit_ids": {
+      "codex": 64722,
+      "codex_bengalfox": 3184,
+      "premium": 30
+    },
+    "limit_names": {
+      "GPT-5.3-Codex-Spark": 3184
+    },
+    "model_providers": {
+      "openai": 388
+    },
+    "originators": {
+      "Codex Desktop": 18,
+      "codex-tui": 351,
+      "codex_exec": 4,
+      "codex_sdk_ts": 9,
+      "codex_vscode": 3,
+      "codex_work_desktop": 3
+    },
+    "plan_types": {
+      "free": 37,
+      "plus": 1489,
+      "prolite": 66407
+    },
+    "rollout_files": 451,
+    "rollout_files_with_token_count": 446,
+    "window_pairs": {
+      "(10080, None)": 43145,
+      "(300, 10080)": 24724,
+      "(43200, None)": 36,
+      "(None, None)": 1584
+    }
+  },
+  "out_dir": "/home/daeron/.codex/skills/custom/somnus-intelligent-workspace/casefiles/SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY/outputs/laptop-20260820-221938",
+  "parse_stats": {
+    "rollout": {
+      "dropped": 2,
+      "files": 451,
+      "files_with_token_count": 446,
+      "lines": 375889,
+      "parsed": 375887,
+      "token_count_events": 69489
+    },
+    "session_index": {
+      "dropped": 0,
+      "lines": 81,
+      "parsed": 81
+    }
+  },
+  "regime_summary": {
+    "anomaly_count": 181,
+    "burn_row_count": 8722,
+    "change_points": [
+      {
+        "first_epoch": 1779854908.253,
+        "first_file": "sessions/2026/05/26/rollout-2026-05-26T23-07-59-019e679e-2921-7033-a84e-ff722018057d.jsonl",
+        "first_ts": "2026-05-27T04:08:28Z",
+        "last_epoch": 1786600003.583,
+        "last_file": "sessions/2026/08/12/rollout-2026-08-12T23-50-43-019ff975-5488-73a0-b6ef-ddb12db2dfa8.jsonl",
+        "last_ts": "2026-08-13T05:46:43Z",
+        "observations": 3008,
+        "structure": "limit_id=codex"
+      },
+      {
+        "first_epoch": 1783110724.717,
+        "first_file": "sessions/2026/07/03/rollout-2026-07-03T15-14-48-019f299e-9e0d-74e0-8434-2c18f5d21097.jsonl",
+        "first_ts": "2026-07-03T20:32:04Z",
+        "last_epoch": 1785976109.196,
+        "last_file": "sessions/2026/08/05/rollout-2026-08-05T10-24-07-019fd286-5624-7f12-80fe-12ae2517662f.jsonl",
+        "last_ts": "2026-08-06T00:28:29Z",
+        "observations": 1735,
+        "structure": "limit_id=codex_bengalfox"
+      },
+      {
+        "first_epoch": 1783110724.717,
+        "first_file": "sessions/2026/07/03/rollout-2026-07-03T15-14-48-019f299e-9e0d-74e0-8434-2c18f5d21097.jsonl",
+        "first_ts": "2026-07-03T20:32:04Z",
+        "last_epoch": 1785976109.196,
+        "last_file": "sessions/2026/08/05/rollout-2026-08-05T10-24-07-019fd286-5624-7f12-80fe-12ae2517662f.jsonl",
+        "last_ts": "2026-08-06T00:28:29Z",
+        "observations": 1735,
+        "structure": "limit_name=GPT-5.3-Codex-Spark"
+      },
+      {
+        "first_epoch": 1783410058.264,
+        "first_file": "sessions/2026/07/07/rollout-2026-07-07T02-34-45-019f3b80-351e-7fe0-b1e4-5e73b128d3df.jsonl",
+        "first_ts": "2026-07-07T07:40:58Z",
+        "last_epoch": 1783413607.985,
+        "last_file": "sessions/2026/07/07/rollout-2026-07-07T02-34-45-019f3b80-351e-7fe0-b1e4-5e73b128d3df.jsonl",
+        "last_ts": "2026-07-07T08:40:07Z",
+        "observations": 35,
+        "structure": "plan_type=free"
+      },
+      {
+        "first_epoch": 1786325313.499,
+        "first_file": "sessions/2026/08/09/rollout-2026-08-09T20-28-27-019fe949-0ee7-7a63-aeab-f210bdd3c16e.jsonl",
+        "first_ts": "2026-08-10T01:28:33Z",
+        "last_epoch": 1786600003.583,
+        "last_file": "sessions/2026/08/12/rollout-2026-08-12T23-50-43-019ff975-5488-73a0-b6ef-ddb12db2dfa8.jsonl",
+        "last_ts": "2026-08-13T05:46:43Z",
+        "observations": 137,
+        "structure": "plan_type=plus"
+      },
+      {
+        "first_epoch": 1779854908.253,
+        "first_file": "sessions/2026/05/26/rollout-2026-05-26T23-07-59-019e679e-2921-7033-a84e-ff722018057d.jsonl",
+        "first_ts": "2026-05-27T04:08:28Z",
+        "last_epoch": 1786106624.121,
+        "last_file": "sessions/2026/08/05/rollout-2026-08-05T10-24-07-019fd286-5624-7f12-80fe-12ae2517662f.jsonl",
+        "last_ts": "2026-08-07T12:43:44Z",
+        "observations": 4571,
+        "structure": "plan_type=prolite"
+      },
+      {
+        "first_epoch": 1783883748.528,
+        "first_file": "sessions/2026/07/12/rollout-2026-07-12T12-11-46-019f5750-446c-7351-b98f-275d049a8500.jsonl",
+        "first_ts": "2026-07-12T19:15:48Z",
+        "last_epoch": 1786600003.583,
+        "last_file": "sessions/2026/08/12/rollout-2026-08-12T23-50-43-019ff975-5488-73a0-b6ef-ddb12db2dfa8.jsonl",
+        "last_ts": "2026-08-13T05:46:43Z",
+        "observations": 2591,
+        "structure": "primary_window=10080"
+      },
+      {
+        "first_epoch": 1779854908.253,
+        "first_file": "sessions/2026/05/26/rollout-2026-05-26T23-07-59-019e679e-2921-7033-a84e-ff722018057d.jsonl",
+        "first_ts": "2026-05-27T04:08:28Z",
+        "last_epoch": 1783883392.303,
+        "last_file": "sessions/2026/07/12/rollout-2026-07-12T12-11-46-019f5750-446c-7351-b98f-275d049a8500.jsonl",
+        "last_ts": "2026-07-12T19:09:52Z",
+        "observations": 2117,
+        "structure": "primary_window=300"
+      },
+      {
+        "first_epoch": 1783410058.264,
+        "first_file": "sessions/2026/07/07/rollout-2026-07-07T02-34-45-019f3b80-351e-7fe0-b1e4-5e73b128d3df.jsonl",
+        "first_ts": "2026-07-07T07:40:58Z",
+        "last_epoch": 1783413607.985,
+        "last_file": "sessions/2026/07/07/rollout-2026-07-07T02-34-45-019f3b80-351e-7fe0-b1e4-5e73b128d3df.jsonl",
+        "last_ts": "2026-07-07T08:40:07Z",
+        "observations": 35,
+        "structure": "primary_window=43200"
+      },
+      {
+        "first_epoch": 1783410058.264,
+        "first_file": "sessions/2026/07/07/rollout-2026-07-07T02-34-45-019f3b80-351e-7fe0-b1e4-5e73b128d3df.jsonl",
+        "first_ts": "2026-07-07T07:40:58Z",
+        "last_epoch": 1786600003.583,
+        "last_file": "sessions/2026/08/12/rollout-2026-08-12T23-50-43-019ff975-5488-73a0-b6ef-ddb12db2dfa8.jsonl",
+        "last_ts": "2026-08-13T05:46:43Z",
+        "observations": 2626,
+        "structure": "secondary_null=true"
+      },
+      {
+        "first_epoch": 1779854908.253,
+        "first_file": "sessions/2026/05/26/rollout-2026-05-26T23-07-59-019e679e-2921-7033-a84e-ff722018057d.jsonl",
+        "first_ts": "2026-05-27T04:08:28Z",
+        "last_epoch": 1783883392.303,
+        "last_file": "sessions/2026/07/12/rollout-2026-07-12T12-11-46-019f5750-446c-7351-b98f-275d049a8500.jsonl",
+        "last_ts": "2026-07-12T19:09:52Z",
+        "observations": 2117,
+        "structure": "secondary_window=10080"
+      }
+    ],
+    "hypotheses": {
+      "H1_named_limit": {
+        "statement": "Named limits (['GPT-5.3-Codex-Spark']) correspond to a distinct accounting regime.",
+        "status": "open",
+        "support": "limit_name field non-null in a subset of records"
+      },
+      "H2_window_change": {
+        "statement": "Multiple primary/secondary window structures coexist over time; window changes are candidate regime boundaries.",
+        "status": "open",
+        "support": "4 distinct window pairs"
+      },
+      "H3_plan_change": {
+        "statement": "Plan type varies over the lane; accounting behavior may vary with plan.",
+        "status": "open",
+        "support": "3 plan types"
+      },
+      "H4_primary_secondary_semantics": {
+        "statement": "Primary/secondary windows correspond to short/long usage windows; semantics to be confirmed by reset-cycle analysis.",
+        "status": "open",
+        "support": "window_minutes pairs observed in evidence"
+      }
+    },
+    "quota_burn_by_structure": [
+      {
+        "n_pairs": 33,
+        "structure": "codex|free|primary|43200",
+        "tokens_per_pct_max": 147288.0,
+        "tokens_per_pct_mean": 33001.2,
+        "tokens_per_pct_median": 38188.0,
+        "tokens_per_pct_min": 4143.9
+      },
+      {
+        "n_pairs": 256,
+        "structure": "codex|plus|primary|10080",
+        "tokens_per_pct_max": 2261873.0,
+        "tokens_per_pct_mean": 385687.6,
+        "tokens_per_pct_median": 421202.0,
+        "tokens_per_pct_min": 1297.9
+      },
+      {
+        "n_pairs": 3983,
+        "structure": "codex|prolite|primary|10080",
+        "tokens_per_pct_max": 9904174.0,
+        "tokens_per_pct_mean": 818951.1,
+        "tokens_per_pct_median": 563028.0,
+        "tokens_per_pct_min": 1065.4
+      },
+      {
+        "n_pairs": 3655,
+        "structure": "codex|prolite|primary|300",
+        "tokens_per_pct_max": 9824277.0,
+        "tokens_per_pct_mean": 468822.0,
+        "tokens_per_pct_median": 435771.9,
+        "tokens_per_pct_min": 2278.6
+      },
+      {
+        "n_pairs": 795,
+        "structure": "codex|prolite|secondary|10080",
+        "tokens_per_pct_max": 27043501.0,
+        "tokens_per_pct_mean": 2780126.2,
+        "tokens_per_pct_median": 2435177.0,
+        "tokens_per_pct_min": 13165.0
+      }
+    ],
+    "regime_segments": [
+      {
+        "boundary_epoch": 1779854908.253,
+        "boundary_ts": "2026-05-27T04:08:28Z",
+        "structures_introduced": [
+          "limit_id=codex",
+          "plan_type=prolite",
+          "primary_window=300",
+          "secondary_window=10080"
+        ]
+      },
+      {
+        "boundary_epoch": 1783110724.717,
+        "boundary_ts": "2026-07-03T20:32:04Z",
+        "structures_introduced": [
+          "limit_id=codex_bengalfox",
+          "limit_name=GPT-5.3-Codex-Spark"
+        ]
+      },
+      {
+        "boundary_epoch": 1783410058.264,
+        "boundary_ts": "2026-07-07T07:40:58Z",
+        "structures_introduced": [
+          "plan_type=free",
+          "primary_window=43200",
+          "secondary_null=true"
+        ]
+      },
+      {
+        "boundary_epoch": 1783883748.528,
+        "boundary_ts": "2026-07-12T19:15:48Z",
+        "structures_introduced": [
+          "primary_window=10080"
+        ]
+      },
+      {
+        "boundary_epoch": 1786325313.499,
+        "boundary_ts": "2026-08-10T01:28:33Z",
+        "structures_introduced": [
+          "plan_type=plus"
+        ]
+      }
+    ]
+  },
+  "root": "/home/daeron/.codex/skills/custom/somnus-intelligent-workspace/casefiles/SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "run_id": "20260820-221938",
+  "sessions": {
+    "session_index_rows": 81,
+    "session_index_used": 80,
+    "session_meta_events": 589,
+    "session_meta_used": 388,
+    "sessions": 468
+  },
+  "tool_version": "0.2.0",
+  "verifier": {
+    "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+    "checks": {
+      "dropped_records": {
+        "bad_line_detail_rows": 2,
+        "note": "bad_lines capped at 500 detail rows; total counts exact",
+        "passed": true,
+        "rollout_dropped": 2,
+        "session_index_dropped": 0
+      },
+      "evidence_immutability": {
+        "failures": [],
+        "files": 452,
+        "passed": true
+      },
+      "parse_accounting": {
+        "issues": [],
+        "passed": true
+      },
+      "session_consistency": {
+        "passed": true,
+        "sessions_in_agg": 446,
+        "sessions_in_events": 446
+      },
+      "timestamp_ordering": {
+        "event_rows": 69489,
+        "files_with_backwards_ts": 0,
+        "passed": true
+      }
+    },
+    "counts": {
+      "rate_limit_observations": 4743,
+      "rollout_files": 451,
+      "rollout_files_with_token_count": 446,
+      "sessions_reconstructed": 468,
+      "token_count_events": 69489
+    },
+    "lane": "laptop",
+    "overall_status": "PASS",
+    "reasons": [],
+    "run_id": "20260820-221938",
+    "tool_version": "0.2.0"
+  }
+}

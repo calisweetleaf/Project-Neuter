@@ -1,0 +1,873 @@
+{
+  "burn_identities": {
+    "('codex', 'free', 'primary', 43200)": {
+      "aggregate_slope": 31937.6,
+      "distribution": {
+        "iqr": 19810.3,
+        "max": 147288.0,
+        "mean": 41425.6,
+        "median": 36824.0,
+        "min": 4143.9,
+        "n": 34,
+        "p10": 16757.9,
+        "p25": 27912.4,
+        "p75": 47722.7,
+        "p90": 72893.5,
+        "stdev": 25416.6
+      },
+      "n_intervals": 34,
+      "n_sessions": 1
+    },
+    "('codex', 'plus', 'primary', 10080)": {
+      "aggregate_slope": 1325125.0,
+      "distribution": {
+        "iqr": 794894.0,
+        "max": 4473288.0,
+        "mean": 1408660.9,
+        "median": 1402088.0,
+        "min": 64867.0,
+        "n": 109,
+        "p10": 426129.0,
+        "p25": 980964.0,
+        "p75": 1775858.0,
+        "p90": 2261873.0,
+        "stdev": 684098.1
+      },
+      "n_intervals": 109,
+      "n_sessions": 21
+    },
+    "('codex', 'prolite', 'primary', 10080)": {
+      "aggregate_slope": 7846418.6,
+      "distribution": {
+        "iqr": 5203706.0,
+        "max": 154053691.0,
+        "mean": 8466174.7,
+        "median": 4048115.0,
+        "min": 24741.0,
+        "n": 570,
+        "p10": 2140948.0,
+        "p25": 3031871.0,
+        "p75": 8235577.0,
+        "p90": 10520731.0,
+        "stdev": 15298207.7
+      },
+      "n_intervals": 570,
+      "n_sessions": 125
+    },
+    "('codex', 'prolite', 'primary', 300)": {
+      "aggregate_slope": 1087199.1,
+      "distribution": {
+        "iqr": 536902.0,
+        "max": 48812899.0,
+        "mean": 1216755.9,
+        "median": 1160323.0,
+        "min": 2484.6,
+        "n": 1617,
+        "p10": 477259.0,
+        "p25": 827814.0,
+        "p75": 1364716.0,
+        "p90": 1561226.0,
+        "stdev": 2015561.1
+      },
+      "n_intervals": 1617,
+      "n_sessions": 138
+    },
+    "('codex', 'prolite', 'secondary', 10080)": {
+      "aggregate_slope": 8179915.5,
+      "distribution": {
+        "iqr": 2264518.0,
+        "max": 122260740.0,
+        "mean": 8364259.5,
+        "median": 7121778.0,
+        "min": 389470.8,
+        "n": 319,
+        "p10": 3806153.0,
+        "p25": 6135401.0,
+        "p75": 8399919.0,
+        "p90": 9976499.0,
+        "stdev": 9426958.9
+      },
+      "n_intervals": 319,
+      "n_sessions": 93
+    }
+  },
+  "capacity": {
+    "('codex', 'free', 'primary', 43200)": {
+      "caveat": "quantized percent; broad distribution; DERIVED only",
+      "defensible": false,
+      "distribution": {
+        "iqr": 19810.3,
+        "max": 147288.0,
+        "mean": 41425.6,
+        "median": 36824.0,
+        "min": 4143.9,
+        "n": 34,
+        "p10": 16757.9,
+        "p25": 27912.4,
+        "p75": 47722.7,
+        "p90": 72893.5,
+        "stdev": 25416.6
+      },
+      "estimate_100pct": 3193760,
+      "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+      "n_intervals": 34,
+      "n_sessions": 1
+    },
+    "('codex', 'plus', 'primary', 10080)": {
+      "caveat": "quantized percent; broad distribution; DERIVED only",
+      "defensible": true,
+      "distribution": {
+        "iqr": 794894.0,
+        "max": 4473288.0,
+        "mean": 1408660.9,
+        "median": 1402088.0,
+        "min": 64867.0,
+        "n": 109,
+        "p10": 426129.0,
+        "p25": 980964.0,
+        "p75": 1775858.0,
+        "p90": 2261873.0,
+        "stdev": 684098.1
+      },
+      "estimate_100pct": 132512500,
+      "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+      "n_intervals": 109,
+      "n_sessions": 21
+    },
+    "('codex', 'prolite', 'primary', 10080)": {
+      "caveat": "quantized percent; broad distribution; DERIVED only",
+      "defensible": true,
+      "distribution": {
+        "iqr": 5203706.0,
+        "max": 154053691.0,
+        "mean": 8466174.7,
+        "median": 4048115.0,
+        "min": 24741.0,
+        "n": 570,
+        "p10": 2140948.0,
+        "p25": 3031871.0,
+        "p75": 8235577.0,
+        "p90": 10520731.0,
+        "stdev": 15298207.7
+      },
+      "estimate_100pct": 784641860,
+      "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+      "n_intervals": 570,
+      "n_sessions": 125
+    },
+    "('codex', 'prolite', 'primary', 300)": {
+      "caveat": "quantized percent; broad distribution; DERIVED only",
+      "defensible": true,
+      "distribution": {
+        "iqr": 536902.0,
+        "max": 48812899.0,
+        "mean": 1216755.9,
+        "median": 1160323.0,
+        "min": 2484.6,
+        "n": 1617,
+        "p10": 477259.0,
+        "p25": 827814.0,
+        "p75": 1364716.0,
+        "p90": 1561226.0,
+        "stdev": 2015561.1
+      },
+      "estimate_100pct": 108719910,
+      "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+      "n_intervals": 1617,
+      "n_sessions": 138
+    },
+    "('codex', 'prolite', 'secondary', 10080)": {
+      "caveat": "quantized percent; broad distribution; DERIVED only",
+      "defensible": true,
+      "distribution": {
+        "iqr": 2264518.0,
+        "max": 122260740.0,
+        "mean": 8364259.5,
+        "median": 7121778.0,
+        "min": 389470.8,
+        "n": 319,
+        "p10": 3806153.0,
+        "p25": 6135401.0,
+        "p75": 8399919.0,
+        "p90": 9976499.0,
+        "stdev": 9426958.9
+      },
+      "estimate_100pct": 817991550,
+      "method": "aggregate (weighted) slope: sum(request_tokens)/sum(delta_pct), NOT a harmonic mean",
+      "n_intervals": 319,
+      "n_sessions": 93
+    }
+  },
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "chronology": [
+    {
+      "anomalies": "spark v1 parallel turns (multi-agent) present",
+      "models": "5.3-spark(v1) / 5.4 / 5.5",
+      "plan": "prolite",
+      "primary": "300 min sliding",
+      "range": "2026-05-27 -> 2026-07-03",
+      "reset_semantics": "account-wide; 5h rolling + weekly fixed",
+      "scope": "account-wide counters",
+      "secondary": "10080 min fixed",
+      "workload": "moderate; tokens/session median ~3.8M"
+    },
+    {
+      "anomalies": "codex_bengalfox / GPT-5.3-Codex-Spark stratum",
+      "models": "5.5 / 5.6-sol (v2)",
+      "plan": "prolite",
+      "primary": "300 min sliding",
+      "range": "2026-07-03 -> 2026-07-12",
+      "reset_semantics": "as above; bengalfox named-limit appears 07-03",
+      "scope": "account-wide + separate named-limit stratum",
+      "secondary": "10080 min fixed",
+      "workload": "rising; heavy sessions late July-06"
+    },
+    {
+      "anomalies": "brief plan_type=free blip",
+      "models": "unknown",
+      "plan": "free",
+      "primary": "43200 min",
+      "range": "2026-07-07T07:40 -> 08:40 (1 hour)",
+      "reset_semantics": "single short observation window",
+      "scope": "transient",
+      "secondary": "null",
+      "workload": "negligible (35 obs)"
+    },
+    {
+      "anomalies": "same-reset pct oscillation (concurrent streams); propagation overlap ~77 min at boundary",
+      "models": "5.6-sol / terra / luna (v2)",
+      "plan": "prolite",
+      "primary": "10080 min fixed",
+      "range": "2026-07-12T19:15:48 -> 2026-08-07",
+      "reset_semantics": "weekly fixed; jittered reset values; concurrent multi-stream observation",
+      "scope": "account-wide weekly (single structure)",
+      "secondary": "null",
+      "workload": "heavy; tokens/session median ~11.6M; cache ratio ~0.9-1.0"
+    },
+    {
+      "anomalies": "rare Spark/Bengalfox usage concentrated here",
+      "models": "mixed (bengalfox workload)",
+      "plan": "prolite",
+      "primary": "10080 min fixed",
+      "range": "2026-08-05 -> 2026-08-07",
+      "reset_semantics": "bengalfox per-model named limits (1695 reset values)",
+      "scope": "separate named-limit stratum concurrent with codex weekly",
+      "secondary": "null",
+      "workload": "bengalfox burst (Aug 5-7)"
+    },
+    {
+      "anomalies": "plan transition prolite->plus matches operator anchor",
+      "models": "5.6 family",
+      "plan": "plus",
+      "primary": "10080 min fixed",
+      "range": "2026-08-10 -> 2026-08-13 (lane end)",
+      "reset_semantics": "weekly fixed",
+      "scope": "account-wide weekly",
+      "secondary": "null",
+      "workload": "light tail (270-1141 obs)"
+    }
+  ],
+  "counts": {
+    "absorbed_stale_reads": 25431,
+    "counter_regressions": 13,
+    "cycle_boundaries": 819,
+    "duplicates_skipped": 1648,
+    "events": 69489,
+    "exact_duplicate_rows": 785,
+    "exact_duplicate_signatures": 715,
+    "percent_regressions": 115,
+    "rejected_intervals": 819,
+    "repeated_cumulative_states": 2608,
+    "valid_intervals": 2649,
+    "zero_token_increases": 0
+  },
+  "duration_seconds": 3.1,
+  "generated": "2026-08-20T23:44:23Z",
+  "harness": {
+    "note": "Pro Lite only, Spark/Bengalfox excluded, sessions starting within the selected ACTIVE-DATA day windows. Boundary day (2026-07-12) belongs to the after-window. Activity gap 2026-07-15..07-20.",
+    "pm3_after": {
+      "cache_ratio": {
+        "iqr": 0.0,
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 0.8,
+        "n": 43,
+        "p10": 0.9,
+        "p25": 0.9,
+        "p75": 1.0,
+        "p90": 1.0,
+        "stdev": 0.0
+      },
+      "cached_per_session": {
+        "iqr": 39793664,
+        "max": 128397824,
+        "mean": 29843247.6,
+        "median": 13565696,
+        "min": 325376,
+        "n": 43,
+        "p10": 1146368,
+        "p25": 5849600,
+        "p75": 45643264,
+        "p90": 74566656,
+        "stdev": 32068085.0
+      },
+      "duration_s": {
+        "iqr": 3698.4,
+        "max": 13687.2,
+        "mean": 2694.0,
+        "median": 1530.8,
+        "min": 108.2,
+        "n": 43,
+        "p10": 257.6,
+        "p25": 401.8,
+        "p75": 4100.2,
+        "p90": 6061.2,
+        "stdev": 3047.8
+      },
+      "events_per_session": {
+        "iqr": 238,
+        "max": 968,
+        "mean": 219.7,
+        "median": 106,
+        "min": 9,
+        "n": 43,
+        "p10": 22,
+        "p25": 47,
+        "p75": 285,
+        "p90": 605,
+        "stdev": 242.3
+      },
+      "fresh_per_session": {
+        "iqr": 965574,
+        "max": 2174649,
+        "mean": 740208.0,
+        "median": 632460,
+        "min": 47593,
+        "n": 43,
+        "p10": 130669,
+        "p25": 216172,
+        "p75": 1181746,
+        "p90": 1413345,
+        "stdev": 563873.8
+      },
+      "model_strata": {
+        "gpt-5.6": {
+          "cached_per_session_median": 13565696,
+          "fresh_per_session_median": 632460,
+          "n_sessions": 43,
+          "tokens_per_session_median": 14613005
+        }
+      },
+      "output_per_session": {
+        "iqr": 137087,
+        "max": 328689,
+        "mean": 97280.2,
+        "median": 56160,
+        "min": 2903,
+        "n": 43,
+        "p10": 12911,
+        "p25": 25139,
+        "p75": 162226,
+        "p90": 217462,
+        "stdev": 89803.2
+      },
+      "reasoning_per_session": {
+        "iqr": 47473,
+        "max": 134458,
+        "mean": 37250.5,
+        "median": 20121,
+        "min": 667,
+        "n": 43,
+        "p10": 5743,
+        "p25": 10143,
+        "p75": 57616,
+        "p90": 90418,
+        "stdev": 35727.8
+      },
+      "sessions": 43,
+      "tokens_per_session": {
+        "iqr": 40617944,
+        "max": 131189326,
+        "mean": 30734214.7,
+        "median": 14613005,
+        "min": 378127,
+        "n": 43,
+        "p10": 1287960,
+        "p25": 6086123,
+        "p75": 46704067,
+        "p90": 76330786,
+        "stdev": 32747201.9
+      },
+      "window_days": [
+        "2026-07-12",
+        "2026-07-13",
+        "2026-07-14"
+      ]
+    },
+    "pm3_before": {
+      "cache_ratio": {
+        "iqr": 0.0,
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 0.8,
+        "n": 32,
+        "p10": 0.9,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p90": 1.0,
+        "stdev": 0.0
+      },
+      "cached_per_session": {
+        "iqr": 25755776,
+        "max": 55117312,
+        "mean": 20951560.0,
+        "median": 24851200,
+        "min": 186240,
+        "n": 32,
+        "p10": 913408,
+        "p25": 4729728,
+        "p75": 30485504,
+        "p90": 45293056,
+        "stdev": 16329789.1
+      },
+      "duration_s": {
+        "iqr": 4990.0,
+        "max": 40382.4,
+        "mean": 5774.9,
+        "median": 2857.9,
+        "min": 0.0,
+        "n": 33,
+        "p10": 48.3,
+        "p25": 689.4,
+        "p75": 5679.3,
+        "p90": 18281.0,
+        "stdev": 8387.4
+      },
+      "events_per_session": {
+        "iqr": 200,
+        "max": 365,
+        "mean": 154.4,
+        "median": 184,
+        "min": 1,
+        "n": 33,
+        "p10": 14,
+        "p25": 49,
+        "p75": 249,
+        "p90": 279,
+        "stdev": 106.0
+      },
+      "fresh_per_session": {
+        "iqr": 475245,
+        "max": 1150558,
+        "mean": 478500.9,
+        "median": 435031,
+        "min": 0,
+        "n": 33,
+        "p10": 50132,
+        "p25": 230281,
+        "p75": 705526,
+        "p90": 818772,
+        "stdev": 306189.0
+      },
+      "model_strata": {
+        "gpt-5.6": {
+          "cached_per_session_median": 28083456,
+          "fresh_per_session_median": 622960,
+          "n_sessions": 26,
+          "tokens_per_session_median": 28757641
+        }
+      },
+      "output_per_session": {
+        "iqr": 96817,
+        "max": 212599,
+        "mean": 70752.1,
+        "median": 47735,
+        "min": 0,
+        "n": 33,
+        "p10": 2503,
+        "p25": 21207,
+        "p75": 118024,
+        "p90": 149657,
+        "stdev": 59919.4
+      },
+      "reasoning_per_session": {
+        "iqr": 39988,
+        "max": 72221,
+        "mean": 28194.9,
+        "median": 22726,
+        "min": 0,
+        "n": 33,
+        "p10": 1540,
+        "p25": 7157,
+        "p75": 47145,
+        "p90": 58650,
+        "stdev": 21227.0
+      },
+      "sessions": 33,
+      "tokens_per_session": {
+        "iqr": 26255790,
+        "max": 56242024,
+        "mean": 21531566.7,
+        "median": 25552548,
+        "min": 238854,
+        "n": 32,
+        "p10": 1080832,
+        "p25": 5185966,
+        "p75": 31441756,
+        "p90": 46374295,
+        "stdev": 16671769.0
+      },
+      "window_days": [
+        "2026-07-09",
+        "2026-07-10",
+        "2026-07-11"
+      ]
+    },
+    "pm7_after": {
+      "cache_ratio": {
+        "iqr": 0.0,
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 0.2,
+        "n": 129,
+        "p10": 0.9,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p90": 1.0,
+        "stdev": 0.1
+      },
+      "cached_per_session": {
+        "iqr": 34908928,
+        "max": 204513024,
+        "mean": 25915902.0,
+        "median": 12430080,
+        "min": 6912,
+        "n": 129,
+        "p10": 2431232,
+        "p25": 4630784,
+        "p75": 39539712,
+        "p90": 61492480,
+        "stdev": 31018925.9
+      },
+      "duration_s": {
+        "iqr": 2415.8,
+        "max": 178308.8,
+        "mean": 4447.0,
+        "median": 900.0,
+        "min": 0.0,
+        "n": 129,
+        "p10": 144.0,
+        "p25": 357.5,
+        "p75": 2773.3,
+        "p90": 6061.2,
+        "stdev": 18237.6
+      },
+      "events_per_session": {
+        "iqr": 249,
+        "max": 1463,
+        "mean": 201.6,
+        "median": 98,
+        "min": 1,
+        "n": 129,
+        "p10": 30,
+        "p25": 47,
+        "p75": 296,
+        "p90": 493,
+        "stdev": 227.1
+      },
+      "fresh_per_session": {
+        "iqr": 728172,
+        "max": 4968307,
+        "mean": 647172.2,
+        "median": 561918,
+        "min": 24322,
+        "n": 129,
+        "p10": 145560,
+        "p25": 204550,
+        "p75": 932722,
+        "p90": 1299430,
+        "stdev": 603053.6
+      },
+      "model_strata": {
+        "gpt-5.6": {
+          "cached_per_session_median": 12430080,
+          "fresh_per_session_median": 561918,
+          "n_sessions": 129,
+          "tokens_per_session_median": 13218893
+        }
+      },
+      "output_per_session": {
+        "iqr": 87808,
+        "max": 520156,
+        "mean": 76892.1,
+        "median": 41643,
+        "min": 175,
+        "n": 129,
+        "p10": 13737,
+        "p25": 21243,
+        "p75": 109051,
+        "p90": 165179,
+        "stdev": 78551.2
+      },
+      "reasoning_per_session": {
+        "iqr": 36954,
+        "max": 167424,
+        "mean": 31009.8,
+        "median": 20864,
+        "min": 59,
+        "n": 129,
+        "p10": 5743,
+        "p25": 8818,
+        "p75": 45772,
+        "p90": 72776,
+        "stdev": 30070.5
+      },
+      "sessions": 129,
+      "tokens_per_session": {
+        "iqr": 35752352,
+        "max": 210435203,
+        "mean": 26680712.9,
+        "median": 13218893,
+        "min": 31409,
+        "n": 129,
+        "p10": 2577333,
+        "p25": 4840911,
+        "p75": 40593263,
+        "p90": 62941177,
+        "stdev": 31724367.9
+      },
+      "window_days": [
+        "2026-07-12",
+        "2026-07-13",
+        "2026-07-14",
+        "2026-07-15",
+        "2026-07-20",
+        "2026-07-21",
+        "2026-07-22"
+      ]
+    },
+    "pm7_before": {
+      "cache_ratio": {
+        "iqr": 0.1,
+        "max": 1.0,
+        "mean": 0.9,
+        "median": 1.0,
+        "min": 0.7,
+        "n": 58,
+        "p10": 0.9,
+        "p25": 0.9,
+        "p75": 1.0,
+        "p90": 1.0,
+        "stdev": 0.1
+      },
+      "cached_per_session": {
+        "iqr": 24905088,
+        "max": 55117312,
+        "mean": 14081931.0,
+        "median": 6148736,
+        "min": 93696,
+        "n": 58,
+        "p10": 913408,
+        "p25": 1282944,
+        "p75": 26188032,
+        "p90": 32563712,
+        "stdev": 15709228.4
+      },
+      "duration_s": {
+        "iqr": 5098.5,
+        "max": 40382.4,
+        "mean": 4758.8,
+        "median": 2127.0,
+        "min": 0.0,
+        "n": 59,
+        "p10": 142.2,
+        "p25": 556.5,
+        "p75": 5655.0,
+        "p90": 13066.5,
+        "stdev": 7432.4
+      },
+      "events_per_session": {
+        "iqr": 170,
+        "max": 365,
+        "mean": 108.2,
+        "median": 59,
+        "min": 1,
+        "n": 59,
+        "p10": 13,
+        "p25": 17,
+        "p75": 187,
+        "p90": 256,
+        "stdev": 102.1
+      },
+      "fresh_per_session": {
+        "iqr": 556058,
+        "max": 1324016,
+        "mean": 400841.6,
+        "median": 290928,
+        "min": 0,
+        "n": 59,
+        "p10": 75116,
+        "p25": 112797,
+        "p75": 668855,
+        "p90": 818772,
+        "stdev": 340651.8
+      },
+      "model_strata": {
+        "gpt-5.5": {
+          "cached_per_session_median": 1456128,
+          "fresh_per_session_median": 138284,
+          "n_sessions": 30,
+          "tokens_per_session_median": 1589311
+        },
+        "gpt-5.6": {
+          "cached_per_session_median": 28083456,
+          "fresh_per_session_median": 622960,
+          "n_sessions": 26,
+          "tokens_per_session_median": 28757641
+        }
+      },
+      "output_per_session": {
+        "iqr": 60418,
+        "max": 212599,
+        "mean": 50959.4,
+        "median": 29140,
+        "min": 0,
+        "n": 59,
+        "p10": 6041,
+        "p25": 11201,
+        "p75": 71619,
+        "p90": 143545,
+        "stdev": 52672.9
+      },
+      "reasoning_per_session": {
+        "iqr": 30904,
+        "max": 72221,
+        "mean": 20193.9,
+        "median": 13649,
+        "min": 0,
+        "n": 59,
+        "p10": 1464,
+        "p25": 4482,
+        "p75": 35386,
+        "p90": 50515,
+        "stdev": 19177.0
+      },
+      "sessions": 59,
+      "tokens_per_session": {
+        "iqr": 25720995,
+        "max": 56242024,
+        "mean": 14554277.7,
+        "median": 6452557,
+        "min": 132259,
+        "n": 58,
+        "p10": 1080832,
+        "p25": 1405427,
+        "p75": 27126422,
+        "p90": 33320040,
+        "stdev": 16033845.1
+      },
+      "window_days": [
+        "2026-07-05",
+        "2026-07-06",
+        "2026-07-07",
+        "2026-07-08",
+        "2026-07-09",
+        "2026-07-10",
+        "2026-07-11"
+      ]
+    }
+  },
+  "laptop_evidence_span": {
+    "first_event": "2026-05-27T04:08:28Z",
+    "last_event": "2026-08-13T05:51:11Z"
+  },
+  "limitations": [
+    "used_percent is integer-quantized (1% buckets); dpct=1 intervals carry large relative error; distributions reported, not point claims",
+    "300-min primary is a SLIDING window: pct decreases without reset change are window aging, not stale reads; envelope absorbs them and its burn estimate for the 300-min window is upper-bound-biased",
+    "weekly windows are fixed-boundary; envelope estimator is defensible",
+    "account-wide counters are observed concurrently by multiple client streams; individual reads can be stale/racy",
+    "harness after-window is confounded by plan change prolite->plus on 2026-08-10 (outside the +/-7 active-day windows but inside the lane tail)",
+    "activity gap 2026-07-15T06:09Z -> 2026-07-20T21:59Z limits the +/-7 active-day windows",
+    "bengalfox/Spark is a separate named-limit stratum and is excluded from general burn, harness, and capacity"
+  ],
+  "migration_summary": {
+    "first_new": "2026-07-12T19:15:48Z",
+    "last_old": "2026-07-12T20:32:24Z",
+    "propagation_seconds": 4596.4,
+    "straddling_files": 7
+  },
+  "oscillation_conclusion": "Concurrent multi-stream client observation of a shared account-wide counter, with interleaved per-request usage deltas in the same file.",
+  "pass1_run": "laptop-20260820-221938",
+  "quantization": {
+    "distinct_fractional_parts": {
+      "0.0": 92629
+    },
+    "integer_bucketed": true,
+    "note": "used_percent strictly integer 0-100 in all observations; dpct=1 intervals carry large relative quantization error"
+  },
+  "run_id": "laptop-final",
+  "scope_conclusion": "NEW primary is NOT per-stream. Both weekly counters are account-wide; concurrent multi-stream client observation produces same-reset pct oscillation and jittered reset values. Evidence: reset clusters shared across files, models, and multi_agent modes; same-second 74<->75 oscillation at fixed reset.",
+  "tool": "pass3_finalize_laptop",
+  "verifier": {
+    "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+    "checks": {
+      "all_rejections_have_reason": {
+        "passed": true,
+        "rows": 819
+      },
+      "all_valid_identity_fields": {
+        "passed": true,
+        "rows": 2649
+      },
+      "distribution_recompute": {
+        "passed": true
+      },
+      "duplicate_accounting": {
+        "dup_rows_total": 785,
+        "dup_skipped": 1648,
+        "expected_skips": 1648,
+        "passed": true
+      },
+      "identity_enumeration": {
+        "identities": [
+          "('codex', 'free', 'primary', 43200)",
+          "('codex', 'plus', 'primary', 10080)",
+          "('codex', 'prolite', 'primary', 10080)",
+          "('codex', 'prolite', 'primary', 300)",
+          "('codex', 'prolite', 'secondary', 10080)"
+        ],
+        "passed": true
+      },
+      "no_nan": {
+        "passed": true
+      },
+      "valid_rows_positive": {
+        "passed": true,
+        "rows": 2649
+      }
+    },
+    "counts": {
+      "absorbed_stale_reads": 25431,
+      "counter_regressions": 13,
+      "cycle_boundaries": 819,
+      "duplicates_skipped": 1648,
+      "events": 69489,
+      "exact_duplicate_rows": 785,
+      "exact_duplicate_signatures": 715,
+      "percent_regressions": 115,
+      "rejected_intervals": 819,
+      "repeated_cumulative_states": 2608,
+      "valid_intervals": 2649,
+      "zero_token_increases": 0
+    },
+    "overall_status": "PASS",
+    "reasons": [],
+    "run_id": "laptop-final",
+    "tool": "pass3_finalize_laptop",
+    "version": "1.0.0"
+  },
+  "version": "1.0.0"
+}

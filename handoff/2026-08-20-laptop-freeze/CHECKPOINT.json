@@ -1,0 +1,46 @@
+{
+  "project": "Project Neuter",
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "timestamp": "2026-08-20T23:58:00Z",
+  "phase": "laptop_frozen_checkpoint",
+  "laptop_status": "COMPLETE_FROZEN",
+  "methodology_status": "FROZEN",
+  "canonical_output": "outputs/laptop-final/",
+  "verifier_status": "PASS",
+  "desktop_status": "NOT_STARTED",
+  "next_action": "Apply frozen methodology to desktop after operator review",
+  "key_file_hashes": {
+    "tools/pass3_finalize_laptop.py": "a82ec1ba11545e4b1d13808bd392b6c86c0f3156f8548b87daf12343605ad2c3",
+    "tools/codex_forensics.py": "fa2419b67bbd93a0229bf00f01fb373ccc5dedfbda3c7ccfc52d6d6c9ca5589b",
+    "tools/pass2_harden_accounting.py": "caa2b6e76cd647d70068e46fd69bebbf62d6b32140706d64b50ec4b630963163",
+    "outputs/laptop-final/analysis.db": "d580ec7827adaa1e68351bc3bde1704489021b8e1430288430daafb1e3e6ac80",
+    "outputs/laptop-final/run_summary.json": "73dce8f14fc37df68f19e87122a888e7fafe47d889fa6d47e2cb9e34f5645562",
+    "outputs/laptop-final/burn_intervals.jsonl": "3be2b4fc387ea58bed98d0a87c67d04cf2949517cdde70a5513caef61db86533",
+    "outputs/laptop-final/rejected_intervals.jsonl": "9692139ed6b7e33cb83161de43bc18db987f30bd22c12eeada34e9d6d38dec29"
+  },
+  "integrity": {
+    "sqlite_integrity_check": "ok",
+    "all_json_parse": true,
+    "all_jsonl_parse": true,
+    "no_journal_wal_shm": true,
+    "active_project_writes": "none"
+  },
+  "corrected_findings": [
+    "harness amplification exists broadly but does not temporally coincide with the limit-cut window; +/-3 active-day comparison does not support harness-caused limit cuts",
+    "pass2 per-stream weekly scope interpretation superseded",
+    "normal weekly counter is account-wide, concurrently observed; stale/racy reads explain oscillation",
+    "bengalfox is a separate named-limit stratum; caused false reset-identity proliferation",
+    "july 12 is an observed topology migration, not an instantaneous global flip",
+    "prolite old/new 10080 aggregate slopes ~8.180M and ~7.846M tokens per 1%; no large quota reduction established from laptop alone",
+    "historical/community limit-cut event remains UNRESOLVED"
+  ],
+  "resume_read_order": [
+    "AGENTS.md",
+    "handoff/2026-08-20-laptop-freeze/HANDOFF.md",
+    "STATE.md",
+    "handoff/2026-08-20-laptop-freeze/METHODOLOGY_FREEZE.md",
+    "handoff/2026-08-20-laptop-freeze/CHECKPOINT.json",
+    "outputs/laptop-final/run_summary.json",
+    "filetree.md"
+  ]
+}

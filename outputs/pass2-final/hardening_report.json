@@ -1,0 +1,657 @@
+{
+  "anchors": {
+    "3d_after": {
+      "events": 15443,
+      "primary_burn": {
+        "iqr": 1195475.0,
+        "max": 9304645.0,
+        "mean": 1657080.2,
+        "median": 1395660.0,
+        "min": 29261.1,
+        "n": 1204,
+        "p10": 555985.0,
+        "p25": 885823.0,
+        "p75": 2081298.0,
+        "p90": 3405308.0,
+        "stdev": 1098727.1
+      },
+      "primary_intervals": 1204,
+      "secondary_burn": {
+        "iqr": 4219549.0,
+        "max": 9528415.0,
+        "mean": 6073782.6,
+        "median": 6444600.0,
+        "min": 2091501.0,
+        "n": 30,
+        "p10": 2091501.0,
+        "p25": 4042424.0,
+        "p75": 8261973.0,
+        "p90": 9528415.0,
+        "stdev": 2714595.8
+      },
+      "secondary_intervals": 30
+    },
+    "3d_before": {
+      "events": 5254,
+      "primary_burn": {
+        "iqr": 333640.0,
+        "max": 1689547.0,
+        "mean": 398368.4,
+        "median": 305470.0,
+        "min": 959.4,
+        "n": 1443,
+        "p10": 100935.0,
+        "p25": 195794.0,
+        "p75": 529434.0,
+        "p90": 799571.0,
+        "stdev": 305539.2
+      },
+      "primary_intervals": 1443,
+      "secondary_burn": {
+        "iqr": 1467646.0,
+        "max": 9528415.0,
+        "mean": 1982845.3,
+        "median": 1926939.0,
+        "min": 1840.2,
+        "n": 313,
+        "p10": 23093.6,
+        "p25": 1109952.0,
+        "p75": 2577598.0,
+        "p90": 3361457.0,
+        "stdev": 1483698.8
+      },
+      "secondary_intervals": 313
+    },
+    "7d_after": {
+      "events": 15443,
+      "primary_burn": {
+        "iqr": 1195475.0,
+        "max": 9304645.0,
+        "mean": 1657080.2,
+        "median": 1395660.0,
+        "min": 29261.1,
+        "n": 1204,
+        "p10": 555985.0,
+        "p25": 885823.0,
+        "p75": 2081298.0,
+        "p90": 3405308.0,
+        "stdev": 1098727.1
+      },
+      "primary_intervals": 1204,
+      "secondary_burn": {
+        "iqr": 4219549.0,
+        "max": 9528415.0,
+        "mean": 6073782.6,
+        "median": 6444600.0,
+        "min": 2091501.0,
+        "n": 30,
+        "p10": 2091501.0,
+        "p25": 4042424.0,
+        "p75": 8261973.0,
+        "p90": 9528415.0,
+        "stdev": 2714595.8
+      },
+      "secondary_intervals": 30
+    },
+    "7d_before": {
+      "events": 5852,
+      "primary_burn": {
+        "iqr": 350170.0,
+        "max": 1689547.0,
+        "mean": 392208.8,
+        "median": 299966.0,
+        "min": 959.4,
+        "n": 1586,
+        "p10": 82394.0,
+        "p25": 179264.0,
+        "p75": 529434.0,
+        "p90": 826317.0,
+        "stdev": 310202.1
+      },
+      "primary_intervals": 1586,
+      "secondary_burn": {
+        "iqr": 1618447.0,
+        "max": 9528415.0,
+        "mean": 1951078.1,
+        "median": 1882548.0,
+        "min": 1840.2,
+        "n": 333,
+        "p10": 24971.1,
+        "p25": 915998.0,
+        "p75": 2534445.0,
+        "p90": 3361457.0,
+        "stdev": 1493163.9
+      },
+      "secondary_intervals": 333
+    }
+  },
+  "burn_envelope_primary_prolite_new_weekly_nospark": {
+    "iqr": 5471629.0,
+    "max": 758756985.0,
+    "mean": 27493467.9,
+    "median": 7641654.0,
+    "min": 144543.0,
+    "n": 98,
+    "p10": 3114468.0,
+    "p25": 3805384.0,
+    "p75": 9277013.0,
+    "p90": 41986200.0,
+    "stdev": 99115234.4
+  },
+  "burn_envelope_secondary_prolite_old_weekly_nospark": {
+    "iqr": 4933038.0,
+    "max": 122260740.0,
+    "mean": 11647585.0,
+    "median": 7325677.0,
+    "min": 456052.0,
+    "n": 68,
+    "p10": 2997289.5,
+    "p25": 5037398.0,
+    "p75": 9970436.0,
+    "p90": 16897801.0,
+    "stdev": 17677951.6
+  },
+  "burn_primary_prolite_300": {
+    "iqr": 725920.0,
+    "max": 5601497.5,
+    "mean": 581329.9,
+    "median": 424075.0,
+    "min": 959.4,
+    "n": 3496,
+    "p10": 88678.0,
+    "p25": 203900.0,
+    "p75": 929820.0,
+    "p90": 1348152.0,
+    "stdev": 476197.0
+  },
+  "burn_primary_prolite_new_weekly_nospark": {
+    "iqr": 1671725.0,
+    "max": 9971487.0,
+    "mean": 1472241.5,
+    "median": 822872.0,
+    "min": 2939.9,
+    "n": 3155,
+    "p10": 151141.0,
+    "p25": 349857.0,
+    "p75": 2021582.0,
+    "p90": 3653791.0,
+    "stdev": 1637750.9
+  },
+  "burn_secondary_prolite_old_weekly_nospark": {
+    "iqr": 2597830.0,
+    "max": 10247731.0,
+    "mean": 2626644.2,
+    "median": 1947485.0,
+    "min": 1840.2,
+    "n": 717,
+    "p10": 187340.0,
+    "p25": 796898.0,
+    "p75": 3394728.0,
+    "p90": 6643329.0,
+    "stdev": 2411901.1
+  },
+  "burn_validity": {
+    "rejected_primary": {
+      "cycle_boundary": 116
+    },
+    "rejected_secondary": {
+      "cycle_boundary": 70
+    },
+    "rejection_sample": [],
+    "valid_primary_intervals": 6915,
+    "valid_secondary_intervals": 747
+  },
+  "capacity": {
+    "new_weekly_primary": {
+      "defensible": true,
+      "estimate": 119350679,
+      "method": "sum(request_tokens)/sum(delta_pct) * 100",
+      "n_intervals": 3155,
+      "n_sessions": 179,
+      "note": "DERIVED from per-stream burn intervals; NOT a single tokens-per-pct times 100. Per-stream tpp mean is the central estimate; the sum/sum ratio is the harmonic mean across intervals, robust to quantization noise.",
+      "tpp_dist": {
+        "iqr": 1671725.0,
+        "max": 9971487.0,
+        "mean": 1472241.5,
+        "median": 822872.0,
+        "min": 2939.9,
+        "n": 3155,
+        "p10": 151141.0,
+        "p25": 349857.0,
+        "p75": 2021582.0,
+        "p90": 3653791.0,
+        "stdev": 1637750.9
+      }
+    },
+    "old_weekly_secondary": {
+      "defensible": true,
+      "estimate": 173162256,
+      "method": "sum(request_tokens)/sum(delta_pct) * 100",
+      "n_intervals": 717,
+      "n_sessions": 117,
+      "note": "same method as new weekly primary",
+      "tpp_dist": {
+        "iqr": 2597830.0,
+        "max": 10247731.0,
+        "mean": 2626644.2,
+        "median": 1947485.0,
+        "min": 1840.2,
+        "n": 717,
+        "p10": 187340.0,
+        "p25": 796898.0,
+        "p75": 3394728.0,
+        "p90": 6643329.0,
+        "stdev": 2411901.1
+      }
+    }
+  },
+  "case_id": "SSDS-SIC-20260820-OPENAI_CODEX_QUOTA_INTEGRITY",
+  "duplicates": {
+    "counter_regressions": 13,
+    "dup_rows_by_day_top": [
+      [
+        "2026-08-07",
+        442
+      ],
+      [
+        "2026-07-14",
+        277
+      ],
+      [
+        "2026-07-15",
+        203
+      ],
+      [
+        "2026-08-05",
+        201
+      ],
+      [
+        "2026-07-21",
+        100
+      ],
+      [
+        "2026-07-10",
+        82
+      ],
+      [
+        "2026-07-12",
+        78
+      ],
+      [
+        "2026-07-22",
+        70
+      ],
+      [
+        "2026-08-12",
+        28
+      ],
+      [
+        "2026-07-20",
+        19
+      ]
+    ],
+    "dup_rows_by_file_top": [
+      [
+        "sessions/2026/08/07/rollout-2026-08-07T06-57-33-019fdc15-f1ea-79f2-b97b-6b9642d5d0ca.jsonl",
+        123
+      ],
+      [
+        "sessions/2026/07/14/rollout-2026-07-14T04-23-48-019f5ff0-8fb9-7902-a153-c59d0f5f534d.jsonl",
+        35
+      ],
+      [
+        "sessions/2026/08/05/rollout-2026-08-05T13-54-02-019fd346-8605-7eb1-bdd0-8572bfbd9cb4.jsonl",
+        29
+      ],
+      [
+        "sessions/2026/07/14/rollout-2026-07-14T03-55-06-019f5fd6-460b-7e73-ac40-e8faa0672e41.jsonl",
+        26
+      ],
+      [
+        "sessions/2026/08/07/rollout-2026-08-07T07-27-15-019fdc31-21af-7962-8147-49ad37f95abe.jsonl",
+        25
+      ],
+      [
+        "sessions/2026/07/14/rollout-2026-07-14T03-36-52-019f5fc5-9642-7132-a049-3fe3fe4478f3.jsonl",
+        24
+      ],
+      [
+        "sessions/2026/08/07/rollout-2026-08-07T07-14-47-019fdc25-b93d-7102-af49-338f279364c8.jsonl",
+        23
+      ],
+      [
+        "sessions/2026/07/20/rollout-2026-07-20T19-29-44-019f8214-1ebd-7c61-8e33-6c4cc9929a52.jsonl",
+        17
+      ],
+      [
+        "sessions/2026/07/14/rollout-2026-07-14T03-20-03-019f5fb6-330f-7881-aded-1e5a5158f44b.jsonl",
+        16
+      ],
+      [
+        "sessions/2026/07/14/rollout-2026-07-14T23-39-04-019f6412-3c14-7ff1-a2f3-d733648557c7.jsonl",
+        15
+      ],
+      [
+        "sessions/2026/08/05/rollout-2026-08-05T12-16-24-019fd2ed-227f-77c3-9f6f-f960a291df63.jsonl",
+        15
+      ],
+      [
+        "sessions/2026/08/07/rollout-2026-08-07T07-08-43-019fdc20-2a7b-7781-a6c5-f7e86471ae04.jsonl",
+        15
+      ],
+      [
+        "sessions/2026/07/14/rollout-2026-07-14T03-13-11-019f5faf-e84a-7d72-82b3-035c94e44fc8.jsonl",
+        14
+      ],
+      [
+        "sessions/2026/07/14/rollout-2026-07-14T23-47-23-019f6419-db43-7af1-999b-9eaec2aed468.jsonl",
+        14
+      ],
+      [
+        "sessions/2026/07/15/rollout-2026-07-15T00-08-29-019f642d-2bc4-7953-a49d-8b96f31679c2.jsonl",
+        14
+      ]
+    ],
+    "exact_duplicate_extra_rows": 785,
+    "exact_duplicate_signatures": 715,
+    "percent_regressions": 115,
+    "repeated_cumulative_states": 2608
+  },
+  "duration_seconds": 8.4,
+  "estimator_defensibility": {
+    "envelope": "Assumes a single account-wide counter with stale/racy reads below running max. Not evidence-backed; reported for comparison only.",
+    "per_stream": "Within-turn pct streams are near-monotonic; turnId is the only observable scope carrier; merging parallel streams is invalid."
+  },
+  "events_loaded": 69489,
+  "generated": "2026-08-20T23:12:58Z",
+  "harness": {
+    "after": {
+      "cache_ratio": {
+        "iqr": 0.0,
+        "max": 1.0,
+        "mean": 0.9,
+        "median": 1.0,
+        "min": 0.0,
+        "n": 217,
+        "p10": 0.9,
+        "p25": 0.9,
+        "p75": 1.0,
+        "p90": 1.0,
+        "stdev": 0.1
+      },
+      "cached_input_per_session": {
+        "iqr": 32711168,
+        "max": 360692992,
+        "mean": 26152781.9,
+        "median": 10973696,
+        "min": 0,
+        "n": 217,
+        "p10": 598528,
+        "p25": 2998016,
+        "p75": 35709184,
+        "p90": 61492480,
+        "stdev": 43753703.1
+      },
+      "duration_s": {
+        "iqr": 2844.4,
+        "max": 178308.8,
+        "mean": 5491.3,
+        "median": 877.2,
+        "min": 3.6,
+        "n": 213,
+        "p10": 140.6,
+        "p25": 281.4,
+        "p75": 3125.7,
+        "p90": 9787.8,
+        "stdev": 18911.6
+      },
+      "events_per_session": {
+        "iqr": 230,
+        "max": 2667,
+        "mean": 202.6,
+        "median": 94,
+        "min": 1,
+        "n": 218,
+        "p10": 14,
+        "p25": 34,
+        "p75": 264,
+        "p90": 460,
+        "stdev": 321.6
+      },
+      "fresh_input_per_session": {
+        "iqr": 702896,
+        "max": 6702101,
+        "mean": 674552.3,
+        "median": 489849,
+        "min": 12962,
+        "n": 217,
+        "p10": 74878,
+        "p25": 160375,
+        "p75": 863271,
+        "p90": 1412875,
+        "stdev": 850687.0
+      },
+      "output_per_session": {
+        "iqr": 89165,
+        "max": 974361,
+        "mean": 80558.5,
+        "median": 41410,
+        "min": 5,
+        "n": 217,
+        "p10": 6880,
+        "p25": 16075,
+        "p75": 105240,
+        "p90": 175608,
+        "stdev": 120033.7
+      },
+      "reasoning_per_session": {
+        "iqr": 34370,
+        "max": 380124,
+        "mean": 31280.4,
+        "median": 16483,
+        "min": 0,
+        "n": 218,
+        "p10": 2121,
+        "p25": 5988,
+        "p75": 40358,
+        "p90": 72771,
+        "stdev": 49134.9
+      },
+      "sessions": 218,
+      "tokens_per_session": {
+        "iqr": 33528918,
+        "max": 369551435,
+        "mean": 26963608.4,
+        "median": 11623275,
+        "min": 19370,
+        "n": 217,
+        "p10": 682057,
+        "p25": 3170244,
+        "p75": 36699162,
+        "p90": 62941177,
+        "stdev": 44821039.1
+      }
+    },
+    "before": {
+      "cache_ratio": {
+        "iqr": 0.1,
+        "max": 1.0,
+        "mean": 0.9,
+        "median": 1.0,
+        "min": 0.1,
+        "n": 188,
+        "p10": 0.9,
+        "p25": 0.9,
+        "p75": 1.0,
+        "p90": 1.0,
+        "stdev": 0.1
+      },
+      "cached_input_per_session": {
+        "iqr": 20944512,
+        "max": 148098688,
+        "mean": 16412603.2,
+        "median": 5332096,
+        "min": 2432,
+        "n": 188,
+        "p10": 898432,
+        "p25": 1672576,
+        "p75": 22617088,
+        "p90": 47696384,
+        "stdev": 24556424.6
+      },
+      "duration_s": {
+        "iqr": 6507.7,
+        "max": 224806.1,
+        "mean": 6333.2,
+        "median": 1278.5,
+        "min": 0.0,
+        "n": 187,
+        "p10": 212.8,
+        "p25": 408.2,
+        "p75": 6915.9,
+        "p90": 17514.6,
+        "stdev": 17703.9
+      },
+      "events_per_session": {
+        "iqr": 137,
+        "max": 1116,
+        "mean": 111.1,
+        "median": 37,
+        "min": 1,
+        "n": 228,
+        "p10": 1,
+        "p25": 13,
+        "p75": 150,
+        "p90": 309,
+        "stdev": 174.8
+      },
+      "fresh_input_per_session": {
+        "iqr": 657185,
+        "max": 7525131,
+        "mean": 648703.1,
+        "median": 286320,
+        "min": 15724,
+        "n": 188,
+        "p10": 65031,
+        "p25": 121329,
+        "p75": 778514,
+        "p90": 1702781,
+        "stdev": 949753.1
+      },
+      "output_per_session": {
+        "iqr": 70747,
+        "max": 701594,
+        "mean": 72417.2,
+        "median": 30872,
+        "min": 37,
+        "n": 188,
+        "p10": 7620,
+        "p25": 14454,
+        "p75": 85201,
+        "p90": 177843,
+        "stdev": 101809.7
+      },
+      "reasoning_per_session": {
+        "iqr": 22119,
+        "max": 152065,
+        "mean": 20060.1,
+        "median": 9226,
+        "min": 0,
+        "n": 228,
+        "p10": 0,
+        "p25": 2757,
+        "p75": 24876,
+        "p90": 51517,
+        "stdev": 27982.4
+      },
+      "sessions": 228,
+      "tokens_per_session": {
+        "iqr": 17967834,
+        "max": 156866074,
+        "mean": 15089371.4,
+        "median": 3752541,
+        "min": 78,
+        "n": 214,
+        "p10": 34042,
+        "p25": 1191537,
+        "p75": 19159371,
+        "p90": 44709177,
+        "stdev": 24652355.4
+      }
+    },
+    "note": "session composition: all sessions starting before vs on/after 2026-07-12T19:15:48Z; caveat: no activity 2026-07-15..07-20 (gap) and plan changes prolite->plus 2026-08-10 confound the after window"
+  },
+  "july12_transition": {
+    "boundary_epoch": 1783883748.528,
+    "boundary_ts": "2026-07-12T19:15:48.528Z",
+    "note": "Evidence gap 2026-07-15..07-20 (no activity; operator idle) means '7d_after' samples only through 07-20+.",
+    "propagation": "7 files straddle: last 300-primary at 2026-07-12T20:32:24.953Z (+76.6 min after the first 10080-primary). All straddling files flip at the same wall-clock moments (19:15:48, 19:25:32, 19:25:36, 19:25:59, 20:32:15-24), i.e., the change is a corpus-wide wall-clock server-side regime change, NOT a session-local artifact. 172 files never see 10080; 212 files never see 300."
+  },
+  "oscillation": {
+    "explanation_status": "RESOLVED_MECHANISM (see oscillation_analysis)",
+    "files_with_multiple_turn_streams": 24,
+    "per_turn_residual_regressions": {
+      "sessions/2026/06/04/rollout-2026-06-04T21-53-23-019e95b3-1b45-7e93-9f1b-e3a7d5fcc4ed.jsonl": 13,
+      "sessions/2026/06/05/rollout-2026-06-05T20-03-06-019e9a74-8049-7103-a5c9-3555a1c7311a.jsonl": 1,
+      "sessions/2026/06/05/rollout-2026-06-05T20-03-11-019e9a74-90e7-7500-b6ab-1f3e12cca5b2.jsonl": 1,
+      "sessions/2026/06/06/rollout-2026-06-06T03-48-53-019e9c1e-effc-7031-8270-e8495d3e1b5f.jsonl": 1,
+      "sessions/2026/06/06/rollout-2026-06-06T12-56-16-019e9e14-145a-7b92-a884-8a7573211118.jsonl": 1
+    }
+  },
+  "pass1_run": "laptop-20260820-221938",
+  "plan_chronology": {
+    "free": {
+      "first": "2026-07-07T07:40:58Z",
+      "last": "2026-07-07T08:40:32Z",
+      "n": 37
+    },
+    "plus": {
+      "first": "2026-08-10T01:28:33Z",
+      "last": "2026-08-13T05:51:11Z",
+      "n": 1489
+    },
+    "prolite": {
+      "first": "2026-05-27T04:08:28Z",
+      "last": "2026-08-07T12:50:14Z",
+      "n": 66407
+    }
+  },
+  "quantization": {
+    "distinct_fractional_parts": {
+      "0.0": 92629
+    },
+    "integer_bucketed": true
+  },
+  "reset_semantics": {
+    "implication": "Old weekly secondary and new weekly primary are NOT scope-equivalent: old = account-wide weekly; new = per-stream weekly. Same-duration burn comparison is valid only as a workload-composition comparison, not entitlement.",
+    "new_primary_10080": "1730 distinct raw reset values collapsing to ~81 clusters at 120s tolerance; heavy clusters are shared weekly boundaries with \u00b11-120s jitter; Aug 5-6 shows per-stream resets spaced ~2min apart; counter scope is BELOW the whole account (per-stream/per-model), unlike the old secondary weekly counter",
+    "old_primary_300": "143 distinct reset values, 41 reused >100x; 5h rolling window, account-level counter",
+    "old_secondary_10080": "63 distinct reset values, top values reused thousands of times; weekly boundary, account-level counter"
+  },
+  "run_id": "pass2-final",
+  "spark_stratum": {
+    "events": 3184,
+    "note": "codex_bengalfox/GPT-5.3-Codex-Spark stratum, excluded from general burn",
+    "sessions": 14
+  },
+  "tool": "pass2_harden_accounting",
+  "usage_semantics": {
+    "monotonic_sessions": 396,
+    "regressing_sessions": 3,
+    "sessions_evaluated": 399,
+    "sum_last_over_max_total_ratio": {
+      "iqr": 0.0,
+      "max": 1.2,
+      "mean": 1.0,
+      "median": 1.0,
+      "min": 0.1,
+      "n": 399,
+      "p10": 1.0,
+      "p25": 1.0,
+      "p75": 1.0,
+      "p90": 1.1,
+      "stdev": 0.2
+    }
+  },
+  "version": "1.0.0"
+}
