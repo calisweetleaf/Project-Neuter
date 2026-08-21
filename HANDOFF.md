@@ -10,8 +10,7 @@
 The GitHub 100 MB rejection was resolved without force push or evidence deletion. The oversized derived audit was removed from the public Git index only, retained locally, and documented with `PUBLISHING_EXCEPTION.md`. The reconstructed public snapshot was pushed successfully:
 
 ```text
-origin/main = f2b2a84
-local main  = f2b2a84
+origin/main and local main are synchronized after the final handoff push
 working tree = clean
 ```
 

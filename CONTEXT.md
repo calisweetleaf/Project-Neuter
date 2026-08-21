@@ -299,4 +299,4 @@ Live remote is 0 ahead; local `main` is 1 ahead (`91c743e`) with later work unco
 
 ## 27. GitHub checkpoint pushed
 
-`main == origin/main == f2b2a84`. Pass 7 complete 243.32 MB audit remains local/ignored due GitHub hard limit and has a public publishing exception note. → no pull/force/rebase needed.
+`main` and `origin/main` are synchronized after the final handoff push. Pass 7 complete 243.32 MB audit remains local/ignored due GitHub hard limit and has a public publishing exception note. → no pull/force/rebase needed.
